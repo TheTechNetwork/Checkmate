@@ -1,45 +1,58 @@
 services:
-  client:
-    image: uptime_client:latest
-    restart: always
-    ports:
-      - "80:80"
-    environment:
-      UPTIME_APP_API_BASE_URL: "http://localhost:52345/api/v1"
-      UPTIME_APP_CLIENT_HOST: "http://localhost"
-    volumes:
-      - ./nginx/conf.d:/etc/nginx/conf.d/
-    depends_on:
-      - server
-  server:
-    image: uptime_server:latest
+  checkmate:
+    build:
+      context: ../..
+      dockerfile: docker/Dockerfile
     restart: always
     ports:
       - "52345:52345"
     env_file:
       - server.env
+    environment:
+      LOG_LEVEL: "debug"
+      # TELEMETRY_ENABLED: "false"
     depends_on:
-      - redis
-      - mongodb
-  redis:
-    image: uptime_redis:latest
+      mongodb:
+        condition: service_healthy
+  worker:
+    build:
+      context: ../..
+      dockerfile: docker/Dockerfile
     restart: always
-    volumes:
-      - ./redis/data:/data
+    ports:
+      - "52346:52346"
+    env_file:
+      - server.env
+    environment:
+      QUEUE_MODE: "worker"
+      HEALTH_PORT: "52346"
+      LOG_LEVEL: "debug"
+      # TELEMETRY_ENABLED: "false"
+    stop_grace_period: 30s
     healthcheck:
-      test: ["CMD", "redis-cli", "ping"]
-      interval: 30s
-      timeout: 10s
-      retries: 5
-      start_period: 5s
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "require('http').get('http://localhost:52346/livez',r=>process.exit(r.statusCode===200?0:1)).on('error',()=>process.exit(1))",
+        ]
+      interval: 15s
+      timeout: 3s
+      retries: 3
+    depends_on:
+      mongodb:
+        condition: service_healthy
   mongodb:
-    image: uptime_mongo:latest
+    image: mongo:8.0
     restart: always
-    command: ["mongod", "--quiet", "--replSet", "rs0", "--bind_ip_all"]
+    ports:
+      - "27017:27017"
+    command: ["mongod", "--quiet", "--bind_ip_all"]
     volumes:
       - ./mongo/data:/data/db
     healthcheck:
-      test: echo "try { rs.status() } catch (err) { rs.initiate({_id:'rs0',members:[{_id:0,host:'mongodb:27017'}]}) }" | mongosh --port 27017 --quiet
+      test: ["CMD", "bash", "-c", "exec 3<>/dev/tcp/127.0.0.1/27017"]
       interval: 5s
       timeout: 30s
       start_period: 0s

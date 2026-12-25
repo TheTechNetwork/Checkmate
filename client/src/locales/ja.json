@@ -1,0 +1,2658 @@
+{
+	"common": {
+		"auth": {
+			"roles": {
+				"admin": "管理者",
+				"demo": "デモ",
+				"superadmin": "スーパー管理者",
+				"user": "ユーザー"
+			}
+		},
+		"alerts": {
+			"pageSpeedApiKey": {
+				"content": "警告: Google PageSpeed APIキーがまだ追加されていません。<settingsLink>設定</settingsLink>からキーを追加してください。キーがないとPageSpeedモニターは機能しません。"
+			}
+		},
+		"appName": "Checkmate",
+		"breadcrumbs": {
+			"details": "詳細",
+			"home": "ホーム"
+		},
+		"buttons": {
+			"addMember": "メンバーを追加",
+			"cancel": "キャンセル",
+			"close": "閉じる",
+			"configure": "設定",
+			"confirm": "確認",
+			"create": "作成",
+			"delete": "削除",
+			"generateToken": "トークンを生成",
+			"incidents": "インシデント",
+			"inviteMember": "メンバーを招待",
+			"pause": "一時停止",
+			"resume": "再開",
+			"save": "保存",
+			"next": "次へ",
+			"back": "戻る",
+			"sendInvite": "招待を送信",
+			"test": "テスト",
+			"testNotifications": "通知テスト",
+			"toggleTheme": "ライト＆ダークを切り替え",
+			"flushQueue": "キューをフラッシュ",
+			"notFound": "メインダッシュボードへ移動",
+			"resetPassword": "パスワードをリセット",
+			"clear": "クリア",
+			"addDemo": "デモモニターを追加",
+			"removeMonitors": "モニターを削除",
+			"sendTestEmail": "テストメールを送信",
+			"exportToJSON": "JSONにエクスポート",
+			"importFromJSON": "JSONからインポート",
+			"clearFilters": "フィルターをクリア",
+			"removeUser": "ユーザーを削除",
+			"removeItem": "{{item}}を削除"
+		},
+		"charts": {
+			"labels": {
+				"averageResponseTime": "平均応答時間",
+				"checkCount": "チェック数",
+				"cpuUsage": "CPU使用率",
+				"downtime": "ダウンタイム",
+				"high": "高",
+				"low": "低",
+				"memoryUsage": "メモリ使用率",
+				"responseTime": "応答時間",
+				"timingPhases": "タイミングフェーズ",
+				"totalResponseTime": "合計応答時間",
+				"uptime": "稼働時間"
+			},
+			"histogram": {
+				"avg": "平均: {{value}}",
+				"max": "最大: {{value}}",
+				"responseTime": "応答時間: {{value}}",
+				"total": "合計: {{value}}",
+				"avgCpuUsage": "平均CPU使用率: {{value}}",
+				"avgMemoryUsage": "平均メモリ使用率: {{value}}"
+			},
+			"phases": {
+				"dns": "DNS",
+				"tcp": "TCP",
+				"tls": "TLS",
+				"request": "リクエスト",
+				"firstByte": "最初のバイト",
+				"download": "ダウンロード"
+			}
+		},
+		"dialogs": {
+			"delete": {
+				"description": "この操作は元に戻せません。",
+				"title": "本当に削除しますか？"
+			}
+		},
+		"labels": {
+			"active": "アクティブ",
+			"paused": "一時停止中",
+			"na": "N/A",
+			"resolved": "解決済み",
+			"responseTime": "応答時間",
+			"state": "状態",
+			"uptime": "稼働時間",
+			"health": "ヘルス",
+			"restarts": "再起動回数",
+			"idle": "アイドル",
+			"running": "実行中"
+		},
+		"form": {
+			"autocomplete": {
+				"placeholder": "入力して検索"
+			},
+			"role": {
+				"option": {
+					"role": {
+						"label": "ロール"
+					}
+				}
+			},
+			"name": {
+				"option": {
+					"firstName": {
+						"label": "名前",
+						"placeholder": "太郎"
+					},
+					"lastName": {
+						"label": "姓",
+						"placeholder": "田中"
+					}
+				}
+			},
+			"email": {
+				"option": {
+					"email": {
+						"label": "メールアドレス",
+						"placeholder": "you@example.com"
+					}
+				}
+			}
+		},
+		"table": {
+			"empty": "データがありません",
+			"headers": {
+				"actions": "アクション",
+				"dateTime": "日時",
+				"message": "メッセージ",
+				"monitor": "モニター",
+				"monitorId": "モニターID",
+				"name": "名前",
+				"status": "ステータス",
+				"type": "タイプ",
+				"url": "URL",
+				"interval": "間隔",
+				"active": "アクティブ",
+				"responseTime": "応答時間",
+				"tags": "タグ"
+			}
+		},
+		"statusCode": {
+			"down": "ダウン",
+			"networkError": {
+				"dns": "ホスト名を解決できませんでした（DNSルックアップに失敗）。",
+				"refused": "サーバーが接続を拒否しました（ポートが閉じているか、サービスがリッスンしていません）。",
+				"reset": "応答を受信する前に接続がリセットされました。",
+				"timeout": "サーバーがタイムアウト内に応答しませんでした（リクエストタイムアウト）。",
+				"tls": "TLSまたはSSLハンドシェイクに失敗しました（証明書または暗号化の問題）。",
+				"unknown": "ターゲットからのHTTP応答がありませんでした。"
+			}
+		},
+		"copy": {
+			"copy": "クリップボードにコピー",
+			"copied": "クリップボードにコピーしました",
+			"copyFailed": "コピーできませんでした。テキストを選択して手動でコピーしてください。"
+		},
+		"filters": {
+			"any": "すべて",
+			"state": "状態"
+		},
+		"fallback": {
+			"error": {
+				"title": "問題が発生しました",
+				"description": "しばらくしてからもう一度お試しください",
+				"action": "再読み込み"
+			}
+		},
+		"secret": {
+			"stored": "値が保存されています。",
+			"replace": "置き換え",
+			"remove": "削除",
+			"keep": "保存済みの値を保持",
+			"willBeRemoved": "保存時に削除されます。",
+			"undo": "元に戻す"
+		}
+	},
+	"components": {
+		"imageUpload": {
+			"clickToUpload": "クリックしてアップロード",
+			"dragAndDrop": "ドラッグアンドドロップ",
+			"supportedFormats": "対応フォーマット",
+			"maxSize": "最大サイズ",
+			"orDragAndDrop": "またはドラッグアンドドロップ",
+			"errors": {
+				"invalidFileSize": "ファイルサイズが大きすぎます！",
+				"invalidFileFormat": "サポートされていないファイル形式！"
+			}
+		},
+		"multiSelect": {
+			"selectedCount_other": "{{count}} 件選択中"
+		},
+		"headerStatusPageControls": {
+			"publicLink": "公開リンク"
+		},
+		"headerTimeRange": {
+			"labels": {
+				"day": "日",
+				"month": "月",
+				"recent": "最近",
+				"week": "週",
+				"year": "年",
+				"all": "すべて"
+			},
+			"description": {
+				"recent": "過去2時間の統計を表示しています。",
+				"day": "過去24時間の統計を表示しています。",
+				"week": "過去7日間の統計を表示しています。",
+				"month": "過去30日間の統計を表示しています。",
+				"year": "過去365日間の統計を表示しています。",
+				"all": "全期間の統計を表示しています。"
+			},
+			"rangeExceedsRetention": "履歴は {{days}} 日間保持されるため、この範囲には最大で直近 {{days}} 日分が表示されます。",
+			"retentionSettingsLink": "保持期間を変更"
+		},
+		"offlineBanner": {
+			"serverUnreachable": "サーバーに接続できません",
+			"retry": "再試行",
+			"retrying": "再試行中...",
+			"reconnected": "サーバーに正常に再接続しました。"
+		},
+		"egressBanner": {
+			"degraded": "Checkmate が信頼性ターゲットに到達できません。{{time}} 以降、外向き通信が停止しているようです。復旧するまでモニターの失敗はインシデントとして報告されません。",
+			"degradedNoTime": "Checkmate が信頼性ターゲットに到達できません。外向き通信が停止しているようです。復旧するまでモニターの失敗はインシデントとして報告されません。",
+			"degradedWorkers": "{{total}} 台中 {{degraded}} 台のワーカーが {{time}} 以降、外向き通信を失っています。復旧するまで、これらのワーカーでのモニターの失敗はインシデントとして報告されません。",
+			"degradedWorkersNoTime": "{{total}} 台中 {{degraded}} 台のワーカーが外向き通信を失っています。復旧するまで、これらのワーカーでのモニターの失敗はインシデントとして報告されません。"
+		},
+		"sidebar": {
+			"menu": {
+				"uptime": "稼働時間",
+				"pagespeed": "ページ速度",
+				"infrastructure": "インフラストラクチャ",
+				"docker": "Docker",
+				"notifications": "通知",
+				"checks": "チェック",
+				"incidents": "インシデント",
+				"statusPages": "ステータスページ",
+				"maintenance": "メンテナンス",
+				"logs": "ログ",
+				"settings": "設定",
+				"groups": {
+					"monitoring": "監視",
+					"alerting": "アラート",
+					"reporting": "レポート",
+					"configuration": "設定"
+				},
+				"dashboard": "ダッシュボード"
+			},
+			"bottomMenu": {
+				"support": "サポート",
+				"discussions": "ディスカッション",
+				"docs": "ドキュメント",
+				"changelog": "変更履歴"
+			},
+			"accountMenu": {
+				"profile": "プロフィール",
+				"password": "パスワード",
+				"team": "チーム"
+			},
+			"starPrompt": {
+				"title": "Checkmateにスターを付ける",
+				"description": "GitHubで最新リリースを確認し、コミュニティの成長に貢献しましょう"
+			},
+			"authFooter": {
+				"navControls": "コントロール",
+				"logOut": "ログアウト",
+				"roles": {
+					"superAdmin": "スーパー管理者",
+					"admin": "管理者",
+					"user": "ユーザー",
+					"demoUser": "デモユーザー"
+				}
+			},
+			"toggle": {
+				"collapse": "サイドバーを折りたたむ",
+				"expand": "サイドバーを展開する"
+			},
+			"cards": {
+				"forExample": "例",
+				"readDocs": "ドキュメントを読む",
+				"dashboard": {
+					"description": "ホームページです。モニターのステータス、現在ダウンしているモニター、モニター全体の稼働時間をカードで表示します。",
+					"examples": {
+						"first": "朝いちばんに開いて、ダウンしているものがないか確認できます。",
+						"second": "カードを好きな順番にドラッグし、不要なカードは非表示にできます。"
+					}
+				},
+				"uptime": {
+					"description": "サービスに到達できるかをスケジュールに沿って確認するモニターです。HTTP、ping、ポート、DNS、ハートビート、WebSocket、gRPC、ゲームサーバーに対応しています。",
+					"examples": {
+						"first": "ウェブサイトを毎分チェックし、応答がなくなったら通知する HTTP モニター。",
+						"second": "夜間バックアップが完了時に ping を送るハートビートモニター。ジョブが実行されなかったときに気づけます。"
+					}
+				},
+				"docker": {
+					"description": "Docker ホストごとに 1 つのモニターです。Checkmate はホスト上のすべてのコンテナを追跡し、それぞれにリソースのグラフとログがあります。",
+					"examples": {
+						"first": "自宅サーバーの Docker デーモンを接続し、任意のコンテナを開いて CPU、メモリ、ログを確認できます。",
+						"second": "ホスト上のどのコンテナが停止しているかをひと目で確認する。"
+					}
+				},
+				"infrastructure": {
+					"description": "サーバーの CPU、メモリ、ディスク、ネットワークのメトリクスです。各サーバーにインストールする Capture エージェントが収集します。",
+					"examples": {
+						"first": "サーバーのディスク使用率が 90% を超えたらアラートを受け取る。",
+						"second": "小さな自宅サーバーの CPU 温度をグラフで確認する。"
+					}
+				},
+				"pagespeed": {
+					"description": "スケジュールに沿ってページに Google Lighthouse を実行し、パフォーマンス、ユーザー補助、おすすめの方法、SEO のスコアを記録します。",
+					"examples": {
+						"first": "トップページのパフォーマンススコアを追跡し、表示を遅くしたリリースを見つける。",
+						"second": "ランディングページをモバイルとして監査し、スマートフォンでのスコアを確認する。"
+					}
+				},
+				"incidents": {
+					"description": "モニターがダウンしていた期間です。インシデントはモニターがダウンすると始まり、復旧するか誰かが解決すると終わります。",
+					"examples": {
+						"first": "昨夜 API がいつダウンし、どのくらい続き、いつ復旧したかを確認する。",
+						"second": "インシデントを手動で解決し、何で直ったかをコメントに残す。"
+					}
+				},
+				"notifications": {
+					"description": "アラートの送信先です。メール、Slack、Discord、Telegram、PagerDuty、Webhook などに対応しています。チャネルは一度設定すれば、いくつのモニターにも割り当てられます。",
+					"examples": {
+						"first": "Slack 通知を 1 つ設定し、本番環境のすべてのモニターに割り当てる。",
+						"second": "モニターに割り当てる前に、テストメッセージを送って Telegram ボットのトークンを確認する。"
+					}
+				},
+				"maintenance": {
+					"description": "選んだモニターをチェックしない計画済みの時間帯です。計画停止でインシデントやアラートが発生しません。1 回だけ、または毎日・毎週繰り返せます。",
+					"examples": {
+						"first": "データベースのバックアップ中に、毎週日曜日の午前 2 時に設定するメンテナンス時間帯。",
+						"second": "サーバー移行のための、土曜日の夜の 1 回限りの 2 時間のメンテナンス時間帯。"
+					}
+				},
+				"status": {
+					"description": "選んだモニターのステータスを表示する公開ページです。追加しなかったモニターは非公開のままです。",
+					"examples": {
+						"first": "障害中にサポートへ問い合わせる代わりに、お客様が確認できるページ。",
+						"second": "ロゴとブランドカラーを追加して、ページをサイトの一部のように見せる。"
+					}
+				},
+				"checks": {
+					"description": "モニターが記録したすべての結果です。チェックの成否、所要時間、エラーを確認できます。チェックは稼働時間の数値、グラフ、インシデントの元になります。",
+					"examples": {
+						"first": "モニターのチェックを先週の失敗に絞り込み、それぞれが返したエラーを確認する。",
+						"second": "一覧を 1 つのモニターと直近 1 日に絞り込み、失敗が始まった正確な時刻を確認する。"
+					}
+				},
+				"logs": {
+					"description": "Checkmate 自体の状態です。アプリケーションログ、ジョブキュー、サーバー診断を確認できます。管理者専用です。",
+					"examples": {
+						"first": "モニターが更新されなくなったら、ジョブキューがまだチェックを処理しているか確認する。",
+						"second": "アプリケーションログをエラーで絞り込み、何が失敗した原因かを調べる。"
+					}
+				},
+				"settings": {
+					"description": "個人の設定と、インスタンス全体の設定です。デフォルトのアラートしきい値、チェックの保持期間、メール、連携などがあります。",
+					"examples": {
+						"first": "チェック履歴の保持期間を変更する、または監査が制限されないよう Google PageSpeed の API キーを追加する。",
+						"second": "Checkmate がメールアラートの送信に使う SMTP サーバーを入力する。"
+					}
+				}
+			}
+		},
+		"starPrompt": {
+			"title": "Checkmateにスターを付ける",
+			"description": "GitHubで最新リリースを確認し、コミュニティの成長に貢献しましょう"
+		},
+		"pageHeader": {
+			"links": {
+				"support": "サポート",
+				"discussions": "ディスカッション",
+				"docs": "ドキュメント",
+				"changelog": "変更履歴"
+			},
+			"update": {
+				"available": "{{version}} が利用可能",
+				"tooltip": "Checkmate の新しいバージョンが利用可能です。リリースノートを表示します。"
+			}
+		},
+		"whatsNew": {
+			"eyebrow": "Checkmate {{version}} の新機能",
+			"stepCount": "{{current}} / {{total}}",
+			"goToStep": "ステップ {{step}} へ移動",
+			"skip": "スキップ",
+			"done": "完了",
+			"connectTag": "Checkmate Connect",
+			"connectHint": "スーパー管理者が{{settings}}でこのサーバーを登録します。",
+			"connectAskSuperadmin": "{{settings}}での設定をスーパー管理者に依頼してください。",
+			"connectCta": "Checkmate Connect を設定",
+			"steps": {
+				"dashboard": {
+					"title": "ダッシュボードが新しいホームページになりました",
+					"description": "Checkmate を開くと、モニターの状態、ダウンしているモニター、各モニターの稼働率を表示するダッシュボードが表示されます。管理者にはジョブキューと Checkmate の診断も表示されます。「{{arrange}}」でカードを好きな順に並べ替え、「{{editCards}}」で不要なカードを非表示にできます。"
+				},
+				"heartbeat": {
+					"title": "スケジュールされたジョブ向けのハートビートモニター",
+					"description": "cron ジョブ、バックアップ、スクリプトは実行のたびに Checkmate へ ping を送ります。アラート期間内に ping が届かないとモニターはダウンとなり、通知が送信されます。"
+				},
+				"remoteAccess": {
+					"title": "ポートを開けずにどこからでも Checkmate を開く",
+					"description": "Checkmate Connect を使うと、このサーバーは送信方向のトンネルを開いたままにします。受信ポートを開けたり VPN を設定したりせずに、Connect アドレスからアクセスできます。"
+				},
+				"backups": {
+					"title": "暗号化したクラウドバックアップをスケジュール",
+					"description": "1日、3日、7日ごとに、データベース全体または設定のみを Checkmate Connect にバックアップします。データはアップロード前にこのサーバーで暗号化されます。バックアップは{{settings}}から復元できます。"
+				},
+				"intervals": {
+					"title": "1時間ごと、または1日1回モニターをチェック",
+					"description": "モニターを 1、2、6、12 時間ごと、または1日1回実行できるようになりました。希望の間隔がリストにない場合は入力してください。長い間隔は、PageSpeed のように毎分のチェックが不要なモニターに向いています。"
+				}
+			},
+			"scene": {
+				"heartbeat": {
+					"monitorName": "夜間バックアップ",
+					"subtitle": "{{type}} · アラート期間 {{window}}",
+					"downTitle": "{{name}} がダウンしています",
+					"pingNotReceived": "ping を受信していません"
+				},
+				"remote": {
+					"network": "あなたのネットワーク",
+					"server": "Checkmate サーバー",
+					"tunnel": "送信トンネル",
+					"noInbound": "受信ポートは閉じています",
+					"laptop": "あなたのノートPC"
+				},
+				"backup": {
+					"encrypted": "アップロード前にここで暗号化。クラウドには暗号文のみ保存されます。",
+					"database": "データベース",
+					"connect": "Connect"
+				},
+				"interval": {
+					"createMonitor": "モニターを作成",
+					"checksInADay": "1日のチェック回数",
+					"checksPerDay_other": "1日 {{formatted}} 回のチェック",
+					"nextCheck": "次のチェックまで {{interval}}"
+				}
+			}
+		},
+		"notifications": {
+			"title": "通知",
+			"empty": "新しい通知はありません",
+			"showRecent": "過去1週間を表示",
+			"emptyRecent": "過去1週間のインシデントはありません",
+			"newIncidents": "新しいインシデント: {{count}}"
+		}
+	},
+	"pages": {
+		"proxies": {
+			"header": {
+				"title": "プロキシ",
+				"description": "HTTPモニタリングのトラフィックをルーティングするプロキシサーバーを管理します。"
+			},
+			"fallback": {
+				"title": "プロキシがまだありません",
+				"description": "HTTPモニターのチェックをプロキシサーバー経由でルーティングします。プロキシを作成すると、個々のモニターで選択したり、設定でグローバルのデフォルトに指定したりできます。",
+				"actionButton": "プロキシを作成"
+			},
+			"form": {
+				"name": {
+					"title": "プロキシ名",
+					"description": "このプロキシを識別するためのわかりやすい名前",
+					"optionName": "プロキシ名",
+					"placeholder": "マイプロキシ"
+				},
+				"server": {
+					"title": "プロキシサーバー",
+					"description": "プロキシサーバーの接続先です。Checkmateが接続に使用するプロトコル、ホスト名またはIPアドレス、待ち受けポートを設定します。",
+					"option": {
+						"protocol": {
+							"label": "プロトコル"
+						},
+						"host": {
+							"label": "ホスト名 / IPアドレス",
+							"placeholder": "proxy.example.com"
+						},
+						"port": {
+							"label": "ポート"
+						}
+					}
+				},
+				"auth": {
+					"title": "認証",
+					"description": "任意。プロキシサーバーがBasic認証を必要とする場合のみ入力してください。",
+					"option": {
+						"username": {
+							"label": "ユーザー名",
+							"placeholder": "プロキシのユーザー名"
+						},
+						"password": {
+							"label": "パスワード"
+						}
+					}
+				}
+			},
+			"table": {
+				"headers": {
+					"protocol": "プロトコル",
+					"host": "ホスト",
+					"port": "ポート"
+				}
+			}
+		},
+		"notFound": {
+			"title": "おっと！お寿司を落としてしまいました！",
+			"subtitle": "URLが存在しないか、アクセス権限がありません。"
+		},
+		"account": {
+			"tabs": {
+				"profile": "プロフィール",
+				"password": "パスワード",
+				"team": "チーム"
+			},
+			"form": {
+				"name": {
+					"title": "名前",
+					"description": "個人情報を更新"
+				},
+				"photo": {
+					"title": "プロフィール写真",
+					"description": "プロフィール画像をアップロード"
+				},
+				"currentPassword": {
+					"title": "現在のパスワード",
+					"description": "本人確認のために現在のパスワードを入力してください",
+					"option": {
+						"label": "現在のパスワード",
+						"placeholder": "現在のパスワードを入力"
+					}
+				},
+				"newPassword": {
+					"title": "新しいパスワード",
+					"description": "8文字以上の強力なパスワードを選択してください",
+					"option": {
+						"newPassword": {
+							"label": "新しいパスワード",
+							"placeholder": "新しいパスワードを入力"
+						},
+						"confirm": {
+							"label": "パスワードを確認",
+							"placeholder": "新しいパスワードを確認"
+						}
+					}
+				},
+				"deleteAccount": {
+					"title": "アカウントを削除",
+					"description": "この操作は永久的で元に戻せません"
+				}
+			},
+			"team": {
+				"filter": {
+					"placeholder": "ロールでフィルター",
+					"all": "すべて",
+					"admin": "管理者",
+					"member": "メンバー"
+				},
+				"table": {
+					"headers": {
+						"email": "メールアドレス",
+						"role": "ロール",
+						"created": "作成日"
+					}
+				},
+				"addMember": {
+					"title": "新しいチームメンバーを登録",
+					"description": "新しいユーザーアカウントを作成します。作成後、認証情報を安全に共有してください。"
+				},
+				"invite": {
+					"title": "チームメンバーを招待",
+					"description": "チームへの招待を送信",
+					"email": {
+						"label": "メールアドレス",
+						"placeholder": "メールアドレスを入力"
+					},
+					"role": {
+						"label": "ロール",
+						"placeholder": "ロールを選択"
+					},
+					"linkLabel": "招待リンク"
+				},
+				"fallback": {
+					"title": "チームメンバーがまだいません",
+					"description": "メールでチームメイトを招待するか、直接追加してください。参加すると、役割とともにここに表示されます。"
+				}
+			},
+			"header": {
+				"title": "アカウント",
+				"description": "プロファイル、パスワード、チーム、ワークスペースの設定を管理します。"
+			}
+		},
+		"auth": {
+			"brandPanel": {
+				"eyebrow": "オープンソースのインフラ監視",
+				"tagline": "サーバーのすべての動きを見守ろう。",
+				"description": "稼働状況、応答時間、インシデントをリアルタイムで追跡 - セルフホスト型で完全にあなたのもの。"
+			},
+			"common": {
+				"passwordRules": {
+					"length": {
+						"beginning": "少なくとも",
+						"highlighted": "8文字である必要があります"
+					},
+					"lowercase": {
+						"beginning": "少なくとも",
+						"highlighted": "1つの小文字を含む必要があります"
+					},
+					"match": {
+						"beginning": "パスワードの確認とパスワードは",
+						"highlighted": "一致する必要があります"
+					},
+					"number": {
+						"beginning": "少なくとも",
+						"highlighted": "1つの数字を含む必要があります"
+					},
+					"special": {
+						"beginning": "少なくとも",
+						"highlighted": "1つの特殊文字を含む必要があります"
+					},
+					"uppercase": {
+						"beginning": "少なくとも",
+						"highlighted": "1つの大文字を含む必要があります"
+					}
+				},
+				"form": {
+					"option": {
+						"email": {
+							"label": "メールアドレス",
+							"placeholder": "me@example.com"
+						},
+						"password": {
+							"label": "パスワード",
+							"placeholder": "********"
+						},
+						"confirmPassword": {
+							"label": "パスワードを確認"
+						}
+					}
+				}
+			},
+			"login": {
+				"title": "Checkmateへようこそ！",
+				"subtitle": "ログインして続行",
+				"submit": "ログイン",
+				"links": {
+					"forgotPassword": {
+						"text": "パスワードをお忘れですか？",
+						"linkText": "パスワードをリセット"
+					},
+					"register": {
+						"text": "アカウントをお持ちでないですか？",
+						"linkText": "こちらから登録"
+					}
+				}
+			},
+			"register": {
+				"title": "Checkmateへようこそ！",
+				"subtitle": "サインアップして始めましょう",
+				"submit": "登録",
+				"form": {
+					"option": {
+						"setupToken": {
+							"label": "セットアップトークン",
+							"placeholder": "サーバーに設定されている SETUP_TOKEN の値"
+						}
+					}
+				},
+				"setupNotice": "このページは初期セットアップ中のみ利用できます。スーパー管理者が登録されると、追加のユーザーはチーム設定から招待できます。"
+			},
+			"forgotPassword": {
+				"title": "パスワードをお忘れですか？",
+				"subtitle": "ご安心ください。リセット手順をお送りします。",
+				"submit": "リカバリーをリクエスト",
+				"links": {
+					"login": {
+						"text": "戻る：",
+						"linkText": "ログイン"
+					}
+				}
+			},
+			"setNewPassword": {
+				"title": "パスワードをリセット",
+				"subtitle": "新しいパスワードは以前使用したパスワードと異なる必要があります。"
+			}
+		},
+		"checks": {
+			"selects": {
+				"monitor": {
+					"all": "すべてのモニター"
+				},
+				"status": {
+					"all": "すべて",
+					"down": "ダウン",
+					"up": "アップ",
+					"degraded": "外向き通信の低下"
+				}
+			},
+			"table": {
+				"empty": "この期間にダウンチェックはありません",
+				"egressDegraded": "外向き通信の低下",
+				"headers": {
+					"statusCode": "ステータスコード",
+					"location": "ロケーション"
+				}
+			},
+			"fallback": {
+				"title": "チェックがまだありません",
+				"description": "モニターを作成すると、すべてのステータスプローブと応答時間がここにチェックとして表示されます。"
+			},
+			"header": {
+				"title": "チェック",
+				"description": "Checkmateがモニターに対して実行するすべてのプローブが、ステータスコードと応答時間とともにここに表示されます。"
+			}
+		},
+		"common": {
+			"monitors": {
+				"actions": {
+					"configure": "設定",
+					"delete": "削除",
+					"generateToken": "トークンを生成",
+					"details": "詳細",
+					"incidents": "インシデント",
+					"inviteMember": "メンバーを招待",
+					"openSite": "サイトを開く",
+					"pause": "一時停止",
+					"resume": "再開",
+					"addToGroup": "グループに追加",
+					"moveToGroup": "グループに移動",
+					"removeFromGroup": "グループから削除",
+					"selectAll": "すべてのモニターを選択",
+					"selectMonitor": "{{name}} を選択",
+					"bulkSelected_one": "{{count}} 個のモニターが選択されました",
+					"bulkSelected_other": "{{count}} 個のモニターが選択されました"
+				},
+				"statBoxes": {
+					"activeFor": "稼働期間",
+					"checkingEvery": "{{interval}}ごとにチェック",
+					"certificateExpiry": "証明書の有効期限",
+					"domainExpiry": "ドメインの有効期限",
+					"lastCheck": "最終チェック",
+					"lastResponseTime": "最終応答時間",
+					"serviceIsDown": "サービスがダウンしています"
+				},
+				"status": {
+					"down": "ダウン",
+					"breached": "しきい値超過",
+					"initializing": "初期化中",
+					"maintenance": "メンテナンス中",
+					"paused": "一時停止中",
+					"total": "合計",
+					"up": "稼働中",
+					"degraded": "外向き通信の低下"
+				},
+				"monitorTypes": {
+					"optionDocker": "Docker",
+					"optionGame": "ゲーム",
+					"optionHttp": "HTTP(S)",
+					"optionPing": "Ping",
+					"optionPort": "ポート",
+					"optionPagespeed": "PageSpeed",
+					"optionHardware": "インフラストラクチャ",
+					"optionGrpc": "gRPC",
+					"optionWebSocket": "WebSocket",
+					"optionDns": "DNS",
+					"optionHeartbeat": "ハートビート"
+				},
+				"bulkPause": {
+					"paused_one": "{{count}} 個のモニターを一時停止しました",
+					"paused_other": "{{count}} 個のモニターを一時停止しました",
+					"resumed_one": "{{count}} 個のモニターを再開しました",
+					"resumed_other": "{{count}} 個のモニターを再開しました",
+					"alreadyPaused_one": "選択したモニターはすでに一時停止されています",
+					"alreadyPaused_other": "選択したすべてのモニターはすでに一時停止されています",
+					"alreadyRunning_one": "選択したモニターはすでに実行中です",
+					"alreadyRunning_other": "選択したすべてのモニターはすでに実行中です",
+					"partialFailure": "{{successCount}} 個のモニターが更新されましたが、{{failedCount}} 個はジョブキューとの同期に失敗しました"
+				},
+				"groups": {
+					"ungrouped": "グループなし",
+					"monitorCount_one": "{{count}} 件のモニター",
+					"monitorCount_other": "{{count}} 件のモニター",
+					"headline": {
+						"allUp": "すべて稼働中",
+						"down": "{{count}} 件ダウン",
+						"breached": "{{count}} 件がしきい値超過",
+						"checking": "確認中",
+						"maintenance": "メンテナンス中",
+						"paused": "一時停止中",
+						"partlyPaused": "一部一時停止中"
+					},
+					"counts": {
+						"up": "稼働中",
+						"down": "ダウン",
+						"breached": "しきい値超過",
+						"paused": "一時停止",
+						"initializing": "初期化中",
+						"maintenance": "メンテナンス中"
+					}
+				}
+			}
+		},
+		"createMonitor": {
+			"form": {
+				"advanced": {
+					"description": "高度なユースケース向けのオプション設定",
+					"option": {
+						"method": {
+							"label": "リクエストメソッド",
+							"description": {
+								"GET": "GETはボディを含むレスポンス全体を取得します。高度なマッチングに完全対応しています。",
+								"HEAD": "HEADはレスポンスヘッダーのみを取得し、対象への負荷を軽減します。ステータスコードのマッチングには対応していますが、ボディがないため高度なマッチングには対応していません。"
+							}
+						},
+						"advancedMatching": {
+							"label": "高度なマッチングを使用"
+						},
+						"expectedValue": {
+							"label": "期待値"
+						},
+						"jsonPath": {
+							"description": "この式はレスポンスのJSONデータに対して評価され、結果は期待値とのマッチングに使用されます。クエリ言語のドキュメントは<jmesLink>jmespath.org</jmesLink>をご参照ください。",
+							"label": "JSONPath式"
+						},
+						"matchMethod": {
+							"label": "マッチ方法",
+							"equal": "等しい",
+							"include": "含む",
+							"regex": "正規表現"
+						},
+						"customUpCodes": {
+							"label": "許可するステータスコード",
+							"description": "成功とみなす2xx以外のコードを追加してください。"
+						}
+					},
+					"title": "詳細設定"
+				},
+				"frequency": {
+					"description": "このモニターのステータスをどのくらいの頻度で確認しますか？",
+					"customHint": "一覧にない場合は、任意の数値を入力してから秒・分・時間・日を選択してください。",
+					"option": {
+						"frequency": {
+							"label": "チェック頻度",
+							"value": {
+								"fifteenMinutes": "15分",
+								"fifteenSeconds": "15秒",
+								"fiveMinutes": "5分",
+								"fourMinutes": "4分",
+								"oneMinute": "1分",
+								"tenMinutes": "10分",
+								"thirtyMinutes": "30分",
+								"thirtySeconds": "30秒",
+								"threeMinutes": "3分",
+								"twoMinutes": "2分"
+							}
+						}
+					},
+					"heartbeat": {
+						"title": "アラート期間",
+						"description": "このモニターをダウンとみなすまで、ping をどれくらい待ちますか？",
+						"label": "ping がない場合にアラートするまでの時間",
+						"hint": "ジョブのスケジュールに余裕を持たせて選んでください（例：1 時間ごとのジョブなら 65 分）。"
+					},
+					"title": "チェック頻度"
+				},
+				"general": {
+					"url": {
+						"alert": "今後のチェックでは新しいURLが使用されます。このモニターの履歴データは保持されますが、それらは以前のURLから収集されたものです。"
+					},
+					"option": {
+						"host": {
+							"label": "ホスト",
+							"placeholder": "192.168.1.100 または example.com"
+						},
+						"name": {
+							"label": "表示名",
+							"placeholder": "例: My Website"
+						},
+						"secret": {
+							"label": "認証シークレット",
+							"placeholder": "シークレットキーを入力"
+						},
+						"url": {
+							"label": "URL",
+							"placeholder": "https://www.google.com"
+						},
+						"proxyMode": {
+							"label": "プロキシ",
+							"value": {
+								"inheritDirect": "デフォルト（直接接続）",
+								"inheritGlobal": "デフォルト（{{name}}）",
+								"none": "プロキシを使用しない",
+								"custom": "カスタムプロキシ"
+							},
+							"description": {
+								"inheritDirect": "グローバルプロキシが設定されていないため、直接接続します。後でグローバルプロキシが設定されると、このモニターはそれを使用します。",
+								"inheritGlobal": "グローバルプロキシの設定を使用します",
+								"none": "後でグローバルプロキシが有効になっても、常に直接接続します。",
+								"custom": "このモニターのチェックを特定のプロキシ経由でルーティングします。グローバルプロキシより優先されます。"
+							}
+						},
+						"proxy": {
+							"label": "プロキシサーバー"
+						},
+						"game": {
+							"label": "ゲームを選択",
+							"placeholder": "ゲームを選択"
+						},
+						"port": {
+							"label": "監視するポート",
+							"placeholder": "80"
+						},
+						"grpcServiceName": {
+							"label": "サービス名",
+							"placeholder": "例: my.service.v1（全体のヘルスチェックの場合は空欄）"
+						},
+						"wsUrl": {
+							"label": "WebSocket URL",
+							"placeholder": "wss://example.com/socket"
+						},
+						"captureUrl": {
+							"label": "Capture エンドポイント",
+							"placeholder": "http://192.168.1.10:5001/api/v1/metrics"
+						},
+						"dnsRecordType": {
+							"label": "DNSレコードタイプ",
+							"value": {
+								"A": "A",
+								"AAAA": "AAAA",
+								"CNAME": "CNAME",
+								"MX": "MX",
+								"NS": "NS",
+								"TXT": "TXT"
+							}
+						},
+						"dnsServer": {
+							"label": "DNSサーバー",
+							"placeholder": "8.8.8.8"
+						},
+						"strategy": {
+							"desktop": "デスクトップ",
+							"label": "ストラテジー",
+							"mobile": "モバイル"
+						},
+						"dockerHost": {
+							"label": "Docker ホスト",
+							"placeholder": "unix:///var/run/docker.sock"
+						}
+					},
+					"title": "一般設定",
+					"description": {
+						"http": "監視するURLまたはIPを入力し（例: https://example.com/ または 192.168.1.100）、ダッシュボードに表示される表示名を追加してください。",
+						"ping": "pingするIPアドレスまたはホスト名を入力（例: 192.168.1.100 または example.com）し、ダッシュボードに表示される明確な表示名を追加。",
+						"port": "サーバーのURLまたはIP、ポート番号、ダッシュボードに表示される明確な表示名を入力。",
+						"docker": "コンテナのDocker IDを入力。Docker IDは64文字のフルDocker IDである必要があります。docker inspect <short_id>を実行してフルコンテナIDを取得できます。",
+						"game": "Ping を実行する IP アドレスまたはホスト名とポート番号（例: 192.168.1.100 や example.com）を入力し、ゲームタイプを選択してください。一部のゲームでは設定ファイルでサーバークエリを有効にする必要があります — ゲームサーバーのドキュメントを確認してください。プロトコルの詳細は<gamedigLink>サポートされているゲームの一覧</gamedigLink>をご覧ください。",
+						"pagespeed": "Webサイトのページ読み込みパフォーマンス、Core Web Vitals、最適化スコアを追跡します。",
+						"grpc": "gRPCサーバーのホスト名とポートを入力し、必要に応じてヘルスチェック用のサービス名を指定し、表示名を追加してください。",
+						"websocket": "監視するWebSocket URLを入力し（例: wss://example.com/socket）、表示名を追加してください。",
+						"hardware": "インフラの CPU、メモリ、ディスク使用率、温度を監視します。Capture エンドポイント URL には完全なパス /api/v1/metrics を含める必要があります (例: http://192.168.1.10:5001/api/v1/metrics)。認証シークレットにはトークン文字列のみを貼り付けてください — 'Bearer' は含めないでください。",
+						"dns": "特定のDNSサーバーが応答しているかを監視します。",
+						"heartbeat": "ダッシュボードに表示されるわかりやすい表示名を追加してください。保存後、ping URL はモニターの詳細ページに表示されます。"
+					},
+					"heartbeatAutoCreate": "ジョブがハートビートモニターを自動で作成することもできます。ping URL に <code>?create=true</code> を追加してください。"
+				},
+				"headers": {
+					"title": "リクエストヘッダー",
+					"description": "このモニターのすべてのリクエストとともに送信されるカスタムヘッダー。リクエストが別のオリジンにリダイレクトされるとヘッダーは破棄されるため、最終的なURLを指定してください。",
+					"option": {
+						"name": {
+							"placeholder": "ヘッダー名"
+						},
+						"value": {
+							"placeholder": "ヘッダーの値",
+							"stored": "保存済み。空欄のままにすると保持されます"
+						},
+						"addButton": "ヘッダーを追加",
+						"removeAriaLabel": "ヘッダーを削除"
+					}
+				},
+				"ignoreTls": {
+					"description": "HTTPS接続のTLS/SSL証明書検証を設定します。",
+					"option": {
+						"tls": {
+							"label": "TLS/SSLエラーを無視"
+						}
+					},
+					"title": "TLS/SSL設定"
+				},
+				"incidents": {
+					"description": "スライディングウィンドウを使用してモニターのダウンを判定します。スライディングウィンドウ内のチェックの割合が指定値を満たした場合にのみ、モニターのステータスが変更されます。",
+					"option": {
+						"checks": {
+							"label": "スライディングウィンドウ内のチェック数"
+						},
+						"percentage": {
+							"label": "モニターのステータスが変更される前に、スライディングウィンドウ内のチェックの何パーセントが失敗/成功する必要がありますか？"
+						}
+					},
+					"title": "インシデント"
+				},
+				"notifications": {
+					"description": "使用する通知チャンネルを選択してください",
+					"title": "通知"
+				},
+				"tags": {
+					"description": "このモニターに適用するタグを選択してください",
+					"title": "タグ"
+				},
+				"type": {
+					"description": "実行するチェックの種類を選択",
+					"optionDockerDescription": "Dockerを使用してコンテナが稼働しているか監視します。",
+					"optionGameDescription": "特定のゲームサーバーがオンラインかどうかを監視します。",
+					"optionGrpcDescription": "標準のHealth Checking Protocolを使用してgRPCサービスを監視します。",
+					"optionWebSocketDescription": "WebSocketエンドポイントの接続状態と応答時間を監視します。",
+					"optionHttpDescription": "HTTP(S)を使用してWebサイトまたはAPIエンドポイントを監視します。",
+					"optionPingDescription": "ICMP Pingを使用してサーバーがオンラインかどうかを監視します。",
+					"optionPortDescription": "サーバーの特定のポートが開いているかどうかを監視します。",
+					"title": "タイプ",
+					"optionDnsDescription": "特定のDNSサーバーが応答しているかを監視します。",
+					"optionHeartbeatDescription": "cron ジョブやスケジュールされたタスクからの通知が途絶えたときにアラートを受け取ります。"
+				},
+				"thresholds": {
+					"title": "アラートしきい値",
+					"description": "このハードウェアモニターでアラートがトリガーされるしきい値を定義します。",
+					"option": {
+						"cpuThreshold": {
+							"label": "CPUアラートしきい値（%）"
+						},
+						"memoryThreshold": {
+							"label": "メモリアラートしきい値（%）"
+						},
+						"diskThreshold": {
+							"label": "ディスクアラートしきい値（%）"
+						},
+						"tempThreshold": {
+							"label": "温度アラートしきい値（°C）"
+						}
+					}
+				},
+				"geoChecks": {
+					"title": "地理分散チェック",
+					"description": "複数の地理的ロケーションからチェックを実行し、グローバルな可用性とパフォーマンスを監視します。",
+					"option": {
+						"enabled": {
+							"label": "地理分散チェックを有効化"
+						},
+						"locations": {
+							"label": "ロケーション",
+							"placeholder": "ロケーションを選択",
+							"options": {
+								"EU": "ヨーロッパ",
+								"NA": "北米",
+								"AS": "アジア",
+								"SA": "南米",
+								"AF": "アフリカ",
+								"OC": "オセアニア"
+							}
+						},
+						"interval": {
+							"label": "チェック間隔",
+							"value": {
+								"fiveMinutes": "5分",
+								"tenMinutes": "10分",
+								"fifteenMinutes": "15分",
+								"thirtyMinutes": "30分"
+							}
+						}
+					}
+				},
+				"stats": {
+					"title": "モニター履歴",
+					"description": "チームのすべての監視履歴と統計をクリアします。この操作は元に戻せません。",
+					"buttonText": "すべての統計をクリア",
+					"dialog": {
+						"title": "すべての監視履歴をクリアしますか？",
+						"description": "チームのすべての監視履歴、統計、チェックデータが完全に削除されます。この操作は元に戻せません。",
+						"confirm": "はい、すべての統計をクリア"
+					}
+				},
+				"dockerLogs": {
+					"title": "コンテナのログ",
+					"description": "チェックごとに、このホスト上のすべてのコンテナから最新のログ行を収集します。ログは 7 日間保持されます。出力の多いコンテナがあるホストでは、データベース容量を節約するためにオフのままにしてください。",
+					"option": {
+						"enabled": {
+							"label": "コンテナのログを収集する"
+						}
+					}
+				},
+				"dockerAlerts": {
+					"title": "コンテナのアラート",
+					"description": "このホスト上のいずれかのコンテナが停止している、またはヘルスチェックに失敗している間、このホストを違反状態として扱い、状態が変化したときに通知します。終了コード 0 で終了したコンテナは停止として数えません。Capture は終了コードを報告しないため、Capture ホストでは停止したコンテナはすべて数えられます。",
+					"option": {
+						"onStopped": {
+							"label": "コンテナが停止したときに通知する"
+						},
+						"onUnhealthy": {
+							"label": "コンテナが異常なときに通知する"
+						}
+					}
+				},
+				"dockerTls": {
+					"title": "TLS 認証情報",
+					"description": "相互 TLS でリモートの Docker デーモンに接続します。docker --tlsverify に渡す PEM ファイルを貼り付けてください。クライアント鍵は保存前に暗号化され、以後表示されることはありません。",
+					"option": {
+						"ca": {
+							"label": "CA 証明書",
+							"placeholder": "-----BEGIN CERTIFICATE-----"
+						},
+						"cert": {
+							"label": "クライアント証明書",
+							"placeholder": "-----BEGIN CERTIFICATE-----"
+						},
+						"key": {
+							"label": "クライアント鍵",
+							"placeholder": "-----BEGIN PRIVATE KEY-----"
+						},
+						"ignoreTls": {
+							"label": "TLS/SSL エラーを無視する",
+							"description": "デーモンの証明書の検証を省略するため、CA 証明書は任意になります。デーモンがクライアントを検証するため、クライアント証明書と鍵は引き続き必要です。"
+						},
+						"useTls": {
+							"label": "TLS を使用",
+							"plainWarning": "TLS を使用しない場合、Checkmate は通常の TCP で接続します（デフォルトポート 2375）。接続は暗号化も認証もされないため、信頼できるネットワークでのみ使用してください。"
+						}
+					}
+				},
+				"heartbeatSlug": {
+					"label": "スラッグ",
+					"hint": "ping URL でこのモニターを識別します。英小文字、数字、ハイフンが使えます。",
+					"editAlert": "スラッグを変更すると ping URL が変わります。現在の URL を使っているジョブは動作しなくなります。"
+				},
+				"group": {
+					"title": "グループ",
+					"description": "このモニターをグループに入れると、モニター一覧の専用セクションに表示されます。グループは設定で作成します。グループに入れない場合は空のままにしてください。",
+					"option": {
+						"name": {
+							"label": "グループ",
+							"placeholder": "グループを選択"
+						}
+					}
+				}
+			}
+		},
+		"editUser": {
+			"form": {
+				"roles": {
+					"title": "ロール",
+					"description": "ユーザーにロールを割り当てます。複数のロールを選択できます。"
+				}
+			},
+			"dialog": {
+				"removeUser": {
+					"title": "ユーザーを削除",
+					"content": "{{name}}をチームから削除してもよろしいですか？この操作は元に戻せません。"
+				}
+			}
+		},
+		"incidents": {
+			"fallback": {
+				"title": "インシデントなし — すべてのシステムが正常です",
+				"description": "モニターがダウンまたは復旧すると、タイミング、モニターの詳細、解決履歴とともにここに表示されます。"
+			},
+			"dialog": {
+				"resolveIncident": {
+					"title": "インシデントを解決",
+					"option": {
+						"comment": {
+							"label": "コメント（任意）",
+							"placeholder": "解決に関するコメントを追加..."
+						}
+					}
+				},
+				"details": {
+					"analysis": "インシデント分析",
+					"comment": "コメント:",
+					"detailsLabel": "詳細",
+					"downtime": "ダウンタイム:",
+					"message": "メッセージ:",
+					"monitor": "モニター:",
+					"overview": "概要",
+					"resolutionDetails": "解決の詳細",
+					"resolutionType": "タイプ:",
+					"resolutionTypes": {
+						"automatic": "自動",
+						"manual": "手動"
+					},
+					"resolve": "インシデントを解決",
+					"resolvedAt": "解決日時:",
+					"resolvedBy": "解決者:",
+					"startedAt": "開始日時:",
+					"status": "ステータス:",
+					"statusCode": "ステータスコード:",
+					"timeline": "タイムライン",
+					"title": "インシデント詳細",
+					"url": "URL:"
+				}
+			},
+			"filters": {
+				"allMonitors": "すべてのモニター",
+				"monitor": "モニター",
+				"resolutionType": "解決タイプ",
+				"resolutionTypes": {
+					"manual": "手動",
+					"automatic": "自動",
+					"all": "すべて"
+				}
+			},
+			"summaryCard": {
+				"activeIncidents": {
+					"title": "アクティブなインシデント",
+					"active_zero": "アクティブなインシデントはありません",
+					"active_one": "{{count}}件のアクティブなインシデント",
+					"active_other": "{{count}}件のアクティブなインシデント"
+				},
+				"incidentStats": {
+					"avgResolutionTime": "平均解決時間",
+					"mostAffectedMonitor": "最も影響を受けたモニター",
+					"title": "インシデント統計",
+					"totalIncidents": "インシデント合計"
+				},
+				"latestIncidents": {
+					"title": "最新のインシデント"
+				}
+			},
+			"table": {
+				"actions": {
+					"details": "詳細",
+					"goToMonitor": "モニターへ移動",
+					"resolveManually": "手動で解決"
+				},
+				"activeIncidents": "アクティブなインシデント",
+				"headers": {
+					"endTime": "終了時刻",
+					"resolutionType": "解決タイプ",
+					"startTime": "開始時刻",
+					"statusCode": "ステータスコード"
+				},
+				"resolvedIncidents": "解決済みインシデント",
+				"status": {
+					"active": "アクティブ",
+					"resolved": "解決済み"
+				}
+			},
+			"header": {
+				"title": "インシデント",
+				"description": "モニターがダウンまたは復旧すると、インシデントがタイミング、モニターの詳細、解決履歴とともにここに表示されます。"
+			}
+		},
+		"infrastructure": {
+			"charts": {
+				"labels": {
+					"disk": "ディスク使用率",
+					"loopbackOnlyNotice": "Captureからはコンテナのネットワークインターフェースしか見えず、いずれも実際のトラフィックを流していません。これは、Captureが自身のネットワーク名前空間しか観測できないコンテナ内で動作している場合には正常です。ホストのような名前のインターフェース（eth0、ens3）はコンテナの仮想インターフェースであり、ホストのものではありません。実際のネットワークアクティビティを確認するには、Captureをホスト上で直接実行してください。",
+					"temp": "温度",
+					"sensor": "センサー {{number}}",
+					"available": "利用可能"
+				}
+			},
+			"disks": {
+				"inodeUsage": "inode 使用率",
+				"space": "容量",
+				"inodes": "inode",
+				"throughput": "読み取り・書き込み速度",
+				"queueDepth": "I/O キューの深さ",
+				"read": "読み取り",
+				"write": "書き込み"
+			},
+			"network": {
+				"throughput": "スループット",
+				"packets": "1 秒あたりのパケット数",
+				"errors": "エラーとドロップ",
+				"sent": "送信",
+				"received": "受信",
+				"errIn": "受信エラー",
+				"errOut": "送信エラー",
+				"dropIn": "受信ドロップ",
+				"dropOut": "送信ドロップ",
+				"fifoIn": "受信 FIFO エラー",
+				"fifoOut": "送信 FIFO エラー"
+			},
+			"raid": {
+				"state": "状態",
+				"level": "レベル",
+				"disks": "ディスク",
+				"degradedDisks": "劣化ディスク",
+				"syncAction": "同期アクション",
+				"syncProgress": "同期の進行状況",
+				"member": "メンバー",
+				"time": "時刻"
+			},
+			"agentErrors": {
+				"title": "エージェントが読み取れなかった値"
+			},
+			"gauges": {
+				"cpu": {
+					"lowerLabel": "最大周波数",
+					"title": "CPU使用率",
+					"upperLabel": "現在の周波数"
+				},
+				"disk": {
+					"lowerLabel": "空き",
+					"upperLabel": "使用済み"
+				},
+				"memory": {
+					"title": "メモリ使用率",
+					"upperLabel": "使用済み"
+				}
+			},
+			"statBoxes": {
+				"cpuFrequency": "CPU周波数",
+				"cpuLogical": "CPU（論理）",
+				"cpuPhysical": "CPU（物理）",
+				"memory": "メモリ",
+				"os": "OS",
+				"host": "ホスト",
+				"kernel": "カーネル",
+				"agent": "エージェント",
+				"maxFrequency": "最大周波数"
+			},
+			"table": {
+				"headers": {
+					"cpu": "CPU",
+					"disk": "ディスク",
+					"memory": "メモリ"
+				}
+			},
+			"tabs": {
+				"labels": {
+					"network": "ネットワーク",
+					"overview": "概要",
+					"disks": "ディスク",
+					"raid": "RAID"
+				}
+			},
+			"fallback": {
+				"actionButton": "モニターを作成！",
+				"title": "インフラモニターがまだありません",
+				"description": "サーバーのパフォーマンスを追跡し、ボトルネックを特定し、リアルタイムのインフラ監視で信頼性を確保します。"
+			},
+			"header": {
+				"title": "インフラ監視",
+				"description": "サーバーのパフォーマンスを追跡し、ボトルネックを特定し、リアルタイムのインフラ監視で信頼性を確保します。"
+			}
+		},
+		"apiKeys": {
+			"fallback": {
+				"title": "APIキーはまだありません",
+				"description": "Home Assistant などの別のツールがこの Checkmate を読み取ったり管理したりできるように、APIキーを作成します。",
+				"actionButton": "APIキーを作成"
+			},
+			"table": {
+				"headers": {
+					"access": "アクセス権",
+					"created": "作成日時",
+					"lastUsed": "最終使用",
+					"expires": "有効期限"
+				},
+				"never": "なし"
+			},
+			"access": {
+				"read": {
+					"label": "読み取り専用",
+					"description": "閲覧のみで、何も変更しません。"
+				},
+				"readWrite": {
+					"label": "読み取りと書き込み",
+					"description": "作成・変更・削除もできます。"
+				}
+			},
+			"role": {
+				"user": {
+					"description": "チームメンバーなら誰でも見られるものを閲覧できます：モニター、チェック、インシデント、メンテナンスウィンドウ、通知チャンネル、ステータスページ、タグ。"
+				},
+				"admin": {
+					"description": "管理者だけが見られるものも閲覧できます：サーバー診断、Docker コンテナのログ、モニターのシークレットを含むモニターのエクスポート。何かを変更するには必要です。"
+				}
+			},
+			"form": {
+				"name": {
+					"title": "名前",
+					"description": "このキーを見分けるための名前（使用するツール名など）。",
+					"optionName": "名前",
+					"placeholder": "Home Assistant"
+				},
+				"access": {
+					"title": "スコープ",
+					"description": "このキーが読み取りだけできるか、変更もできるか。"
+				},
+				"role": {
+					"title": "ロール",
+					"description": "このキーが誰の視点を持つか。"
+				}
+			},
+			"created": {
+				"title": "新しいAPIキー",
+				"description": "Checkmate API へのリクエストで、このキーを bearer トークンとして使用してください。",
+				"keyLabel": "APIキー",
+				"copyNow": "このキーを今すぐコピーしてください。表示されるのは一度だけで、再度確認することはできません。",
+				"done": "完了"
+			},
+			"mcp": {
+				"title": "AI エージェントを接続",
+				"descriptionWithKey": "MCP サーバー経由で AI エージェントを接続できます。エージェント用の設定をコピーしてください。このキーはすでに含まれています。",
+				"descriptionWithoutKey": "MCP サーバー経由で AI エージェントを接続できます。エージェント用の設定をコピーしてください。API キーを保存していない場合は、新しいキーを作成してください。",
+				"urlLabel": "MCP サーバーの URL",
+				"claudeCodeLabel": "Claude Code: このコマンドを実行",
+				"codexLabel": "Codex: ~/.codex/config.toml に追加",
+				"enable": {
+					"title": "MCP サーバー",
+					"description": "Claude などの AI エージェントがモニターを閲覧・管理できるようにします。各エージェントは API キーで接続します。"
+				}
+			},
+			"delete": {
+				"description": "このキーを使用しているものはすべて、直ちに動作しなくなります。この操作は元に戻せません。"
+			}
+		},
+		"tags": {
+			"header": {
+				"title": "タグ",
+				"description": "タグでモニターを整理します"
+			},
+			"fallback": {
+				"title": "タグがまだありません",
+				"description": "タグでモニターを整理しましょう。タグを作成してモニターに割り当てると、アプリ全体でそのタグで絞り込めるようになり、ここでタグの詳細を確認できます。",
+				"actionButton": "タグを作成"
+			},
+			"table": {
+				"headers": {
+					"color": "色",
+					"appearance": "表示"
+				}
+			},
+			"form": {
+				"name": {
+					"title": "タグ名",
+					"description": "タグの名前を選択してください",
+					"optionName": "タグ名",
+					"placeholder": "例: グループ1"
+				},
+				"color": {
+					"title": "タグの色",
+					"description": "タグの色を選択してください",
+					"optionName": "タグの色",
+					"placeholder": "例: #13715B"
+				}
+			}
+		},
+		"groups": {
+			"fallback": {
+				"title": "グループはまだありません",
+				"description": "グループは、関連するモニターをモニター一覧でまとめて表示します。グループごとにカードになります。ここでグループを作成し、モニターで選択してください。",
+				"actionButton": "グループを作成"
+			},
+			"actions": {
+				"rename": "名前を変更"
+			},
+			"form": {
+				"name": {
+					"title": "グループ名",
+					"description": "グループの名前を入力してください。モニターは 1 つのグループに所属できます。",
+					"optionName": "グループ名",
+					"placeholder": "例: ウェブサイト"
+				}
+			},
+			"delete": {
+				"title": "グループ「{{name}}」を削除しますか？",
+				"description": "このグループのモニターは削除されず、グループなしになります。この操作は元に戻せません。"
+			}
+		},
+		"logs": {
+			"fallback": {
+				"title": "ログがまだありません",
+				"description": "サーバーのアクティビティ、警告、エラーがCheckmateの実行中にここに表示されます。"
+			},
+			"tabs": {
+				"diagnostics": "診断",
+				"logs": "サーバーログ",
+				"queue": "ジョブキュー"
+			},
+			"logLevelSelect": {
+				"label": "ログレベル"
+			},
+			"workers": "ワーカー",
+			"workersExplainers": "ワーカープロセスを表示します。ワーカーIDは省略表示されています。ホバーすると完全なIDが表示されます",
+			"jobQueue": "ジョブキュー",
+			"jobQueueExplainer": "<highlight>ハイライトされた行</highlight>は、現在ワーカーによって処理中のジョブです。",
+			"failedJobs": "失敗したジョブ",
+			"failedJobsExplainer": "モニター別の最近の失敗 — 最終失敗時刻、失敗回数、および理由。",
+			"noLogs": "ログが見つかりません",
+			"metrics": {
+				"jobs": "ジョブ",
+				"activeJobs": "アクティブなジョブ",
+				"failingJobs": "失敗中のジョブ",
+				"totalRuns": "合計実行数",
+				"totalFailures": "合計失敗数"
+			},
+			"diagnostics": {
+				"stats": {
+					"eventLoopDelay": "イベントループ遅延",
+					"uptime": "稼働時間",
+					"usedHeapSize": "使用済みヒープサイズ",
+					"totalHeapSize": "合計ヒープサイズ",
+					"osMemoryLimit": "OSメモリ制限"
+				},
+				"mongoDBStats": {
+					"readyState": "接続状態",
+					"readsPerSecond": "読み取り/秒",
+					"insertsPerSecond": "挿入/秒",
+					"updatesPerSecond": "更新/秒",
+					"deletesPerSecond": "削除/秒",
+					"writesPerSecond": "合計書き込み/秒",
+					"host": "ホスト",
+					"port": "ポート",
+					"dbName": "データベース名",
+					"storageSize": "ストレージサイズ"
+				},
+				"mongoDBCollectionStats": {
+					"documents": "ドキュメント数: {{count}}",
+					"bucketCount": "バケット数: {{count}}",
+					"storageSize": "ストレージサイズ: {{size}}",
+					"indexSize": "インデックスサイズ: {{size}}",
+					"totalSize": "合計サイズ: {{size}}",
+					"dbUsageTooltip": "DBストレージの{{percentage}}%"
+				},
+				"gauges": {
+					"heapAllocation": "ヒープ割り当て",
+					"heapUsage": "ヒープ使用率",
+					"heapUtilization": "ヒープ使用効率",
+					"instantCpuUsage": "CPU使用率",
+					"availableMemoryPercentage": "利用可能メモリの%",
+					"allocatedPercentage": "割り当て済み%",
+					"usedSPercentage": "CPU 1コアに対する%",
+					"total": "合計",
+					"used": "使用済み"
+				},
+				"sections": {
+					"runtimeStats": {
+						"title": "ランタイム統計",
+						"description": "Node.jsプロセスとホストマシンのスナップショット。5秒ごとに更新されます。"
+					},
+					"memoryCpu": {
+						"title": "メモリとCPU",
+						"description": "プロセスが割り当てられたメモリとホストCPUをどのように使用しているか。"
+					},
+					"mongoDBStats": {
+						"title": "MongoDB統計",
+						"description": "MongoDBメトリクスのスナップショット"
+					},
+					"mongoDBCollectionStats": {
+						"title": "MongoDBコレクション統計",
+						"description": "MongoDBコレクションの統計"
+					}
+				}
+			},
+			"table": {
+				"headers": {
+					"host": "ホスト",
+					"processId": "プロセスID",
+					"workerId": "ワーカーID",
+					"workerMode": "ワーカーモード",
+					"lastSeenAt": "最終確認日時",
+					"timestamp": "タイムスタンプ",
+					"level": "レベル",
+					"service": "サービス",
+					"monitorId": "モニターID",
+					"runCount": "実行回数",
+					"failCount": "失敗回数",
+					"nextScheduledAt": "次回実行日時",
+					"lockedBy": "ロック元",
+					"lastFinishedAt": "最終完了日時",
+					"lastFailedAt": "最終失敗日時",
+					"failReason": "失敗理由",
+					"state": "状態"
+				}
+			},
+			"queueFallback": {
+				"title": "キューにジョブがありません",
+				"description": "スケジュールされたモニターチェックや実行中のチェックがここに表示されます。空のキューはすべてが最新であることを意味します。"
+			},
+			"header": {
+				"title": "ログとキュー",
+				"description": "サーバーログ、モニタージョブキュー、ランタイム診断を一か所で確認できます。"
+			},
+			"details": {
+				"fields": "フィールド",
+				"stack": "スタックトレース"
+			}
+		},
+		"maintenanceWindow": {
+			"fallback": {
+				"actionButton": "メンテナンスウィンドウを作成！",
+				"title": "予定されているメンテナンスウィンドウはありません",
+				"description": "計画されたダウンタイムをスケジュールしてアラートを抑制し、チームとユーザーに事前に知らせます。"
+			},
+			"table": {
+				"headers": {
+					"nextWindow": "次のウィンドウ",
+					"repeat": "繰り返し"
+				}
+			},
+			"form": {
+				"general": {
+					"title": "一般設定",
+					"description": "メンテナンスウィンドウの名前と繰り返しオプションを設定します。",
+					"option": {
+						"name": {
+							"label": "名前",
+							"placeholder": "例: 週次メンテナンス"
+						},
+						"repeat": {
+							"label": "繰り返し"
+						}
+					}
+				},
+				"startDate": {
+					"title": "開始日",
+					"description": "メンテナンスウィンドウの開始日を選択してください。",
+					"option": {
+						"startDate": {
+							"label": "開始日"
+						}
+					}
+				},
+				"startTime": {
+					"title": "開始時刻",
+					"description": "メンテナンスウィンドウの開始時刻と期間を設定します。すべての値はUTCです",
+					"option": {
+						"duration": {
+							"label": "期間"
+						},
+						"startTime": {
+							"label": "開始時刻"
+						}
+					},
+					"monitors": {
+						"title": "モニター",
+						"description": "メンテナンスウィンドウを適用するモニター",
+						"option": {
+							"addMonitors": {
+								"label": "モニターを追加"
+							}
+						}
+					}
+				}
+			},
+			"header": {
+				"title": "メンテナンスウィンドウ",
+				"description": "計画されたダウンタイムをスケジュールしてアラートを抑制し、チームとユーザーに事前に知らせます。"
+			}
+		},
+		"notifications": {
+			"fallback": {
+				"actionButton": "チャンネルを作成",
+				"title": "通知チャンネルがまだありません",
+				"description": "Slack、Discord、メール、Webhookなどを接続して、インシデント発生時に適切な担当者に通知します。"
+			},
+			"form": {
+				"accessToken": {
+					"optionAccessToken": "アクセストークン",
+					"placeholder": "syt_YWxleF9ob2xsaWRheQ_VmtScmV0U2VjcmV0S2V5_abc123"
+				},
+				"address": {
+					"description": "通知の送信先アドレスです。",
+					"optionAddress": "アドレス",
+					"placeholderEmail": "example@example.com",
+					"placeholderWebhook": "https://your-server.com/webhook",
+					"title": "アドレス"
+				},
+				"homeServer": {
+					"optionHomeServer": "ホームサーバー",
+					"placeholder": "example.com"
+				},
+				"matrix": {
+					"description": "通知用のMatrixホームサーバー接続を設定します。",
+					"title": "Matrix設定"
+				},
+				"notificationName": {
+					"description": "通知チャンネルの説明的な名前",
+					"optionName": "チャンネル名",
+					"placeholder": "例: 本番アラート",
+					"title": "チャンネル名"
+				},
+				"pagerDuty": {
+					"description": "アラート受信用のPagerDutyインテグレーションキーです。",
+					"optionIntegrationKey": "インテグレーションキー",
+					"placeholder": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6",
+					"title": "インテグレーションキー"
+				},
+				"roomId": {
+					"optionRoomId": "ルームID",
+					"placeholder": "!abcdefg:matrix.org"
+				},
+				"type": {
+					"description": "作成する通知チャンネルの種類を選択してください。",
+					"optionType": "タイプ",
+					"title": "チャンネルタイプ",
+					"value": {
+						"email": "メール",
+						"slack": "Slack",
+						"discord": "Discord",
+						"webhook": "Webhook",
+						"rocket_chat": "Rocket.Chat",
+						"mattermost": "Mattermost",
+						"pager_duty": "PagerDuty",
+						"matrix": "Matrix",
+						"teams": "Teams",
+						"telegram": "Telegram",
+						"pushover": "Pushover",
+						"signalgrid": "Signalgrid",
+						"twilio": "Twilio",
+						"ntfy": "ntfy"
+					}
+				},
+				"telegram": {
+					"title": "Telegram設定",
+					"description": "Telegram通知を有効にするには、Telegramボットを作成・管理するための公式ボットであるBotFatherを使用してTelegramボットを作成します。次に、APIトークンとチャットIDを取得してここに記入します。",
+					"optionBotToken": "ボットトークン",
+					"placeholderBotToken": "123456789:ABCdefGhIJKlmNoPQRsTUVwxyZ",
+					"optionChatId": "チャットID",
+					"placeholderChatId": "-1001234567890",
+					"optionThreadId": "トピック ID（任意）",
+					"placeholderThreadId": "42"
+				},
+				"pushover": {
+					"title": "Pushover の設定",
+					"description": "Pushover のアプリケーショントークンとユーザーキーを入力してください。",
+					"optionAppToken": "アプリトークン",
+					"placeholderAppToken": "アプリトークンを入力",
+					"optionUserKey": "ユーザーキー",
+					"placeholderUserKey": "ユーザーキーを入力"
+				},
+				"signalgrid": {
+					"title": "Signalgrid の設定",
+					"description": "デバイスでプッシュ通知を受け取るためにSignalgridを設定します。",
+					"optionClientKey": "クライアントキー",
+					"placeholderClientKey": "Signalgridのクライアントキー",
+					"optionChannel": "チャンネル",
+					"placeholderChannel": "Signalgridのチャンネル"
+				},
+				"twilio": {
+					"title": "Twilio の設定",
+					"description": "SMS を送信するための Twilio アカウント認証情報を入力してください。",
+					"optionAccountSid": "アカウント SID",
+					"placeholderAccountSid": "アカウント SID を入力",
+					"optionAuthToken": "認証トークン",
+					"placeholderAuthToken": "認証トークンを入力",
+					"optionFromNumber": "送信元番号",
+					"placeholderFromNumber": "+1234567890",
+					"optionToNumber": "送信先番号",
+					"placeholderToNumber": "+1234567890"
+				},
+				"ntfy": {
+					"title": "ntfy の設定",
+					"description": "プッシュ通知用のntfyサーバーとトピックを設定します。",
+					"optionServerUrl": "サーバーURL",
+					"placeholderServerUrl": "https://ntfy.sh",
+					"optionTopic": "トピック",
+					"placeholderTopic": "checkmate-alerts"
+				}
+			},
+			"table": {
+				"headers": {
+					"destination": "送信先"
+				}
+			},
+			"header": {
+				"title": "通知",
+				"description": "Slack、Discord、メール、Webhookなどを接続して、インシデント発生時に適切な担当者に通知します。"
+			}
+		},
+		"pageSpeed": {
+			"charts": {
+				"common": {
+					"cls": "Cumulative Layout Shift (CLS)",
+					"fcp": "First Contentful Paint (FCP)",
+					"lcp": "Largest Contentful Paint (LCP)",
+					"si": "Speed Index (SI)",
+					"tbt": "Total Blocking Time (TBT)"
+				},
+				"legend": {
+					"title": "PageSpeedレポート",
+					"weight": "重み"
+				},
+				"pie": {
+					"title": "パフォーマンスレポート"
+				}
+			},
+			"table": {
+				"headers": {
+					"pageSpeedScore": "PageSpeedスコア"
+				}
+			},
+			"fallback": {
+				"actionButton": "モニターを作成！",
+				"title": "PageSpeedモニターがまだありません",
+				"description": "Core Web VitalsとLighthouseスコアを継続的に追跡し、ユーザーが気付く前に劣化を発見します。"
+			},
+			"header": {
+				"title": "PageSpeed監視",
+				"description": "Core Web VitalsとLighthouseスコアを継続的に追跡し、ユーザーが気付く前に劣化を発見します。"
+			},
+			"strategy": {
+				"desktop": "デスクトップ",
+				"mobile": "モバイル"
+			}
+		},
+		"settings": {
+			"tabs": {
+				"general": "一般",
+				"monitoring": "監視",
+				"email": "メール",
+				"integrations": "連携",
+				"tags": "タグ",
+				"groups": "グループ",
+				"proxies": "プロキシ",
+				"apiKeys": "APIキー",
+				"data": "データ",
+				"connect": "Checkmate Connect"
+			},
+			"form": {
+				"timezone": {
+					"title": "日付と時刻",
+					"description": "アプリケーション全体で日付と時刻の表示に使用するタイムゾーンと時刻形式を選択します。",
+					"option": {
+						"timezone": {
+							"label": "表示タイムゾーン",
+							"browserDefault": "ブラウザーの既定 ({{timezone}})"
+						},
+						"timeFormat": {
+							"label": "時刻形式",
+							"24h": "24時間制",
+							"12h": "12時間制"
+						}
+					}
+				},
+				"ui": {
+					"title": "外観",
+					"description": "ライトモードとダークモードの切り替え、言語の変更、またはチャート表示タイプのカスタマイズができます。",
+					"option": {
+						"theme": {
+							"label": "テーマモード",
+							"light": "ライト",
+							"dark": "ダーク"
+						},
+						"language": {
+							"label": "言語"
+						},
+						"chartType": {
+							"label": "チャートタイプ",
+							"histogram": "ヒストグラム",
+							"heatmap": "ヒートマップ"
+						}
+					}
+				},
+				"globalProxy": {
+					"title": "グローバルプロキシ",
+					"description": "モニタリングのチェックをデフォルトでプロキシ経由にします。プロキシ設定が「デフォルト」のすべてのHTTPモニターに適用されます。「プロキシを使用しない」またはカスタムプロキシに設定されたモニターには影響しません。",
+					"option": {
+						"enabled": {
+							"label": "グローバルプロキシを使用"
+						},
+						"proxy": {
+							"label": "グローバルプロキシを選択"
+						},
+						"empty": {
+							"text": "プロキシがまだ設定されていません。",
+							"link": "先に作成してください"
+						}
+					}
+				},
+				"pagespeed": {
+					"title": "Google PageSpeed APIキー",
+					"description": "Google PageSpeed監視を有効にするにはGoogle PageSpeed APIキーを入力してください。",
+					"option": {
+						"apiKey": {
+							"label": "PageSpeed APIキー",
+							"placeholder": "Google PageSpeed APIキーを入力"
+						}
+					}
+				},
+				"url": {
+					"title": "ステータスページにモニターのIP/URLを表示",
+					"description": "公開ステータスページにモニターのIPアドレスまたはURLを表示します。無効の場合、機密情報を保護するためにモニター名のみが表示されます。",
+					"option": {
+						"showURL": {
+							"label": "ステータスページにIP/URLを表示"
+						}
+					}
+				},
+				"stats": {
+					"title": "モニター履歴",
+					"description": "チームのすべての監視履歴と統計をクリアします。この操作は元に戻せません。",
+					"option": {
+						"clear": {
+							"label": "すべての統計をクリアします。この操作は元に戻せません。"
+						}
+					},
+					"dialog": {
+						"title": "すべての監視履歴をクリアしますか？",
+						"description": "この操作は元に戻せません"
+					}
+				},
+				"retention": {
+					"title": "データ保持",
+					"description": "チェックの保持期間は、直近のグラフ、チェック一覧、ステータスページのために個々のチェックを保持する期間です。長期履歴は、週・月・年・全期間のグラフのために日次平均を保持する期間です。",
+					"option": {
+						"days": {
+							"label": "チェックの保持期間（日）",
+							"unlimited": "無制限"
+						},
+						"summaryDays": {
+							"label": "長期履歴（日）",
+							"validation": {
+								"belowChecks": "長期履歴をチェックの保持期間より短くすることはできません"
+							}
+						}
+					}
+				},
+				"thresholds": {
+					"title": "グローバルしきい値",
+					"description": "インフラストラクチャ監視のグローバルなCPU、メモリ、ディスク、温度しきい値を設定します。オーバーライドしない限り、すべてのハードウェアモニターに適用されます。",
+					"option": {
+						"cpu": {
+							"label": "CPUしきい値（%）",
+							"placeholder": "1 - 100"
+						},
+						"memory": {
+							"label": "メモリしきい値（%）",
+							"placeholder": "1 - 100"
+						},
+						"disk": {
+							"label": "ディスクしきい値（%）",
+							"placeholder": "1 - 100"
+						},
+						"temperature": {
+							"label": "温度しきい値（°C）",
+							"placeholder": "1 - 150"
+						}
+					}
+				},
+				"email": {
+					"title": "メール設定",
+					"description": "システムのメール設定を構成します。通知とアラートの送信に使用されます。",
+					"descriptionTransport": "これはNodeMailer用のSMTPトランスポートを構築します",
+					"descriptionTransportLink": "仕様はこちらを参照",
+					"option": {
+						"host": {
+							"label": "メールホスト - 接続先のホスト名またはIPアドレス",
+							"placeholder": "smtp.gmail.com"
+						},
+						"port": {
+							"label": "メールポート - 接続先のポート",
+							"placeholder": "587"
+						},
+						"address": {
+							"label": "メールアドレス - 認証に使用",
+							"placeholder": "you@example.com"
+						},
+						"user": {
+							"label": "メールユーザー - 認証用のユーザー名、指定時はメールアドレスを上書き",
+							"placeholder": "不要な場合は空欄のまま"
+						},
+						"password": {
+							"label": "メールパスワード - 認証用のパスワード",
+							"placeholder": "パスワードを入力"
+						},
+						"tlsServername": {
+							"label": "TLSサーバー名 - ホストがIPの場合のTLS検証用オプションホスト名",
+							"placeholder": "example.com"
+						},
+						"connectionHost": {
+							"label": "メール接続ホスト - HELO/EHLOグリーティングで使用するホスト名",
+							"placeholder": "localhost"
+						},
+						"secure": {
+							"label": "SSLを使用（推奨）: SSL/TLSで接続を暗号化"
+						},
+						"pool": {
+							"label": "接続プーリングを有効化: 既存の接続を再利用してパフォーマンスを向上"
+						},
+						"ignoreTLS": {
+							"label": "STARTTLSを無効化: サーバーがサポートしていてもTLSを使用しない"
+						},
+						"requireTLS": {
+							"label": "STARTTLSを強制: TLSアップグレードを要求、未サポート時は失敗"
+						},
+						"rejectUnauthorized": {
+							"label": "無効な証明書を拒否: 自己署名または信頼されていない証明書の接続を拒否"
+						},
+						"displayName": {
+							"label": "送信者名（任意）- 差出人フィールドに表示されるわかりやすい名前",
+							"placeholder": "Checkmate通知"
+						}
+					}
+				},
+				"egress": {
+					"title": "外向き通信のセルフチェック",
+					"description": "このインスタンスから一連の信頼性ターゲットを定期的に確認します。いずれにも到達できない間は外向き通信が停止しているとみなし、モニターの失敗をインシデントとして記録しません。",
+					"option": {
+						"enabled": {
+							"label": "外向き通信のセルフチェックを有効にする"
+						},
+						"targets": {
+							"label": "信頼性ターゲット",
+							"placeholder": "https://example.com\ndns.google:53\n1.1.1.1",
+							"helper": "1 行に 1 つ、最大 {{max}} 件。空欄の場合はデフォルト (https://www.google.com/generate_204, https://www.cloudflare.com/cdn-cgi/trace) を使用します。ホストまたは IP のみの場合は ping (ICMP)、host:port は TCP 接続、http:// または https:// の URL は HTTP でリクエストします。",
+							"validation": {
+								"max": "最大 {{max}} 件のターゲット",
+								"length": "各ターゲットは {{max}} 文字以内で入力してください",
+								"invalid": "「{{target}}」はホスト名、IP アドレス、host:port、http(s) URL のいずれでもありません"
+							}
+						}
+					}
+				},
+				"demoMonitors": {
+					"title": "デモモニター",
+					"description": "デモ目的でサンプルモニターを追加します。"
+				},
+				"removeMonitors": {
+					"title": "システムリセット",
+					"description": "システムからすべてのモニターを削除します。",
+					"dialog": {
+						"title": "すべてのモニターを削除しますか？",
+						"description": "この操作は元に戻せません。",
+						"paragraph": "これらのモニターに関連するチェック履歴、インシデント、予定されたメンテナンスウィンドウ、ステータスページもすべて削除されます。データのバックアップを残したい場合は、先にモニターをエクスポートしてください。"
+					}
+				},
+				"exportMonitors": {
+					"title": "モニターをエクスポート"
+				},
+				"importExportMonitors": {
+					"title": "モニターのインポート/エクスポート",
+					"description": "バックアップまたは転送のために、モニターデータをJSONファイルとしてインポートまたはエクスポートします。",
+					"backupNotice": "このJSONファイルにはモニターのみが含まれるため、完全なバックアップではありません。Checkmateのデータをバックアップまたは復元するには、Checkmate Connectを使用してください。",
+					"connectTabLink": "Checkmate Connectタブを開く",
+					"connectSiteLink": "Checkmate Connectのウェブサイトを開く"
+				},
+				"connect": {
+					"superadminOnly": "このサーバーの登録、リモートアクセスの変更、バックアップの実行・復元、登録の解除ができるのはスーパー管理者のみです。最近ロールが変更された場合は、一度ログアウトしてから再度ログインしてください。",
+					"clickToConfirm": "もう一度クリックして確定",
+					"status": {
+						"title": "ステータス",
+						"description": "このインストールの接続状態です。",
+						"enrolled": "登録済み",
+						"notEnrolled": "未登録",
+						"connected": "トンネル接続済み",
+						"disconnected": "トンネル切断",
+						"connecting": "トンネル接続中",
+						"remoteAccessOff": "リモートアクセスオフ",
+						"agentId": "エージェントID",
+						"lastConnected": "最終接続",
+						"siteLink": "{{site}} を開く"
+					},
+					"getStarted": {
+						"title": "はじめに",
+						"description": "Checkmate Connect を使うと、どこからでもこのインストールにアクセスでき、暗号化したバックアップをクラウドに保存できます。",
+						"steps": {
+							"account": {
+								"title": "Connect アカウントを作成",
+								"body": "{{site}} でメールアドレスとパスワードを使って登録します。"
+							},
+							"server": {
+								"title": "サーバーを追加",
+								"body": "Connect のダッシュボードで名前を付けると、認証情報ブロックが表示されます。表示は一度だけなので、すぐにコピーしてください。"
+							},
+							"paste": {
+								"title": "ここに貼り付け",
+								"body": "下のボックスに認証情報ブロックを貼り付けて、「登録」をクリックします。"
+							},
+							"remoteAccess": {
+								"title": "リモートアクセスを有効化",
+								"body": "トンネルが接続されると、Connect のアドレスが使えるようになります。"
+							}
+						},
+						"button": "{{site}} へ移動"
+					},
+					"enroll": {
+						"title": "インストールを登録",
+						"description": "Checkmate Connectのダッシュボードに表示される認証情報ブロックを貼り付けてください。認証情報はこのインストールのデータベースに暗号化して保存され、Checkmate Connectでの認証時にのみ外部に送信されます。",
+						"button": "登録"
+					},
+					"remoteAccess": {
+						"title": "リモートアクセス",
+						"description": "送信方向のトンネルを開いたままにして、Connectのアドレスからこのインストールにアクセスできるようにします。受信ポートは開きません。"
+					},
+					"tooltips": {
+						"enroll": "このサーバーをアカウントに接続",
+						"unenroll": "このサーバーをConnectから切断",
+						"generateKey": "バックアップを復号するキーを作成",
+						"lostKey": "新しいキーでやり直す",
+						"runFull": "データベース全体を今すぐバックアップ",
+						"runConfig": "チェック履歴以外をすべてバックアップ",
+						"importKey": "元のサーバーのキーを使用",
+						"useKey": "このキーをバックアップで検証",
+						"replaceKey": "別のリカバリーキーに切り替え",
+						"restore": "このサーバーのデータをこのバックアップで置き換え"
+					},
+					"backup": {
+						"title": "クラウドバックアップ",
+						"description": "このインストールのデータベースを暗号化してCheckmate Connectにアップロードするバックアップです。データはアップロード前にここで暗号化され、クラウドには暗号文のみが保存されます。",
+						"needsKey": "バックアップを開始するには、下でリカバリーキーを設定してください。",
+						"generateKey": "リカバリーキーを生成",
+						"existingBackups": "このアカウントにはすでにクラウドバックアップがあります。復元するには、元のサーバーのリカバリーキーを入力してください。",
+						"lostKey": "キーを紛失しました",
+						"lostKeyWarning": "元のキーがないと、既存のクラウドバックアップは復元できません。新しいキーで最初のバックアップを作成してから30日間は保持されるため、元のキーが見つかれば切り替えて戻せます。",
+						"importKey": "リカバリーキーを持っています",
+						"importKeyHelp": "元のサーバーの64文字のキーを貼り付けてください。Checkmateは保存する前に、クラウドバックアップの1つを復号してキーを検証します。",
+						"replaceKey": "別のリカバリーキーを使用",
+						"replaceKeyHelp": "代わりに使用する64文字のキーを貼り付けてください。Checkmateはクラウドバックアップを復号してキーを検証し、どれも開けない場合は現在のキーを保持します。",
+						"replaceKeyWarning": "切り替えた後は、現在のキーで作成したバックアップを復元できなくなります。",
+						"importKeyConfirm": "このキーを使用",
+						"verifyOutcome": {
+							"ok": "リカバリーキーを保存しました",
+							"wrong-key": "このキーではクラウドバックアップを復号できません",
+							"no-backups": "このキーを検証できるクラウドバックアップがありません",
+							"failed": "キーを検証できませんでした: {{error}}"
+						},
+						"keyTitle": "リカバリーキー",
+						"keyWarning": "このキーは、このサーバーとは別の安全な場所に保管してください。表示されるのは一度だけです。紛失するとクラウドバックアップは復元できず、誰も復旧できません。",
+						"keyCopy": "キーをコピー",
+						"keyLabel": "リカバリーキー",
+						"keyContinue": "保存しました",
+						"keyDone": "キーを保管しました",
+						"keyShowAgain": "キーを再表示",
+						"keyVerifyHelp": "キーを保存した場所を開き、ここに貼り付けて、使えるコピーがあることを確認してください。",
+						"keyPlaceholder": "リカバリーキー",
+						"keyAcknowledge": "このキーを紛失すると、クラウドバックアップを復元できなくなることを理解しました。",
+						"keyMismatch": "リカバリーキーと一致しません。キーを再表示して、新しいコピーを保存してください。",
+						"keyAckRequired": "内容を理解したことを確認するには、チェックボックスをオンにしてください。",
+						"toolsMissing": "クラウドバックアップにはmongodumpとmongorestoreが必要ですが、このサーバーで見つかりませんでした。",
+						"toolsMac": "macOSでは次を実行してください: brew install mongodb/brew/mongodb-database-tools",
+						"toolsLink": "Linux用のMongoDB Database Toolsをダウンロード",
+						"toolsPath": "別の場所にインストールされている場合は、CONNECT_MONGODUMP_BINとCONNECT_MONGORESTORE_BINを設定してください。ツールが見つかると、このメッセージは1分以内に消えます。",
+						"runFull": "今すぐバックアップ",
+						"runConfig": "設定のみバックアップ",
+						"kind": {
+							"full": "データベース全体",
+							"config": "設定のみ"
+						},
+						"progress": {
+							"idle": "アイドル",
+							"finished": {
+								"backup": {
+									"ok": "バックアップが完了しました",
+									"failed": "バックアップに失敗しました"
+								},
+								"restore": {
+									"ok": "復元が完了しました",
+									"failed": "復元に失敗しました"
+								},
+								"verify": {
+									"ok": "リカバリーキーを保存しました",
+									"failed": "キーの検証に失敗しました"
+								}
+							},
+							"queued": {
+								"backup": "バックアップジョブをキューに追加しました",
+								"restore": "復元ジョブをキューに追加しました"
+							},
+							"checking": "キーを検証しています…",
+							"restore": {
+								"downloading": "ステップ 1/3: バックアップをダウンロードしています",
+								"decrypting": "ステップ 2/3: バックアップを復号しています",
+								"restoring": "ステップ 3/3: データベースを復元しています"
+							},
+							"verify": {
+								"downloading": "キーを検証中: バックアップ {{attempt}}/{{attempts}} をダウンロードしています",
+								"decrypting": "キーを検証中: バックアップ {{attempt}}/{{attempts}} を復号しています"
+							},
+							"backup": {
+								"dumping": "ステップ 1/3: データベースを読み取り、暗号化しています",
+								"uploading": "ステップ 2/3: 暗号化したバックアップをアップロードしています",
+								"saving": "ステップ 3/3: バックアップをアカウントに保存しています"
+							}
+						},
+						"progressWithPercent": "{{step}}（{{percent}}%）",
+						"progressWithSize": "{{step}}（{{size}}）",
+						"lastBackupSucceeded": "前回のバックアップ（{{date}}）: 成功",
+						"lastBackupSucceededSize": "前回のバックアップ（{{date}}）: 成功 · {{size}}",
+						"lastBackupFailed": "前回のバックアップ（{{date}}）: 失敗 — {{error}}",
+						"lastRestoreSucceeded": "前回の復元（{{date}}）: 成功",
+						"lastRestoreFailed": "前回の復元（{{date}}）: 失敗 — {{error}}",
+						"restore": {
+							"title": "バックアップを復元",
+							"description": "選択したバックアップをダウンロードし、このサーバーで検証・復号してから、現在のデータベースを置き換えます。",
+							"empty": "検証済みのクラウドバックアップはまだありません。",
+							"button": "復元",
+							"confirmTitle": "{{date}} のバックアップ（{{kind}}）を復元しますか？",
+							"confirmBody": "現在のデータベースが置き換えられ、元に戻すことはできません。ユーザーアカウントも置き換えられるため、復元後はバックアップ内のアカウントでログインしてください。",
+							"differentKey": "別のキー",
+							"expires": "{{date}} 以降に削除"
+						}
+					},
+					"schedule": {
+						"title": "定期バックアップ",
+						"description": "暗号化したクラウドバックアップを自動で実行します。オンにするとすぐに最初のバックアップが始まります。予定時刻に別のバックアップや復元が実行中の場合、その回はスキップされ次の間隔まで待ちます。",
+						"interval": "バックアップ間隔",
+						"kind": "バックアップの種類"
+					},
+					"recoveryKey": {
+						"title": "リカバリーキー",
+						"description": "このサーバー上でクラウドバックアップを暗号化します。キーがこのサーバーの外に出ることはなく、キーがなければバックアップは復元できません。",
+						"set": "このサーバーにはリカバリーキーが設定されています。"
+					},
+					"unenroll": {
+						"title": "登録を解除",
+						"description": "このインストールをCheckmate Connectから切断し、ローカルの認証情報を削除します。ローカルの監視には影響しません。",
+						"button": "登録を解除"
+					}
+				},
+				"about": {
+					"title": "概要",
+					"developedBy": "Bluewave Labsが開発"
+				},
+				"validation": {
+					"errorMessage": "以下のバリデーションエラーを修正してください："
+				},
+				"heartbeatKey": {
+					"title": "ハートビートpingキー",
+					"description": "ハートビートモニターへの ping に使うキーです。",
+					"noKey": "キーはまだありません。ハートビートpingを送信するにはキーを生成してください。",
+					"keySet": "キーは設定済みです。再生成すると、コピーできる新しいキーが表示されます。",
+					"generate": "キーを生成",
+					"rotate": "キーを再生成",
+					"rotateConfirmTitle": "ハートビートpingキーを再生成しますか？",
+					"rotateConfirmBody": "現在のキーはすぐに使えなくなります。このチームのハートビートモニターにpingを送るすべてのジョブを更新する必要があります。",
+					"keyLabel": "pingキー",
+					"copyNow": "今すぐこのキーをコピーしてください。再表示されません。"
+				}
+			},
+			"header": {
+				"title": "設定",
+				"description": "SMTP、統合、保持、グローバルアプリの動作を設定します。"
+			}
+		},
+		"statusPages": {
+			"deleteSuccess": "ステータスページが正常に削除されました",
+			"rangeSelectorAria": "履歴の期間",
+			"range": {
+				"latest": "最新",
+				"30d": "30日",
+				"60d": "60日",
+				"90d": "90日"
+			},
+			"fallback": {
+				"title": "ステータスページがまだありません",
+				"actionButton": "ステータスページを作成！",
+				"description": "顧客と関係者にリアルタイムの稼働状況とインシデント履歴を表示する公開ページを公開します。"
+			},
+			"monitorsList": {
+				"chartTypeHeatmap": "ヒートマップ",
+				"chartTypeHistogram": "ヒストグラム",
+				"noData": "データがありません",
+				"infrastructure": {
+					"title": "インフラストラクチャ",
+					"cpu": "CPU",
+					"memory": "RAM",
+					"memoryText": "メモリ",
+					"disk": "ディスク",
+					"usage": "使用量",
+					"used": "使用済み",
+					"total": "合計"
+				},
+				"uptime": {
+					"title": "稼働時間",
+					"responseTime": "応答時間"
+				},
+				"chart": {
+					"avg": "平均 {{value}}",
+					"downTooltip": "ダウン",
+					"heatmapAria": "応答時間のヒートマップ",
+					"dayAria": "{{date}}、稼働率 {{uptime}}",
+					"dayUptime": "稼働率: {{uptime}}（{{upChecks}}/{{totalChecks}} チェック）",
+					"dayAvgResponse": "平均応答: {{value}}",
+					"max": "最大 {{value}}"
+				},
+				"status": {
+					"breached": "しきい値超過",
+					"down": "ダウン",
+					"initializing": "初期化中",
+					"maintenance": "メンテナンス",
+					"paused": "一時停止中",
+					"up": "稼働中"
+				},
+				"incidents": {
+					"modalTitle": "{{date}}のインシデント",
+					"loading": "読み込み中...",
+					"noIncidents": "この日に報告されたインシデントはありません。",
+					"ongoing": "継続中",
+					"errorLoading": "インシデントの読み込みに失敗しました。"
+				}
+			},
+			"statusBar": {
+				"allDown": "すべてのシステムがダウンしています",
+				"allUp": "すべてのシステムが正常に稼働しています",
+				"degraded": "一部のシステムに問題が発生しています",
+				"unknown": "システムステータスを判定できません",
+				"allBreached": "すべてのシステムがしきい値を超えました",
+				"allMaintenance": "すべてのシステムがメンテナンス中です",
+				"allPaused": "すべてのシステムが一時停止中です",
+				"allInitializing": "すべてのシステムが初期化中です",
+				"breachedAndDown": "一部のシステムがしきい値を超えてダウンしています",
+				"breached": "一部のシステムがしきい値を超えています",
+				"maintenanceAndDown": "一部のシステムがメンテナンス中にダウンしています",
+				"maintenance": "一部のシステムがメンテナンス中です",
+				"partiallyPaused": "一部のシステムが一時停止中です",
+				"initializing": "一部のシステムが初期化中です",
+				"noMonitors": "モニターが設定されていません",
+				"monitoringSummary": "{{count}}サービスを監視中 · 10秒ごとに更新",
+				"monitoringSummary_other": "{{count}}サービスを監視中 · 10秒ごとに更新"
+			},
+			"table": {
+				"headers": {
+					"name": "ステータスページ名",
+					"url": "公開URL"
+				},
+				"published": "公開済み",
+				"unpublished": "未公開"
+			},
+			"title": "ステータスページ",
+			"details": {
+				"empty": {
+					"title": "まだ何もありません",
+					"addMonitor": "開始するにはモニターを追加してください"
+				},
+				"notFound": {
+					"title": "ステータスページが見つかりません",
+					"description": "このページは存在しないか、公開されていません。"
+				}
+			},
+			"form": {
+				"access": {
+					"title": "アクセス",
+					"description": "ステータスページの準備ができたら、公開済みとしてマークできます。",
+					"option": {
+						"published": {
+							"name": "公開済みで一般に表示"
+						}
+					}
+				},
+				"basicInfo": {
+					"title": "基本情報",
+					"description": "会社名とステータスページが指すサブドメインを定義します。",
+					"option": {
+						"name": {
+							"label": "会社名",
+							"placeholder": "Acme Inc."
+						},
+						"url": {
+							"label": "ステータスページのアドレス",
+							"placeholder": "my-status-page"
+						},
+						"customDomain": {
+							"label": "カスタムドメイン",
+							"placeholder": "status.example.com",
+							"helper": "任意。DNSレコードをこのCheckmateインスタンスに向けると、独自ドメインでステータスページを公開できます。"
+						}
+					}
+				},
+				"monitors": {
+					"title": "モニター",
+					"description": "ステータスページに表示するモニターを選択してください。",
+					"noMonitors": "モニターが選択されていません",
+					"option": {
+						"monitors": {
+							"label": "モニターを選択",
+							"placeholder": "モニターを検索して選択..."
+						}
+					}
+				},
+				"timezone": {
+					"title": "タイムゾーン",
+					"description": "ステータスページの表示に使用するタイムゾーンを選択してください。",
+					"option": {
+						"timezone": {
+							"label": "タイムゾーン",
+							"placeholder": "タイムゾーンを選択..."
+						}
+					}
+				},
+				"appearance": {
+					"title": "外観",
+					"description": "公開ステータスページのデフォルトの外観を定義します。",
+					"option": {
+						"logo": {
+							"label": "ロゴ"
+						},
+						"color": {
+							"label": "ブランドカラー"
+						}
+					}
+				},
+				"features": {
+					"title": "機能",
+					"description": "ステータスページに表示する情報を設定します。",
+					"option": {
+						"showCharts": {
+							"label": "応答時間チャートを表示"
+						},
+						"showUptimePercentage": {
+							"label": "稼働率を表示"
+						},
+						"showAdminLoginLink": {
+							"label": "管理者ログインリンクを表示"
+						},
+						"showInfrastructure": {
+							"label": "インフラストラクチャメトリクスを表示"
+						}
+					}
+				},
+				"theme": {
+					"description": "公開ステータスページの視覚スタイルを選択します。",
+					"label": "テーマ",
+					"options": {
+						"bold": {
+							"description": "大きな書体と自信のある間隔。ブランド中心のページに最適です。",
+							"name": "ボールド"
+						},
+						"editorial": {
+							"description": "セリフ見出しと細い区切り線。独特で落ち着いています。",
+							"name": "エディトリアル"
+						},
+						"minimal": {
+							"name": "ミニマル",
+							"description": "フラットで焦点が絞られ、必要なものだけを備えたコンパクトなデザイン。"
+						},
+						"modern": {
+							"description": "脈動するステータスドットと柔らかくフェードするカードを備えたSaaS品質。",
+							"name": "モダン"
+						},
+						"refined": {
+							"description": "クリーンでプロフェッショナル、Checkmateのクラシックな外観に近い。",
+							"name": "リファインド"
+						}
+					},
+					"title": "ページテーマ"
+				},
+				"themeMode": {
+					"auto": "自動（訪問者のデバイスに従う）",
+					"dark": "ダークのみ",
+					"label": "テーマモード",
+					"light": "ライトのみ"
+				},
+				"customCSS": {
+					"title": "カスタムCSS",
+					"description": "カスタムCSSを追加して、公開ステータスページの外観を細かく調整します。",
+					"option": {
+						"customCSS": {
+							"label": "カスタムCSS",
+							"placeholder": "footer { display: none; }"
+						}
+					}
+				}
+			},
+			"header": {
+				"title": "ステータスページ",
+				"description": "顧客と関係者にリアルタイムの稼働状況とインシデント履歴を表示する公開ページを公開します。"
+			},
+			"preview": {
+				"title": "ステータスページのプレビュー"
+			},
+			"editorial": {
+				"allUp": "すべてのシステムは正常に動作しています。",
+				"reportTitle": "サービスレポート"
+			},
+			"footer": {
+				"poweredBy": "提供元"
+			}
+		},
+		"uptime": {
+			"filters": {
+				"search": {
+					"placeholder": "モニターを検索..."
+				},
+				"activeTags": "選択中のタグ"
+			},
+			"table": {
+				"headers": {
+					"responseTime": "応答時間",
+					"uptime": "稼働率 %"
+				}
+			},
+			"fallback": {
+				"actionButton": "モニターを作成！",
+				"title": "アップタイムモニターがまだありません",
+				"description": "HTTPエンドポイント、Ping、コンテナ、ポートを監視し、ダウンした瞬間に通知を受け取ります。"
+			},
+			"header": {
+				"title": "稼働監視",
+				"description": "HTTPエンドポイント、Ping、コンテナ、ポートを監視し、ダウンした瞬間に通知を受け取ります。"
+			},
+			"details": {
+				"heartbeat": {
+					"title": "ハートビート URL",
+					"description": "ジョブが実行されるたびにこの URL にリクエストを送信させてください。アラート期間内にリクエストが届かない場合、モニターはダウンになります。",
+					"pingUrl": "Ping URL",
+					"examplesTitle": "pingの送信方法",
+					"examplesDescription": "ジョブに合うものを1つ選んでください。各例はそれだけで完結したコマンドなので、使うのは1つだけです。",
+					"examples": {
+						"post": "成功時に ping",
+						"cron": "cron ジョブ成功後に ping",
+						"exitCode": "ジョブの終了コードを報告（0 はアップ、それ以外はダウン）",
+						"fail": "失敗を報告",
+						"duration": "終了コードとジョブの実行時間を報告"
+					},
+					"options": {
+						"title": "ping URLの組み立て方",
+						"description": "ping URLの末尾に次のいずれかを追加します:",
+						"fail": "失敗を記録します",
+						"exitCode": "終了コードを記録します: 0は稼働中、それ以外は停止",
+						"duration": "ジョブの実行時間をミリ秒単位で記録します",
+						"msg": "チェックにメッセージを添付します",
+						"combine": "/fail と終了コードはどちらか一方だけを使用してください。クエリパラメータはどのURLでも使え、& で組み合わせられます。例: /1?duration=5000&msg=disk%20full"
+					},
+					"keyHint": "<pingKey> をチームの ping キーに置き換えてください。",
+					"keyLink": "設定 → 監視 で管理"
+				}
+			}
+		},
+		"docker": {
+			"table": {
+				"headers": {
+					"host": "ホスト",
+					"containers": "コンテナ"
+				},
+				"containersRunning": "{{total}} 個のうち {{running}} 個が稼働中"
+			},
+			"header": {
+				"title": "Docker モニター",
+				"description": "Docker ホストと、その上で稼働するすべてのコンテナを監視します。"
+			},
+			"fallback": {
+				"title": "Docker モニターがまだありません",
+				"description": "コンテナを監視するには Docker ホストを追加してください。",
+				"actionButton": "モニターを作成"
+			},
+			"container": {
+				"header": {
+					"title": "コンテナの詳細",
+					"description": "このコンテナの状態、リソース使用量、ログ。"
+				},
+				"tabs": {
+					"overview": "概要",
+					"logs": "ログ"
+				},
+				"logs": {
+					"recentLines": "最近の {{count}} 行",
+					"loading": "読み込み中...",
+					"updatedSecondsAgo": "{{count}} 秒前に更新",
+					"updatedMinutesAgo": "{{count}} 分前に更新",
+					"skipped": "一部のログエントリはスキップされました",
+					"loadOlder": "古いログを読み込む",
+					"loadingOlder": "読み込み中...",
+					"noOlder": "保持されているログの先頭です",
+					"loadError": "ログを読み込めませんでした",
+					"loadOlderError": "古いログを読み込めませんでした",
+					"empty": {
+						"title": "ログはまだ収集されていません",
+						"description": "次のチェック後にここに行が表示されます。収集を有効にした後に書き込まれた出力のみが保存されます。"
+					},
+					"disabled": {
+						"title": "このホストではログ収集が無効です",
+						"description": "収集を開始するには、モニターの設定でコンテナのログを有効にしてください。",
+						"action": "モニターを設定"
+					},
+					"forbidden": {
+						"title": "コンテナのログへのアクセス権がありません",
+						"description": "ログを閲覧できるのは管理者のみです。必要な場合は管理者にアクセス権を依頼してください。"
+					}
+				}
+			},
+			"host": {
+				"statBoxes": {
+					"containers": "コンテナ",
+					"running": "稼働中",
+					"stopped": "停止中",
+					"unhealthy": "異常"
+				},
+				"table": {
+					"headers": {
+						"container": "コンテナ",
+						"cpu": "CPU",
+						"memory": "メモリ"
+					}
+				}
+			}
+		},
+		"dashboard": {
+			"noData": "現在、データはありません。",
+			"monitorStatus": {
+				"ofUp": "/ {{total}} 稼働中"
+			},
+			"cards": {
+				"monitorStatus": "モニターの状態",
+				"currentlyDown": "現在停止中",
+				"uptime": "モニターの稼働率",
+				"monitorsByType": "タイプ別モニター",
+				"diagnostic": "Checkmate 診断",
+				"queue": "キュー"
+			},
+			"uptimeCard": {
+				"toggleSortOrder": "並び順を切り替える"
+			},
+			"currentlyDown": {
+				"empty": "現在停止中のモニターはありません。"
+			},
+			"diagnostic": {
+				"version": "バージョン",
+				"updateAvailable": "{{version}} が利用可能",
+				"heapUsage": "ヒープ使用量",
+				"cpuUsage": "CPU 使用率",
+				"eventLoopDelay": "イベントループの遅延",
+				"dbSize": "データベースのサイズ",
+				"dbOperations": "データベース操作",
+				"dbOperationsSummary": "{{reads}} 読み取り/秒 · {{writes}} 書き込み/秒"
+			},
+			"queue": {
+				"jobs": "ジョブ",
+				"activeJobs": "実行中のジョブ",
+				"failingJobs": "失敗中のジョブ",
+				"workers": "ワーカー",
+				"overdueChecks": "遅延しているチェック"
+			},
+			"header": {
+				"title": "ダッシュボード",
+				"description": "すべてのモニタータイプを一か所で確認し、対応が必要なものを見つけます。"
+			},
+			"editCards": "カードを編集",
+			"editCardsModal": {
+				"title": "ダッシュボードのカード",
+				"description": "ダッシュボードに表示するカードを選択してください。",
+				"groups": {
+					"uptime": "稼働率"
+				},
+				"done": "完了"
+			},
+			"arrange": {
+				"start": "並べ替え",
+				"done": "完了",
+				"reset": "順序をリセット",
+				"handle": "ドラッグして {{card}} を移動"
+			}
+		}
+	}
+}

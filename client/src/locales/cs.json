@@ -1,0 +1,2666 @@
+{
+	"common": {
+		"auth": {
+			"roles": {
+				"admin": "Administrátor",
+				"demo": "Demo",
+				"superadmin": "Superadministrátor",
+				"user": "Uživatel"
+			}
+		},
+		"alerts": {
+			"pageSpeedApiKey": {
+				"content": "Upozornění: Zatím jste nepřidali klíč Google PageSpeed API. Přejděte do <settingsLink>Nastavení</settingsLink> a přidejte ho. Bez něj nebude monitor PageSpeed fungovat."
+			}
+		},
+		"appName": "Checkmate",
+		"breadcrumbs": {
+			"details": "Podrobnosti",
+			"home": "Domů"
+		},
+		"buttons": {
+			"addMember": "Přidat člena",
+			"cancel": "Zrušit",
+			"close": "Zavřít",
+			"configure": "Konfigurovat",
+			"confirm": "Potvrdit",
+			"create": "Vytvořit",
+			"delete": "Smazat",
+			"generateToken": "Vygenerovat token",
+			"incidents": "Incidenty",
+			"inviteMember": "Pozvat člena",
+			"pause": "Pozastavit",
+			"resume": "Obnovit",
+			"save": "Uložit",
+			"next": "Další",
+			"back": "Zpět",
+			"sendInvite": "Odeslat pozvánku",
+			"test": "Test",
+			"testNotifications": "Testovat oznámení",
+			"toggleTheme": "Přepnout mezi světlým a tmavým motivem",
+			"flushQueue": "Vyprázdnit frontu",
+			"notFound": "Přejít na hlavní přehled",
+			"resetPassword": "Obnovit heslo",
+			"clear": "Vymazat",
+			"addDemo": "Přidat ukázkové monitory",
+			"removeMonitors": "Odebrat monitory",
+			"sendTestEmail": "Odeslat testovací email",
+			"exportToJSON": "Exportovat do JSON",
+			"importFromJSON": "Importovat z JSON",
+			"clearFilters": "Vymazat filtry",
+			"removeUser": "Odebrat uživatele",
+			"removeItem": "Odebrat: {{item}}"
+		},
+		"charts": {
+			"labels": {
+				"averageResponseTime": "Průměrná doba odezvy",
+				"checkCount": "Kontroly",
+				"cpuUsage": "Využití CPU",
+				"downtime": "Výpadek",
+				"high": "Vysoké",
+				"low": "Nízké",
+				"memoryUsage": "Využití paměti",
+				"responseTime": "Doba odezvy",
+				"timingPhases": "Fáze požadavku",
+				"totalResponseTime": "Celková doba odezvy",
+				"uptime": "Dostupnost"
+			},
+			"histogram": {
+				"avg": "Prům.: {{value}}",
+				"max": "Max: {{value}}",
+				"responseTime": "Doba odezvy: {{value}}",
+				"total": "Celkem: {{value}}",
+				"avgCpuUsage": "Průměrné využití CPU: {{value}}",
+				"avgMemoryUsage": "Průměrné využití paměti: {{value}}"
+			},
+			"phases": {
+				"dns": "DNS",
+				"tcp": "TCP",
+				"tls": "TLS",
+				"request": "Požadavek",
+				"firstByte": "První bajt",
+				"download": "Stahování"
+			}
+		},
+		"dialogs": {
+			"delete": {
+				"description": "Tuto akci nelze vrátit zpět.",
+				"title": "Opravdu chcete toto smazat?"
+			}
+		},
+		"labels": {
+			"active": "Aktivní",
+			"paused": "pozastaveno",
+			"na": "N/A",
+			"resolved": "Vyřešeno",
+			"responseTime": "Doba odezvy",
+			"state": "Stav",
+			"uptime": "Doba běhu",
+			"health": "Stav zdraví",
+			"restarts": "Restarty",
+			"idle": "Nečinný",
+			"running": "Spuštěno"
+		},
+		"form": {
+			"autocomplete": {
+				"placeholder": "Začněte psát pro vyhledávání"
+			},
+			"role": {
+				"option": {
+					"role": {
+						"label": "Role"
+					}
+				}
+			},
+			"name": {
+				"option": {
+					"firstName": {
+						"label": "Jméno",
+						"placeholder": "Jan"
+					},
+					"lastName": {
+						"label": "Příjmení",
+						"placeholder": "Novák"
+					}
+				}
+			},
+			"email": {
+				"option": {
+					"email": {
+						"label": "Email",
+						"placeholder": "you@example.com"
+					}
+				}
+			}
+		},
+		"table": {
+			"empty": "Zde nic není",
+			"headers": {
+				"actions": "Akce",
+				"dateTime": "Datum a čas",
+				"message": "Zpráva",
+				"monitor": "Monitor",
+				"monitorId": "ID monitoru",
+				"name": "Název",
+				"status": "Stav",
+				"type": "Typ",
+				"url": "URL",
+				"interval": "Interval",
+				"active": "Aktivní",
+				"responseTime": "Doba odezvy",
+				"tags": "Štítky"
+			}
+		},
+		"statusCode": {
+			"down": "Mimo provoz",
+			"networkError": {
+				"dns": "Nepodařilo se přeložit název hostitele (vyhledávání DNS selhalo).",
+				"refused": "Server odmítl spojení (port je uzavřený nebo služba neposlouchá).",
+				"reset": "Spojení bylo resetováno před přijetím odpovědi.",
+				"timeout": "Server neodpověděl včas (vypršel časový limit požadavku).",
+				"tls": "Selhal handshake TLS nebo SSL (problém s certifikátem nebo šifrováním).",
+				"unknown": "Z cíle nebyla obdržena žádná odpověď HTTP."
+			}
+		},
+		"copy": {
+			"copy": "Kopírovat do schránky",
+			"copied": "Zkopírováno do schránky",
+			"copyFailed": "Kopírování se nezdařilo. Označte text a zkopírujte ho ručně."
+		},
+		"filters": {
+			"any": "Jakýkoli",
+			"state": "Stav"
+		},
+		"fallback": {
+			"error": {
+				"title": "Něco se pokazilo",
+				"description": "Zkuste to prosím později",
+				"action": "Načíst znovu"
+			}
+		},
+		"secret": {
+			"stored": "Hodnota je uložena.",
+			"replace": "Nahradit",
+			"remove": "Odebrat",
+			"keep": "Ponechat uloženou hodnotu",
+			"willBeRemoved": "Po uložení bude odebráno.",
+			"undo": "Zpět"
+		}
+	},
+	"components": {
+		"imageUpload": {
+			"clickToUpload": "Klikněte pro nahrání",
+			"dragAndDrop": "nebo přetáhněte",
+			"supportedFormats": "Podporované formáty",
+			"maxSize": "Max. velikost",
+			"orDragAndDrop": "nebo přetáhněte soubor",
+			"errors": {
+				"invalidFileSize": "Soubor je příliš velký!",
+				"invalidFileFormat": "Nepodporovaný formát souboru!"
+			}
+		},
+		"multiSelect": {
+			"selectedCount_one": "{{count}} vybraná položka",
+			"selectedCount_few": "{{count}} vybrané položky",
+			"selectedCount_many": "{{count}} vybraných položek",
+			"selectedCount_other": "{{count}} vybraných položek"
+		},
+		"headerStatusPageControls": {
+			"publicLink": "Veřejný odkaz"
+		},
+		"headerTimeRange": {
+			"labels": {
+				"day": "Den",
+				"month": "Měsíc",
+				"recent": "Nedávné",
+				"week": "Týden",
+				"year": "Rok",
+				"all": "Vše"
+			},
+			"description": {
+				"recent": "Zobrazení statistik za poslední 2 hodiny.",
+				"day": "Zobrazení statistik za posledních 24 hodin.",
+				"week": "Zobrazení statistik za posledních 7 dní.",
+				"month": "Zobrazení statistik za posledních 30 dní.",
+				"year": "Zobrazení statistik za posledních 365 dní.",
+				"all": "Zobrazení statistik za celé období."
+			},
+			"rangeExceedsRetention": "Historie se uchovává {{days}} dní, takže toto období zobrazuje nejvýše posledních {{days}} dní.",
+			"retentionSettingsLink": "Změnit uchovávání"
+		},
+		"offlineBanner": {
+			"serverUnreachable": "Nelze se spojit se serverem",
+			"retry": "Zkusit znovu",
+			"retrying": "Opakuji pokus...",
+			"reconnected": "Podařilo se úspěšně obnovit spojení se serverem"
+		},
+		"egressBanner": {
+			"degraded": "Checkmate nemůže dosáhnout svých cílů spolehlivosti. Odchozí připojení je zřejmě nedostupné od {{time}}; selhání monitorů nejsou hlášena jako incidenty, dokud se neobnoví.",
+			"degradedNoTime": "Checkmate nemůže dosáhnout svých cílů spolehlivosti. Odchozí připojení je zřejmě nedostupné; selhání monitorů nejsou hlášena jako incidenty, dokud se neobnoví.",
+			"degradedWorkers": "{{degraded}} z {{total}} workerů ztratilo odchozí připojení od {{time}}. Jejich selhání monitorů nejsou hlášena jako incidenty, dokud se neobnoví.",
+			"degradedWorkersNoTime": "{{degraded}} z {{total}} workerů ztratilo odchozí připojení. Jejich selhání monitorů nejsou hlášena jako incidenty, dokud se neobnoví."
+		},
+		"sidebar": {
+			"menu": {
+				"uptime": "Dostupnost",
+				"pagespeed": "Pagespeed",
+				"infrastructure": "Infrastruktura",
+				"docker": "Docker",
+				"notifications": "Oznámení",
+				"checks": "Kontroly",
+				"incidents": "Incidenty",
+				"statusPages": "Stavové stránky",
+				"maintenance": "Údržba",
+				"logs": "Záznamy",
+				"settings": "Nastavení",
+				"groups": {
+					"monitoring": "Monitorování",
+					"alerting": "Upozornění",
+					"reporting": "Přehledy",
+					"configuration": "Konfigurace"
+				},
+				"dashboard": "Přehled"
+			},
+			"bottomMenu": {
+				"support": "Podpora",
+				"discussions": "Diskuze",
+				"docs": "Dokumentace",
+				"changelog": "Záznam změn"
+			},
+			"accountMenu": {
+				"profile": "Profil",
+				"password": "Heslo",
+				"team": "Tým"
+			},
+			"starPrompt": {
+				"title": "Ohodnoťte Checkmate",
+				"description": "Sledujte nejnovější vydání a pomozte rozšířit komunitu na GitHubu"
+			},
+			"authFooter": {
+				"navControls": "Ovládací prvky",
+				"logOut": "Odhlásit se",
+				"roles": {
+					"superAdmin": "Superadministrátor",
+					"admin": "Administrátor",
+					"user": "Uživatel",
+					"demoUser": "Demo uživatel"
+				}
+			},
+			"toggle": {
+				"collapse": "Sbalit postranní panel",
+				"expand": "Rozbalit postranní panel"
+			},
+			"cards": {
+				"forExample": "Například",
+				"readDocs": "Přečíst dokumentaci",
+				"dashboard": {
+					"description": "Vaše domovská stránka. Karty ukazují stav monitorů, které jsou právě nedostupné, a dostupnost vašich monitorů.",
+					"examples": {
+						"first": "Otevřete ji ráno jako první a hned uvidíte, jestli něco nefunguje.",
+						"second": "Přetáhněte karty do požadovaného pořadí a skryjte ty, které nepotřebujete."
+					}
+				},
+				"uptime": {
+					"description": "Monitory, které podle plánu kontrolují, zda je služba dostupná. Typy zahrnují HTTP, ping, port, DNS, heartbeat, WebSocket, gRPC a herní servery.",
+					"examples": {
+						"first": "HTTP monitor, který každou minutu kontroluje váš web a upozorní vás, když přestane odpovídat.",
+						"second": "Heartbeat monitor, kterému noční záloha po dokončení pošle ping, takže se dozvíte, když úloha neproběhne."
+					}
+				},
+				"docker": {
+					"description": "Jeden monitor na Docker hostitele. Checkmate sleduje každý kontejner na něm, každý s vlastními grafy prostředků a logy.",
+					"examples": {
+						"first": "Připojte Docker démona svého domácího serveru a otevřete libovolný kontejner, abyste viděli jeho CPU, paměť a logy.",
+						"second": "Na první pohled uvidíte, které kontejnery na hostiteli jsou zastavené."
+					}
+				},
+				"infrastructure": {
+					"description": "Metriky CPU, paměti, disku a sítě z vašich serverů, které sbírá agent Capture nainstalovaný na každém z nich.",
+					"examples": {
+						"first": "Dostaňte upozornění, když je disk serveru zaplněný z více než 90 %.",
+						"second": "Zobrazte v grafu teplotu CPU malého domácího serveru."
+					}
+				},
+				"pagespeed": {
+					"description": "Podle plánu spouští Google Lighthouse na stránce a zaznamenává skóre Výkon, Přístupnost, Doporučené postupy a SEO.",
+					"examples": {
+						"first": "Sledujte skóre Výkon své domovské stránky a najděte vydání, které ji zpomalilo.",
+						"second": "Otestujte svou vstupní stránku jako mobilní návštěvník a zjistěte, jak si vede na telefonech."
+					}
+				},
+				"incidents": {
+					"description": "Období, kdy byl monitor nedostupný. Incident se otevře, když monitor vypadne, a uzavře se, když se obnoví nebo ho někdo vyřeší.",
+					"examples": {
+						"first": "Podívejte se, kdy vaše API v noci vypadlo, jak dlouho výpadek trval a kdy se obnovilo.",
+						"second": "Vyřešte incident ručně a zanechte komentář, co pomohlo."
+					}
+				},
+				"notifications": {
+					"description": "Kam chodí upozornění: e-mail, Slack, Discord, Telegram, PagerDuty, webhooky a další. Kanál nastavíte jednou a připojíte ho k libovolnému počtu monitorů.",
+					"examples": {
+						"first": "Nastavte jedno oznámení do Slacku a připojte ho ke všem produkčním monitorům.",
+						"second": "Pošlete testovací zprávu a ověřte token Telegram bota dříve, než ho připojíte k monitoru."
+					}
+				},
+				"maintenance": {
+					"description": "Plánované období, kdy se vybrané monitory nekontrolují, takže plánovaný výpadek nevyvolá incidenty ani upozornění. Okna proběhnou jednou nebo se opakují denně či týdně.",
+					"examples": {
+						"first": "Týdenní okno každou neděli ve 2:00, kdy se zálohuje vaše databáze.",
+						"second": "Jednorázové dvouhodinové okno v sobotu večer kvůli migraci serveru."
+					}
+				},
+				"status": {
+					"description": "Veřejné stránky se stavem monitorů, které vyberete. Monitory, které nepřidáte, zůstanou soukromé.",
+					"examples": {
+						"first": "Stránka, kterou si zákazníci během výpadku otevřou místo psaní na podporu.",
+						"second": "Přidejte své logo a barvu značky, aby stránka vypadala jako součást vašeho webu."
+					}
+				},
+				"checks": {
+					"description": "Každý výsledek, který vaše monitory zaznamenaly: zda kontrola prošla, jak dlouho trvala a případnou chybu. Kontroly jsou podkladem pro dostupnost, grafy a incidenty.",
+					"examples": {
+						"first": "Vyfiltrujte kontroly monitoru na selhání za poslední týden a uvidíte chybu u každé z nich.",
+						"second": "Zužte seznam na jeden monitor a poslední den a přesně uvidíte, kdy začal selhávat."
+					}
+				},
+				"logs": {
+					"description": "Stav samotného Checkmate: logy aplikace, fronta úloh a diagnostika serveru. Pouze pro administrátory.",
+					"examples": {
+						"first": "Když se monitory přestanou aktualizovat, zjistěte, zda fronta úloh stále zpracovává kontroly.",
+						"second": "Vyfiltrujte logy aplikace na chyby a zjistěte, proč něco selhalo."
+					}
+				},
+				"settings": {
+					"description": "Vaše vlastní předvolby a nastavení celé instance, například výchozí prahy upozornění, uchovávání kontrol, e-mail a integrace.",
+					"examples": {
+						"first": "Změňte, jak dlouho se uchovává historie kontrol, nebo přidejte API klíč Google PageSpeed, aby audity nebyly omezovány.",
+						"second": "Zadejte SMTP server, přes který Checkmate posílá e-mailová upozornění."
+					}
+				}
+			}
+		},
+		"starPrompt": {
+			"title": "Ohodnoťte Checkmate",
+			"description": "Sledujte nejnovější vydání a pomozte rozšířit komunitu na GitHubu"
+		},
+		"pageHeader": {
+			"links": {
+				"support": "Podpora",
+				"discussions": "Diskuze",
+				"docs": "Dokumentace",
+				"changelog": "Seznam změn"
+			},
+			"update": {
+				"available": "{{version}} k dispozici",
+				"tooltip": "Je k dispozici novější verze Checkmate. Zobrazit poznámky k vydání."
+			}
+		},
+		"whatsNew": {
+			"eyebrow": "Novinky v Checkmate {{version}}",
+			"stepCount": "{{current}} z {{total}}",
+			"goToStep": "Přejít na krok {{step}}",
+			"skip": "Přeskočit",
+			"done": "Hotovo",
+			"connectTag": "Checkmate Connect",
+			"connectHint": "Superadmin zaregistruje tento server v sekci {{settings}}.",
+			"connectAskSuperadmin": "Požádejte superadmina, aby to nastavil v sekci {{settings}}.",
+			"connectCta": "Nastavit Checkmate Connect",
+			"steps": {
+				"dashboard": {
+					"title": "Nástěnka je vaše nová úvodní stránka",
+					"description": "Checkmate se otevírá na nástěnce, která ukazuje stav monitorů, které z nich nefungují a dostupnost každého z nich. Administrátoři vidí také frontu úloh a diagnostiku Checkmate. Karty seřadíte libovolně pomocí volby {{arrange}}. Nepotřebné karty skryjete pomocí volby {{editCards}}."
+				},
+				"heartbeat": {
+					"title": "Heartbeat monitory pro plánované úlohy",
+					"description": "Úlohy cron, zálohy a skripty posílají Checkmate ping při každém spuštění. Pokud v okně upozornění žádný ping nedorazí, monitor se označí jako nefunkční a odešlou se vaše oznámení."
+				},
+				"remoteAccess": {
+					"title": "Otevřete Checkmate odkudkoli bez otevírání portů",
+					"description": "S Checkmate Connect udržuje tento server otevřený odchozí tunel. Připojíte se k němu přes jeho adresu Connect bez otevírání příchozích portů a bez nastavování VPN."
+				},
+				"backups": {
+					"title": "Naplánujte šifrované zálohy do cloudu",
+					"description": "Zálohujte do Checkmate Connect každé 1, 3 nebo 7 dní, buď celou databázi, nebo jen konfiguraci. Tento server data před nahráním zašifruje. Zálohu obnovíte v sekci {{settings}}."
+				},
+				"intervals": {
+					"title": "Kontrolujte monitory každou hodinu nebo jednou denně",
+					"description": "Monitor teď může běžet každé 1, 2, 6 nebo 12 hodin, případně jednou denně. Pokud požadovaný interval v seznamu není, zadejte ho. Dlouhé intervaly se hodí pro monitory, které nepotřebují kontrolu každou minutu, například PageSpeed."
+				}
+			},
+			"scene": {
+				"heartbeat": {
+					"monitorName": "Noční záloha",
+					"subtitle": "{{type}} · okno upozornění {{window}}",
+					"downTitle": "{{name}} nefunguje",
+					"pingNotReceived": "Ping nepřijat"
+				},
+				"remote": {
+					"network": "Vaše síť",
+					"server": "Server Checkmate",
+					"tunnel": "Odchozí tunel",
+					"noInbound": "Žádné otevřené příchozí porty",
+					"laptop": "Váš notebook"
+				},
+				"backup": {
+					"encrypted": "Zašifrováno zde před nahráním. Cloud ukládá jen šifrovaný text.",
+					"database": "Databáze",
+					"connect": "Connect"
+				},
+				"interval": {
+					"createMonitor": "Vytvořit monitor",
+					"checksInADay": "Kontroly za den",
+					"checksPerDay_one": "{{formatted}} kontrola denně",
+					"checksPerDay_few": "{{formatted}} kontroly denně",
+					"checksPerDay_many": "{{formatted}} kontroly denně",
+					"checksPerDay_other": "{{formatted}} kontrol denně",
+					"nextCheck": "Další kontrola za {{interval}}"
+				}
+			}
+		},
+		"notifications": {
+			"title": "Oznámení",
+			"empty": "Vše máte přečteno",
+			"showRecent": "Zobrazit poslední týden",
+			"emptyRecent": "Za poslední týden žádné incidenty",
+			"newIncidents": "Nové incidenty: {{count}}"
+		}
+	},
+	"pages": {
+		"proxies": {
+			"header": {
+				"title": "Proxy",
+				"description": "Spravujte proxy servery pro směrování provozu HTTP monitorů."
+			},
+			"fallback": {
+				"title": "Zatím žádné proxy",
+				"description": "Směrujte kontroly HTTP monitorů přes proxy server. Jakmile proxy vytvoříte, můžete ji vybrat u jednotlivých monitorů nebo ji nastavit jako globální výchozí v Nastavení.",
+				"actionButton": "Vytvořit proxy"
+			},
+			"form": {
+				"name": {
+					"title": "Název proxy",
+					"description": "Výstižný název pro identifikaci této proxy",
+					"optionName": "Název proxy",
+					"placeholder": "Moje proxy"
+				},
+				"server": {
+					"title": "Proxy server",
+					"description": "Kde je proxy server dostupný. Nastavte protokol, kterým se k němu Checkmate připojuje, jeho název hostitele nebo IP adresu a port, na kterém naslouchá.",
+					"option": {
+						"protocol": {
+							"label": "Protokol"
+						},
+						"host": {
+							"label": "Název hostitele / IP adresa",
+							"placeholder": "proxy.example.com"
+						},
+						"port": {
+							"label": "Port"
+						}
+					}
+				},
+				"auth": {
+					"title": "Ověření",
+					"description": "Volitelné. Potřeba pouze tehdy, pokud proxy server vyžaduje základní ověření.",
+					"option": {
+						"username": {
+							"label": "Uživatelské jméno",
+							"placeholder": "Uživatelské jméno proxy"
+						},
+						"password": {
+							"label": "Heslo"
+						}
+					}
+				}
+			},
+			"table": {
+				"headers": {
+					"protocol": "Protokol",
+					"host": "Hostitel",
+					"port": "Port"
+				}
+			}
+		},
+		"notFound": {
+			"title": "Ale ne! Upustili jste své sushi!",
+			"subtitle": "Buď tato URL neexistuje, nebo k ní nemáte přístup."
+		},
+		"account": {
+			"tabs": {
+				"profile": "Profil",
+				"password": "Heslo",
+				"team": "Tým"
+			},
+			"form": {
+				"name": {
+					"title": "Jméno",
+					"description": "Aktualizujte své osobní údaje"
+				},
+				"photo": {
+					"title": "Profilová fotografie",
+					"description": "Nahrajte profilový obrázek"
+				},
+				"currentPassword": {
+					"title": "Aktuální heslo",
+					"description": "Zadejte aktuální heslo pro ověření totožnosti",
+					"option": {
+						"label": "Aktuální heslo",
+						"placeholder": "Zadejte aktuální heslo"
+					}
+				},
+				"newPassword": {
+					"title": "Nové heslo",
+					"description": "Zvolte silné heslo s alespoň 8 znaky",
+					"option": {
+						"newPassword": {
+							"label": "Nové heslo",
+							"placeholder": "Zadejte nové heslo"
+						},
+						"confirm": {
+							"label": "Potvrzení hesla",
+							"placeholder": "Potvrďte nové heslo"
+						}
+					}
+				},
+				"deleteAccount": {
+					"title": "Smazat účet",
+					"description": "Tato akce je trvalá a nelze ji vrátit zpět"
+				}
+			},
+			"team": {
+				"filter": {
+					"placeholder": "Filtrovat podle role",
+					"all": "Všechny role",
+					"admin": "Administrátor",
+					"member": "Člen"
+				},
+				"table": {
+					"headers": {
+						"email": "Email",
+						"role": "Role",
+						"created": "Vytvořeno"
+					}
+				},
+				"addMember": {
+					"title": "Registrace nového člena týmu",
+					"description": "Vytvořte nový uživatelský účet. Po vytvoření bezpečně sdílejte přihlašovací údaje."
+				},
+				"invite": {
+					"title": "Pozvat člena týmu",
+					"description": "Odešlete pozvánku k připojení do vašeho týmu",
+					"email": {
+						"label": "Emailová adresa",
+						"placeholder": "Zadejte emailovou adresu"
+					},
+					"role": {
+						"label": "Role",
+						"placeholder": "Vyberte roli"
+					},
+					"linkLabel": "Odkaz pro pozvánku"
+				},
+				"fallback": {
+					"title": "Zatím žádní členové týmu",
+					"description": "Pozvěte kolegy e-mailem nebo je přidejte přímo. Jakmile se připojí, objeví se zde se svou rolí."
+				}
+			},
+			"header": {
+				"title": "Účet",
+				"description": "Spravujte profil, heslo, tým a předvolby pracovního prostoru."
+			}
+		},
+		"auth": {
+			"brandPanel": {
+				"eyebrow": "Open-source monitoring infrastruktury",
+				"tagline": "Sledujte každý krok vašich serverů.",
+				"description": "Monitorování dostupnosti, doby odezvy a incidentů v reálném čase - self-hosted a vaše."
+			},
+			"common": {
+				"passwordRules": {
+					"length": {
+						"beginning": "Heslo musí být dlouhé alespoň",
+						"highlighted": "8 znaků"
+					},
+					"lowercase": {
+						"beginning": "Heslo musí obsahovat alespoň",
+						"highlighted": "1 malé písmeno"
+					},
+					"match": {
+						"beginning": "Obě hesla se",
+						"highlighted": "musí shodovat"
+					},
+					"number": {
+						"beginning": "Heslo musí obsahovat alespoň",
+						"highlighted": "1 číslo"
+					},
+					"special": {
+						"beginning": "Heslo musí obsahovat alespoň",
+						"highlighted": "1 speciální znak"
+					},
+					"uppercase": {
+						"beginning": "Heslo musí obsahovat alespoň",
+						"highlighted": "1 velké písmeno"
+					}
+				},
+				"form": {
+					"option": {
+						"email": {
+							"label": "Email",
+							"placeholder": "me@example.com"
+						},
+						"password": {
+							"label": "Heslo",
+							"placeholder": "********"
+						},
+						"confirmPassword": {
+							"label": "Potvrzení hesla"
+						}
+					}
+				}
+			},
+			"login": {
+				"title": "Vítejte zpět v Checkmate!",
+				"subtitle": "Přihlaste se pro pokračování",
+				"submit": "Přihlásit se",
+				"links": {
+					"forgotPassword": {
+						"text": "Zapomněli jste heslo?",
+						"linkText": "Obnovit heslo"
+					},
+					"register": {
+						"text": "Nemáte účet?",
+						"linkText": "Zaregistrujte se zde"
+					}
+				}
+			},
+			"register": {
+				"title": "Vítejte v Checkmate!",
+				"subtitle": "Zaregistrujte se a začněte",
+				"submit": "Registrovat",
+				"form": {
+					"option": {
+						"setupToken": {
+							"label": "Instalační token",
+							"placeholder": "Hodnota SETUP_TOKEN nastavená na serveru"
+						}
+					}
+				},
+				"setupNotice": "Tato stránka je k dispozici pouze během počátečního nastavení. Po zaregistrování super administrátora lze pozvat další uživatele z nastavení týmu."
+			},
+			"forgotPassword": {
+				"title": "Zapomněli jste heslo?",
+				"subtitle": "Žádný problém, zašleme vám pokyny k obnovení.",
+				"submit": "Požádat o obnovení",
+				"links": {
+					"login": {
+						"text": "Zpět na",
+						"linkText": "přihlášení"
+					}
+				}
+			},
+			"setNewPassword": {
+				"title": "Obnovte své heslo",
+				"subtitle": "Vaše nové heslo musí být odlišné od dříve použitých hesel."
+			}
+		},
+		"checks": {
+			"selects": {
+				"monitor": {
+					"all": "Všechny monitory"
+				},
+				"status": {
+					"all": "Vše",
+					"down": "Nedostupné",
+					"up": "Dostupné",
+					"degraded": "Odchozí připojení omezeno"
+				}
+			},
+			"table": {
+				"empty": "Žádné neúspěšné kontroly v tomto období",
+				"egressDegraded": "Odchozí připojení omezeno",
+				"headers": {
+					"statusCode": "Stavový kód",
+					"location": "Umístění"
+				}
+			},
+			"fallback": {
+				"title": "Zatím žádné kontroly",
+				"description": "Jakmile vytvoříte monitor, každá kontrola stavu a doba odezvy se zde zobrazí jako kontrola."
+			},
+			"header": {
+				"title": "Kontroly",
+				"description": "Každá sonda, kterou Checkmate spustí proti vašim monitorům, se zde objeví se stavovým kódem a dobou odezvy."
+			}
+		},
+		"common": {
+			"monitors": {
+				"actions": {
+					"configure": "Konfigurovat",
+					"delete": "Smazat",
+					"generateToken": "Vygenerovat token",
+					"details": "Podrobnosti",
+					"incidents": "Incidenty",
+					"inviteMember": "Pozvat člena",
+					"openSite": "Otevřít stránku",
+					"pause": "Pozastavit",
+					"resume": "Obnovit",
+					"addToGroup": "Přidat do skupiny",
+					"moveToGroup": "Přesunout do skupiny",
+					"removeFromGroup": "Odebrat ze skupiny",
+					"selectAll": "Vybrat všechny monitory",
+					"selectMonitor": "Vybrat {{name}}",
+					"bulkSelected_one": "Vybrán {{count}} monitor",
+					"bulkSelected_other": "Vybráno {{count}} monitorů"
+				},
+				"statBoxes": {
+					"activeFor": "Aktivní po dobu",
+					"checkingEvery": "Interval kontroly: {{interval}}",
+					"certificateExpiry": "Expirace certifikátu",
+					"domainExpiry": "Expirace domény",
+					"lastCheck": "Poslední kontrola",
+					"lastResponseTime": "Poslední doba odezvy",
+					"serviceIsDown": "Služba je nedostupná"
+				},
+				"status": {
+					"down": "nedostupný",
+					"breached": "překročen práh",
+					"initializing": "inicializace",
+					"maintenance": "údržba",
+					"paused": "pozastaveno",
+					"total": "celkem",
+					"up": "dostupný",
+					"degraded": "odchozí připojení omezeno"
+				},
+				"monitorTypes": {
+					"optionDocker": "Docker",
+					"optionGame": "Hra",
+					"optionHttp": "HTTP(S)",
+					"optionPing": "Ping",
+					"optionPort": "Port",
+					"optionPagespeed": "PageSpeed",
+					"optionHardware": "Infrastruktura",
+					"optionGrpc": "gRPC",
+					"optionWebSocket": "WebSocket",
+					"optionDns": "DNS",
+					"optionHeartbeat": "Heartbeat"
+				},
+				"bulkPause": {
+					"paused_one": "{{count}} monitor pozastaven",
+					"paused_other": "{{count}} monitorů pozastaveno",
+					"resumed_one": "{{count}} monitor obnoven",
+					"resumed_other": "{{count}} monitorů obnoveno",
+					"alreadyPaused_one": "Vybraný monitor je již pozastaven",
+					"alreadyPaused_other": "Všechny vybrané monitory jsou již pozastaveny",
+					"alreadyRunning_one": "Vybraný monitor již běží",
+					"alreadyRunning_other": "Všechny vybrané monitory již běží",
+					"partialFailure": "Bylo aktualizováno {{successCount}} monitorů, ale u {{failedCount}} se nezdařila synchronizace s frontou úloh"
+				},
+				"groups": {
+					"ungrouped": "Bez skupiny",
+					"monitorCount_one": "{{count}} monitor",
+					"monitorCount_few": "{{count}} monitory",
+					"monitorCount_many": "{{count}} monitoru",
+					"monitorCount_other": "{{count}} monitorů",
+					"headline": {
+						"allUp": "Vše běží",
+						"down": "{{count}} mimo provoz",
+						"breached": "{{count}} nad limitem",
+						"checking": "Kontroluje se",
+						"maintenance": "V údržbě",
+						"paused": "Pozastaveno",
+						"partlyPaused": "Částečně pozastaveno"
+					},
+					"counts": {
+						"up": "běží",
+						"down": "mimo provoz",
+						"breached": "nad limitem",
+						"paused": "pozastaveno",
+						"initializing": "inicializace",
+						"maintenance": "v údržbě"
+					}
+				}
+			}
+		},
+		"createMonitor": {
+			"form": {
+				"advanced": {
+					"description": "Volitelná nastavení pro pokročilé použití",
+					"option": {
+						"method": {
+							"label": "Metoda požadavku",
+							"description": {
+								"GET": "GET načte celou odpověď včetně těla. Pokročilé porovnávání je plně podporováno",
+								"HEAD": "HEAD načte pouze hlavičky odpovědi, což snižuje zátěž cíle. Podporuje porovnávání stavových kódů, ale ne pokročilé porovnávání, protože odpověď nemá tělo."
+							}
+						},
+						"advancedMatching": {
+							"label": "Použít pokročilé porovnávání"
+						},
+						"expectedValue": {
+							"label": "Očekávaná hodnota"
+						},
+						"jsonPath": {
+							"description": "Tento výraz bude vyhodnocen proti odpovědi ve formátu JSON a výsledek bude použit k porovnání s očekávanou hodnotou. Dokumentaci dotazovacího jazyka naleznete na <jmesLink>jmespath.org</jmesLink>.",
+							"label": "Výraz JSONPath"
+						},
+						"matchMethod": {
+							"label": "Metoda porovnání",
+							"equal": "Rovná se",
+							"include": "Obsahuje",
+							"regex": "Regulární výraz"
+						},
+						"customUpCodes": {
+							"label": "Přijímané stavové kódy",
+							"description": "Přidejte kódy mimo 2xx, které se mají také považovat za úspěšné."
+						}
+					},
+					"title": "Pokročilá nastavení"
+				},
+				"frequency": {
+					"description": "Jak často chcete kontrolovat stav tohoto monitoru?",
+					"customHint": "Není v seznamu? Zadejte libovolné číslo a vyberte sekundy, minuty, hodiny nebo dny.",
+					"option": {
+						"frequency": {
+							"label": "Frekvence kontroly",
+							"value": {
+								"fifteenMinutes": "15 minut",
+								"fifteenSeconds": "15 sekund",
+								"fiveMinutes": "5 minut",
+								"fourMinutes": "4 minuty",
+								"oneMinute": "1 minuta",
+								"tenMinutes": "10 minut",
+								"thirtyMinutes": "30 minut",
+								"thirtySeconds": "30 sekund",
+								"threeMinutes": "3 minuty",
+								"twoMinutes": "2 minuty"
+							}
+						}
+					},
+					"heartbeat": {
+						"title": "Okno upozornění",
+						"description": "Jak dlouho čekat na ping, než bude monitor označen jako nedostupný?",
+						"label": "Upozornit, pokud nepřijde ping do",
+						"hint": "Zvolte plán úlohy s rezervou, např. 65 minut pro úlohu spouštěnou každou hodinu."
+					},
+					"title": "Frekvence kontroly"
+				},
+				"general": {
+					"url": {
+						"alert": "Budoucí kontroly budou používat novou URL. Historická data tohoto monitoru zůstanou zachována, byla však shromážděna ze staré URL."
+					},
+					"option": {
+						"host": {
+							"label": "Hostitel",
+							"placeholder": "192.168.1.100 nebo example.com"
+						},
+						"name": {
+							"label": "Zobrazovaný název",
+							"placeholder": "např. Moje stránka"
+						},
+						"secret": {
+							"label": "Autorizační tajný klíč",
+							"placeholder": "Zadejte svůj tajný klíč"
+						},
+						"url": {
+							"label": "URL",
+							"placeholder": "https://www.google.com"
+						},
+						"proxyMode": {
+							"label": "Proxy",
+							"value": {
+								"inheritDirect": "Výchozí (přímé připojení)",
+								"inheritGlobal": "Výchozí ({{name}})",
+								"none": "Nikdy nepoužívat proxy",
+								"custom": "Vlastní proxy"
+							},
+							"description": {
+								"inheritDirect": "Není nastavena žádná globální proxy, připojení je přímé. Pokud bude globální proxy nastavena později, tento monitor ji použije.",
+								"inheritGlobal": "Použít globální nastavení proxy",
+								"none": "Vždy se připojuje přímo, i když bude později povolena globální proxy.",
+								"custom": "Směrovat kontroly tohoto monitoru přes konkrétní proxy. Přepíše globální proxy"
+							}
+						},
+						"proxy": {
+							"label": "Proxy server"
+						},
+						"game": {
+							"label": "Vybrat hru",
+							"placeholder": "Vyberte hru"
+						},
+						"port": {
+							"label": "Port ke sledování",
+							"placeholder": "80"
+						},
+						"grpcServiceName": {
+							"label": "Název služby",
+							"placeholder": "např. my.service.v1 (nechte prázdné pro celkový stav)"
+						},
+						"wsUrl": {
+							"label": "WebSocket URL",
+							"placeholder": "wss://example.com/socket"
+						},
+						"captureUrl": {
+							"label": "Endpoint Capture",
+							"placeholder": "http://192.168.1.10:5001/api/v1/metrics"
+						},
+						"dnsRecordType": {
+							"label": "Typ záznamu DNS",
+							"value": {
+								"A": "A",
+								"AAAA": "AAAA",
+								"CNAME": "CNAME",
+								"MX": "MX",
+								"NS": "NS",
+								"TXT": "TXT"
+							}
+						},
+						"dnsServer": {
+							"label": "DNS server",
+							"placeholder": "8.8.8.8"
+						},
+						"strategy": {
+							"desktop": "Stolní počítač",
+							"label": "Strategie",
+							"mobile": "Mobil"
+						},
+						"dockerHost": {
+							"label": "Docker hostitel",
+							"placeholder": "unix:///var/run/docker.sock"
+						}
+					},
+					"title": "Obecná nastavení",
+					"description": {
+						"http": "Zadejte URL nebo IP adresu ke sledování (např. https://example.com/ nebo 192.168.1.100) a přidejte jasný zobrazovaný název, který se zobrazí na přehledu.",
+						"ping": "Zadejte IP adresu nebo název hostitele pro ping (např. 192.168.1.100 nebo example.com) a přidejte přehledný název, který se zobrazí na dashboardu.",
+						"port": "Zadejte URL nebo IP serveru, číslo portu a přehledný název, který se zobrazí na dashboardu.",
+						"docker": "Zadejte název nebo ID Docker kontejneru. Můžete použít buď název kontejneru (např. my-app) nebo ID kontejneru (úplné 64znakové ID nebo krátké ID).",
+						"game": "Zadejte IP adresu nebo název hostitele a číslo portu pro ping (např. 192.168.1.100 nebo example.com) a vyberte typ hry. Některé hry vyžadují povolení dotazů na server v jejich konfiguračním souboru — viz dokumentace vašeho herního serveru. Podrobnosti o protokolu najdete v <gamedigLink>seznamu podporovaných her</gamedigLink>.",
+						"pagespeed": "Sledujte výkon načítání stránky, metriky Core Web Vitals a hodnocení optimalizace vašeho webu.",
+						"grpc": "Zadejte název hostitele a port gRPC serveru, volitelně zadejte název služby pro kontrolu stavu a přidejte zobrazovaný název.",
+						"websocket": "Zadejte WebSocket URL ke sledování (např. wss://example.com/socket) a přidejte zobrazovaný název.",
+						"hardware": "Sledujte využití CPU, paměti, disku a teplotu vaší infrastruktury. URL endpointu Capture musí obsahovat celou cestu /api/v1/metrics (např. http://192.168.1.10:5001/api/v1/metrics). Do autorizačního klíče vložte pouze řetězec tokenu — nezahrnujte 'Bearer'.",
+						"dns": "Sledujte, zda konkrétní DNS server odpovídá.",
+						"heartbeat": "Přidejte srozumitelný zobrazovaný název, který se objeví na nástěnce. URL pro ping se po uložení zobrazí na stránce s detaily monitoru."
+					},
+					"heartbeatAutoCreate": "Úlohy mohou heartbeat monitory vytvářet i samy: přidejte <code>?create=true</code> do URL pingu."
+				},
+				"headers": {
+					"title": "Hlavičky požadavku",
+					"description": "Vlastní hlavičky odesílané s každým požadavkem tohoto monitoru. Pokud je požadavek přesměrován na jiný původ, jsou zahozeny, proto použijte konečnou adresu URL.",
+					"option": {
+						"name": {
+							"placeholder": "Název hlavičky"
+						},
+						"value": {
+							"placeholder": "Hodnota hlavičky",
+							"stored": "Uloženo, ponechte prázdné pro zachování"
+						},
+						"addButton": "Přidat hlavičku",
+						"removeAriaLabel": "Odebrat hlavičku"
+					}
+				},
+				"ignoreTls": {
+					"description": "Nastavte ověřování TLS/SSL certifikátů pro HTTPS připojení.",
+					"option": {
+						"tls": {
+							"label": "Ignorovat chyby TLS/SSL"
+						}
+					},
+					"title": "Nastavení TLS/SSL"
+				},
+				"incidents": {
+					"description": "Klouzavé okno se používá k určení, kdy je monitor nedostupný. Stav monitoru se změní pouze tehdy, když procento kontrol v klouzavém okně dosáhne zadané hodnoty.",
+					"option": {
+						"checks": {
+							"label": "Počet kontrol v klouzavém okně"
+						},
+						"percentage": {
+							"label": "Jaké procento kontrol v klouzavém okně musí selhat/uspět, než se změní stav monitoru?"
+						}
+					},
+					"title": "Incidenty"
+				},
+				"notifications": {
+					"description": "Vyberte kanály pro oznámení, které chcete použít",
+					"title": "Oznámení"
+				},
+				"tags": {
+					"description": "Vyberte štítky, které chcete použít pro tento monitor",
+					"title": "Štítky"
+				},
+				"type": {
+					"description": "Vyberte typ kontroly, která se má provádět",
+					"optionDockerDescription": "Použijte Docker ke sledování, zda je kontejner spuštěn.",
+					"optionGameDescription": "Sledujte, zda je konkrétní herní server online.",
+					"optionGrpcDescription": "Sledujte gRPC služby pomocí standardního protokolu pro kontrolu stavu.",
+					"optionWebSocketDescription": "Sledujte WebSocket koncové body pro stav připojení a dobu odezvy.",
+					"optionHttpDescription": "Použijte HTTP(S) ke sledování vašeho webu nebo API koncového bodu.",
+					"optionPingDescription": "Použijte ICMP Ping ke sledování, zda je server online.",
+					"optionPortDescription": "Sledujte, zda je konkrétní port na serveru otevřen.",
+					"title": "Typ",
+					"optionDnsDescription": "Sledujte, zda konkrétní DNS server odpovídá.",
+					"optionHeartbeatDescription": "Dostávejte upozornění, když se úloha cron nebo naplánovaná úloha přestane hlásit."
+				},
+				"thresholds": {
+					"title": "Prahové hodnoty upozornění",
+					"description": "Definujte prahové hodnoty, při kterých se mají spouštět upozornění pro tento monitor infrastruktury.",
+					"option": {
+						"cpuThreshold": {
+							"label": "Prahová hodnota upozornění CPU (%)"
+						},
+						"memoryThreshold": {
+							"label": "Prahová hodnota upozornění paměti (%)"
+						},
+						"diskThreshold": {
+							"label": "Prahová hodnota upozornění disku (%)"
+						},
+						"tempThreshold": {
+							"label": "Prahová hodnota upozornění teploty (°C)"
+						}
+					}
+				},
+				"geoChecks": {
+					"title": "Geograficky distribuované kontroly",
+					"description": "Spouštějte kontroly z více geografických lokací pro sledování globální dostupnosti a výkonu.",
+					"option": {
+						"enabled": {
+							"label": "Povolit geograficky distribuované kontroly"
+						},
+						"locations": {
+							"label": "Lokace",
+							"placeholder": "Vyberte lokace",
+							"options": {
+								"EU": "Evropa",
+								"NA": "Severní Amerika",
+								"AS": "Asie",
+								"SA": "Jižní Amerika",
+								"AF": "Afrika",
+								"OC": "Oceánie"
+							}
+						},
+						"interval": {
+							"label": "Interval kontroly",
+							"value": {
+								"fiveMinutes": "5 minut",
+								"tenMinutes": "10 minut",
+								"fifteenMinutes": "15 minut",
+								"thirtyMinutes": "30 minut"
+							}
+						}
+					}
+				},
+				"stats": {
+					"title": "Historie monitoru",
+					"description": "Vymazat veškerou historii sledování a statistiky vašeho týmu. Tato akce je nevratná.",
+					"buttonText": "Vymazat všechny statistiky",
+					"dialog": {
+						"title": "Vymazat veškerou historii sledování?",
+						"description": "Toto trvale smaže veškerou historii sledování, statistiky a data kontrol vašeho týmu. Tuto akci nelze vrátit zpět.",
+						"confirm": "Ano, vymazat všechny statistiky"
+					}
+				},
+				"dockerLogs": {
+					"title": "Logy kontejnerů",
+					"description": "Při každé kontrole sbírá nejnovější řádky logů z každého kontejneru na tomto hostiteli. Logy se uchovávají 7 dní. U hostitelů s upovídanými kontejnery nechte tuto volbu vypnutou, abyste ušetřili místo v databázi.",
+					"option": {
+						"enabled": {
+							"label": "Sbírat logy kontejnerů"
+						}
+					}
+				},
+				"dockerAlerts": {
+					"title": "Upozornění na kontejnery",
+					"description": "Označí tohoto hostitele jako narušeného, dokud je na něm některý kontejner zastavený nebo neprojde kontrolou zdraví, a při změně pošle oznámení. Kontejnery, které skončí s kódem 0, se nepočítají jako zastavené. Capture nehlásí návratové kódy, takže na hostitelích s Capture se počítá každý zastavený kontejner.",
+					"option": {
+						"onStopped": {
+							"label": "Upozornit, když je kontejner zastavený"
+						},
+						"onUnhealthy": {
+							"label": "Upozornit, když je kontejner v nezdravém stavu"
+						}
+					}
+				},
+				"dockerTls": {
+					"title": "Přihlašovací údaje TLS",
+					"description": "Připojí se ke vzdálenému Docker daemonu pomocí vzájemného TLS. Vložte soubory PEM, které byste předali příkazu docker --tlsverify. Klientský klíč je před uložením zašifrován a už se nikdy nezobrazí.",
+					"option": {
+						"ca": {
+							"label": "Certifikát CA",
+							"placeholder": "-----BEGIN CERTIFICATE-----"
+						},
+						"cert": {
+							"label": "Certifikát klienta",
+							"placeholder": "-----BEGIN CERTIFICATE-----"
+						},
+						"key": {
+							"label": "Klíč klienta",
+							"placeholder": "-----BEGIN PRIVATE KEY-----"
+						},
+						"ignoreTls": {
+							"label": "Ignorovat chyby TLS/SSL",
+							"description": "Přeskočí ověření certifikátu daemonu, takže certifikát CA se stane volitelným. Klientský certifikát a klíč jsou i tak vyžadovány, protože je daemon ověřuje."
+						},
+						"useTls": {
+							"label": "Použít TLS",
+							"plainWarning": "Bez TLS se Checkmate připojuje přes prosté TCP (výchozí port 2375). Spojení není šifrované ani ověřené, proto ho používejte jen v důvěryhodné síti."
+						}
+					}
+				},
+				"heartbeatSlug": {
+					"label": "Slug",
+					"hint": "Identifikuje tento monitor v URL pingu. Malá písmena, číslice a pomlčky.",
+					"editAlert": "Změna slugu změní URL pingu. Úlohy, které používají současnou URL, přestanou fungovat."
+				},
+				"group": {
+					"title": "Skupina",
+					"description": "Zařaďte tento monitor do skupiny, aby se zobrazil ve vlastní sekci seznamu monitorů. Skupiny se vytvářejí v Nastavení. Nechte prázdné, pokud nemá být ve skupině.",
+					"option": {
+						"name": {
+							"label": "Skupina",
+							"placeholder": "Vyberte skupinu"
+						}
+					}
+				}
+			}
+		},
+		"editUser": {
+			"form": {
+				"roles": {
+					"title": "Role",
+					"description": "Přiřaďte role uživateli. Lze vybrat více rolí."
+				}
+			},
+			"dialog": {
+				"removeUser": {
+					"title": "Odebrat uživatele",
+					"content": "Opravdu chcete odebrat uživatele {{name}} z vašeho týmu? Tuto akci nelze vrátit zpět."
+				}
+			}
+		},
+		"incidents": {
+			"fallback": {
+				"title": "Žádné incidenty — všechny systémy v pořádku",
+				"description": "Když monitor vypadne nebo se zotaví, incident se zobrazí zde spolu s časem, detaily monitoru a historií řešení."
+			},
+			"dialog": {
+				"resolveIncident": {
+					"title": "Vyřešit incident",
+					"option": {
+						"comment": {
+							"label": "Komentář (volitelné)",
+							"placeholder": "Přidejte komentář k vyřešení..."
+						}
+					}
+				},
+				"details": {
+					"analysis": "Analýza incidentu",
+					"comment": "Komentář:",
+					"detailsLabel": "Podrobnosti",
+					"downtime": "Výpadek:",
+					"message": "Zpráva:",
+					"monitor": "Monitor:",
+					"overview": "Přehled",
+					"resolutionDetails": "Podrobnosti řešení",
+					"resolutionType": "Typ:",
+					"resolutionTypes": {
+						"automatic": "Automatický",
+						"manual": "Manuální"
+					},
+					"resolve": "Vyřešit incident",
+					"resolvedAt": "Vyřešeno v:",
+					"resolvedBy": "Vyřešil:",
+					"startedAt": "Začátek:",
+					"status": "Stav:",
+					"statusCode": "Stavový kód:",
+					"timeline": "Časová osa",
+					"title": "Podrobnosti incidentu",
+					"url": "URL:"
+				}
+			},
+			"filters": {
+				"allMonitors": "Všechny monitory",
+				"monitor": "Monitor",
+				"resolutionType": "Typ řešení",
+				"resolutionTypes": {
+					"manual": "Manuální",
+					"automatic": "Automatický",
+					"all": "Vše"
+				}
+			},
+			"summaryCard": {
+				"activeIncidents": {
+					"title": "Aktivní incidenty",
+					"active_zero": "Žádné aktivní incidenty",
+					"active_one": "{{count}} aktivní incident",
+					"active_other": "{{count}} aktivních incidentů"
+				},
+				"incidentStats": {
+					"avgResolutionTime": "Průměrná doba řešení",
+					"mostAffectedMonitor": "Nejvíce postižený monitor",
+					"title": "Statistiky incidentů",
+					"totalIncidents": "Celkem incidentů"
+				},
+				"latestIncidents": {
+					"title": "Nejnovější incidenty"
+				}
+			},
+			"table": {
+				"actions": {
+					"details": "Podrobnosti",
+					"goToMonitor": "Přejít na monitor",
+					"resolveManually": "Vyřešit ručně"
+				},
+				"activeIncidents": "Aktivní incidenty",
+				"headers": {
+					"endTime": "Čas ukončení",
+					"resolutionType": "Typ řešení",
+					"startTime": "Čas zahájení",
+					"statusCode": "Stavový kód"
+				},
+				"resolvedIncidents": "Vyřešené incidenty",
+				"status": {
+					"active": "Aktivní",
+					"resolved": "Vyřešeno"
+				}
+			},
+			"header": {
+				"title": "Incidenty",
+				"description": "Když monitor vypadne nebo se zotaví, incidenty se zobrazí zde spolu s časem, detaily monitoru a historií řešení."
+			}
+		},
+		"infrastructure": {
+			"charts": {
+				"labels": {
+					"disk": "Využití disku",
+					"loopbackOnlyNotice": "Capture vidí pouze síťová rozhraní kontejneru a žádné z nich nepřenáší skutečný provoz. To je normální, když Capture běží uvnitř kontejneru, který vidí pouze svůj vlastní síťový jmenný prostor — rozhraní s názvy jako na hostiteli (eth0, ens3) jsou virtuální rozhraní kontejneru, ne hostitele. Chcete-li vidět skutečnou síťovou aktivitu, spusťte Capture přímo na hostiteli.",
+					"temp": "Teplota",
+					"sensor": "Senzor {{number}}",
+					"available": "Dostupné"
+				}
+			},
+			"disks": {
+				"inodeUsage": "Využití inodů",
+				"space": "Místo",
+				"inodes": "Inody",
+				"throughput": "Rychlost čtení a zápisu",
+				"queueDepth": "Hloubka fronty I/O",
+				"read": "Čtení",
+				"write": "Zápis"
+			},
+			"network": {
+				"throughput": "Propustnost",
+				"packets": "Pakety za sekundu",
+				"errors": "Chyby a zahozené pakety",
+				"sent": "Odesláno",
+				"received": "Přijato",
+				"errIn": "Chyby na vstupu",
+				"errOut": "Chyby na výstupu",
+				"dropIn": "Zahozeno na vstupu",
+				"dropOut": "Zahozeno na výstupu",
+				"fifoIn": "Chyby FIFO na vstupu",
+				"fifoOut": "Chyby FIFO na výstupu"
+			},
+			"raid": {
+				"state": "Stav",
+				"level": "Úroveň",
+				"disks": "Disky",
+				"degradedDisks": "Degradované disky",
+				"syncAction": "Akce synchronizace",
+				"syncProgress": "Průběh synchronizace",
+				"member": "Člen",
+				"time": "Čas"
+			},
+			"agentErrors": {
+				"title": "Hodnoty, které agent nedokázal načíst"
+			},
+			"gauges": {
+				"cpu": {
+					"lowerLabel": "Maximální frekvence",
+					"title": "Využití CPU",
+					"upperLabel": "Aktuální frekvence"
+				},
+				"disk": {
+					"lowerLabel": "Volné",
+					"upperLabel": "Použité"
+				},
+				"memory": {
+					"title": "Využití paměti",
+					"upperLabel": "Použité"
+				}
+			},
+			"statBoxes": {
+				"cpuFrequency": "Frekvence CPU",
+				"cpuLogical": "CPU (logický)",
+				"cpuPhysical": "CPU (fyzický)",
+				"memory": "Paměť",
+				"os": "OS",
+				"host": "Hostitel",
+				"kernel": "Jádro",
+				"agent": "Agent",
+				"maxFrequency": "Maximální frekvence"
+			},
+			"table": {
+				"headers": {
+					"cpu": "CPU",
+					"disk": "Disk",
+					"memory": "Paměť"
+				}
+			},
+			"tabs": {
+				"labels": {
+					"network": "Síť",
+					"overview": "Přehled",
+					"disks": "Disky",
+					"raid": "RAID"
+				}
+			},
+			"fallback": {
+				"actionButton": "Vytvořte monitor!",
+				"title": "Zatím žádné monitory infrastruktury",
+				"description": "Sledujte výkon serverů, identifikujte úzká místa a zajistěte spolehlivost pomocí monitoringu infrastruktury v reálném čase."
+			},
+			"header": {
+				"title": "Monitory infrastruktury",
+				"description": "Sledujte výkon serverů, identifikujte úzká místa a zajistěte spolehlivost pomocí monitoringu infrastruktury v reálném čase."
+			}
+		},
+		"apiKeys": {
+			"fallback": {
+				"title": "Zatím žádné klíče API",
+				"description": "Vytvořte klíč API, aby jiný nástroj, například Home Assistant, mohl z tohoto Checkmate číst nebo jej spravovat.",
+				"actionButton": "Vytvořit klíč API"
+			},
+			"table": {
+				"headers": {
+					"access": "Přístup",
+					"created": "Vytvořeno",
+					"lastUsed": "Naposledy použito",
+					"expires": "Platnost do"
+				},
+				"never": "Nikdy"
+			},
+			"access": {
+				"read": {
+					"label": "Pouze pro čtení",
+					"description": "Může zobrazovat a nic nemění."
+				},
+				"readWrite": {
+					"label": "Čtení a zápis",
+					"description": "Může také vytvářet, měnit a mazat."
+				}
+			},
+			"role": {
+				"user": {
+					"description": "Vidí to, co každý člen týmu: monitory, kontroly, incidenty, okna údržby, notifikační kanály, stavové stránky a štítky."
+				},
+				"admin": {
+					"description": "Vidí navíc to, co jen administrátoři: diagnostiku serveru, logy kontejnerů Docker a export monitorů, který obsahuje tajné údaje monitorů. Je potřeba k jakékoli změně."
+				}
+			},
+			"form": {
+				"name": {
+					"title": "Název",
+					"description": "Název, podle kterého klíč poznáte, například nástroj, který jej používá.",
+					"optionName": "Název",
+					"placeholder": "Home Assistant"
+				},
+				"access": {
+					"title": "Rozsah",
+					"description": "Zda tento klíč smí jen číst, nebo i měnit."
+				},
+				"role": {
+					"title": "Role",
+					"description": "Čí pohled tento klíč má."
+				}
+			},
+			"created": {
+				"title": "Váš nový klíč API",
+				"description": "Použijte tento klíč jako bearer token v požadavcích na API Checkmate.",
+				"keyLabel": "Klíč API",
+				"copyNow": "Zkopírujte si klíč nyní. Zobrazí se jen jednou a znovu jej nelze přečíst.",
+				"done": "Hotovo"
+			},
+			"mcp": {
+				"title": "Připojit AI agenta",
+				"descriptionWithKey": "AI agenta můžete připojit přes náš MCP server. Zkopírujte nastavení pro svého agenta; tento klíč už obsahuje.",
+				"descriptionWithoutKey": "AI agenta můžete připojit přes náš MCP server. Zkopírujte nastavení pro svého agenta. Pokud jste si API klíč neuložili, vytvořte nový.",
+				"urlLabel": "URL MCP serveru",
+				"claudeCodeLabel": "Claude Code: spusťte tento příkaz",
+				"codexLabel": "Codex: přidejte toto do ~/.codex/config.toml",
+				"enable": {
+					"title": "MCP server",
+					"description": "Umožněte AI agentům, jako je Claude, číst a spravovat vaše monitory. Každý agent se připojuje pomocí API klíče."
+				}
+			},
+			"delete": {
+				"description": "Vše, co tento klíč používá, okamžitě přestane fungovat. Tuto akci nelze vrátit."
+			}
+		},
+		"tags": {
+			"header": {
+				"title": "Štítky",
+				"description": "Uspořádejte své monitory pomocí štítků"
+			},
+			"fallback": {
+				"title": "Zatím žádné štítky",
+				"description": "Uspořádejte své monitory pomocí štítků. Jakmile vytvoříte štítek a přiřadíte ho k monitoru, budete podle něj moci filtrovat v celé aplikaci a zobrazit zde jeho podrobnosti.",
+				"actionButton": "Vytvořit štítek"
+			},
+			"table": {
+				"headers": {
+					"color": "Barva",
+					"appearance": "Vzhled"
+				}
+			},
+			"form": {
+				"name": {
+					"title": "Název štítku",
+					"description": "Zvolte název štítku",
+					"optionName": "Název štítku",
+					"placeholder": "např. Skupina 1"
+				},
+				"color": {
+					"title": "Barva štítku",
+					"description": "Zvolte barvu štítku",
+					"optionName": "Barva štítku",
+					"placeholder": "např. #13715B"
+				}
+			}
+		},
+		"groups": {
+			"fallback": {
+				"title": "Zatím žádné skupiny",
+				"description": "Skupiny zobrazují související monitory pohromadě v seznamech monitorů, každou skupinu jako vlastní kartu. Vytvořte skupinu zde a pak ji vyberte u monitoru.",
+				"actionButton": "Vytvořit skupinu"
+			},
+			"actions": {
+				"rename": "Přejmenovat"
+			},
+			"form": {
+				"name": {
+					"title": "Název skupiny",
+					"description": "Zvolte název skupiny. Monitor může být v jedné skupině.",
+					"optionName": "Název skupiny",
+					"placeholder": "např. Weby"
+				}
+			},
+			"delete": {
+				"title": "Smazat skupinu {{name}}?",
+				"description": "Její monitory zůstanou a nebudou v žádné skupině. Tuto akci nelze vrátit."
+			}
+		},
+		"logs": {
+			"fallback": {
+				"title": "Zatím žádné protokoly",
+				"description": "Aktivita serveru, varování a chyby se zobrazí zde, jak Checkmate běží."
+			},
+			"tabs": {
+				"diagnostics": "Diagnostika",
+				"logs": "Záznamy",
+				"queue": "Fronta úloh"
+			},
+			"logLevelSelect": {
+				"label": "Úroveň logování"
+			},
+			"workers": "Workery",
+			"workersExplainers": "Zobrazuje procesy workerů. ID workerů jsou zkrácená, pro celé ID najeďte myší",
+			"jobQueue": "Fronta úloh",
+			"jobQueueExplainer": "<highlight>Zvýrazněné řádky</highlight> jsou úlohy, které právě zpracovává worker.",
+			"failedJobs": "Neúspěšné úlohy",
+			"failedJobsExplainer": "Nedávná selhání podle monitoru — čas posledního selhání, počet selhání a důvod.",
+			"noLogs": "Žádné logy nebyly nalezeny",
+			"metrics": {
+				"jobs": "Úlohy",
+				"activeJobs": "Aktivní úlohy",
+				"failingJobs": "Selhávající úlohy",
+				"totalRuns": "Celkem spuštění",
+				"totalFailures": "Celkem selhání"
+			},
+			"diagnostics": {
+				"stats": {
+					"eventLoopDelay": "Zpoždění smyčky událostí",
+					"uptime": "Doba provozu",
+					"usedHeapSize": "Použitá velikost haldy",
+					"totalHeapSize": "Celková velikost haldy",
+					"osMemoryLimit": "Limit paměti OS"
+				},
+				"mongoDBStats": {
+					"readyState": "Stav připravenosti",
+					"readsPerSecond": "Čtení/s",
+					"insertsPerSecond": "Vložení/s",
+					"updatesPerSecond": "Aktualizace/s",
+					"deletesPerSecond": "Smazání/s",
+					"writesPerSecond": "Celkem zápisů/s",
+					"host": "Hostitel",
+					"port": "Port",
+					"dbName": "Název databáze",
+					"storageSize": "Velikost úložiště"
+				},
+				"mongoDBCollectionStats": {
+					"documents": "Dokumenty: {{count}}",
+					"bucketCount": "Počet bucketů: {{count}}",
+					"storageSize": "Velikost úložiště: {{size}}",
+					"indexSize": "Velikost indexů: {{size}}",
+					"totalSize": "Celková velikost: {{size}}",
+					"dbUsageTooltip": "{{percentage}} % úložiště DB"
+				},
+				"gauges": {
+					"heapAllocation": "Alokace haldy",
+					"heapUsage": "Využití haldy",
+					"heapUtilization": "Utilizace haldy",
+					"instantCpuUsage": "Využití CPU",
+					"availableMemoryPercentage": "% dostupné paměti",
+					"allocatedPercentage": "% alokováno",
+					"usedSPercentage": "% jednoho jádra CPU",
+					"total": "Celkem",
+					"used": "Použité"
+				},
+				"sections": {
+					"runtimeStats": {
+						"title": "Statistiky běhu",
+						"description": "Snímek procesu Node.js a hostitelského počítače. Aktualizuje se každých 5 sekund."
+					},
+					"memoryCpu": {
+						"title": "Paměť a CPU",
+						"description": "Jak proces využívá přidělenou paměť a CPU hostitele."
+					},
+					"mongoDBStats": {
+						"title": "Statistiky MongoDB",
+						"description": "Snímek metrik MongoDB"
+					},
+					"mongoDBCollectionStats": {
+						"title": "Statistiky kolekcí MongoDB",
+						"description": "Statistiky kolekcí MongoDB"
+					}
+				}
+			},
+			"table": {
+				"headers": {
+					"host": "Hostitel",
+					"processId": "ID procesu",
+					"workerId": "ID workeru",
+					"workerMode": "Režim workeru",
+					"lastSeenAt": "Naposledy viděn",
+					"timestamp": "Časové razítko",
+					"level": "Úroveň",
+					"service": "Služba",
+					"monitorId": "ID monitoru",
+					"runCount": "Počet spuštění",
+					"failCount": "Počet selhání",
+					"nextScheduledAt": "Další spuštění",
+					"lockedBy": "Zámek drží",
+					"lastFinishedAt": "Naposledy dokončeno",
+					"lastFailedAt": "Poslední selhání",
+					"failReason": "Důvod selhání",
+					"state": "Stav"
+				}
+			},
+			"queueFallback": {
+				"title": "Žádné úlohy ve frontě",
+				"description": "Naplánované nebo běžící kontroly monitorů se objeví zde. Prázdná fronta znamená, že je vše aktuální."
+			},
+			"header": {
+				"title": "Protokoly a fronta",
+				"description": "Zkontrolujte serverové protokoly, frontu úloh monitoru a diagnostiku v jednom místě."
+			},
+			"details": {
+				"fields": "Pole",
+				"stack": "Zásobník volání"
+			}
+		},
+		"maintenanceWindow": {
+			"fallback": {
+				"actionButton": "Vytvořte okno údržby!",
+				"title": "Žádná naplánovaná okna údržby",
+				"description": "Naplánujte plánované odstávky, aby byly výstrahy potlačeny a váš tým i uživatelé věděli, co očekávat."
+			},
+			"table": {
+				"headers": {
+					"nextWindow": "Další okno",
+					"repeat": "Opakovat"
+				}
+			},
+			"form": {
+				"general": {
+					"title": "Obecná nastavení",
+					"description": "Nastavte název a možnost opakování pro okno údržby.",
+					"option": {
+						"name": {
+							"label": "Název",
+							"placeholder": "např. Týdenní údržba"
+						},
+						"repeat": {
+							"label": "Opakování"
+						}
+					}
+				},
+				"startDate": {
+					"title": "Datum zahájení",
+					"description": "Vyberte datum zahájení okna údržby.",
+					"option": {
+						"startDate": {
+							"label": "Datum zahájení"
+						}
+					}
+				},
+				"startTime": {
+					"title": "Čas zahájení",
+					"description": "Nastavte čas zahájení a dobu trvání okna údržby. Všechny hodnoty jsou v UTC",
+					"option": {
+						"duration": {
+							"label": "Doba trvání"
+						},
+						"startTime": {
+							"label": "Čas zahájení"
+						}
+					},
+					"monitors": {
+						"title": "Monitory",
+						"description": "Monitory, na které se má okno údržby vztahovat",
+						"option": {
+							"addMonitors": {
+								"label": "Přidat monitory"
+							}
+						}
+					}
+				}
+			},
+			"header": {
+				"title": "Okna údržby",
+				"description": "Naplánujte plánované odstávky, aby byly výstrahy potlačeny a váš tým i uživatelé věděli, co očekávat."
+			}
+		},
+		"notifications": {
+			"fallback": {
+				"actionButton": "Vytvořit kanál",
+				"title": "Zatím žádné notifikační kanály",
+				"description": "Připojte Slack, Discord, e-mail, webhooky a další, aby se ti správní lidé dozvěděli o incidentech v okamžiku, kdy nastanou."
+			},
+			"form": {
+				"accessToken": {
+					"optionAccessToken": "Přístupový token",
+					"placeholder": "syt_YWxleF9ob2xsaWRheQ_VmtScmV0U2VjcmV0S2V5_abc123"
+				},
+				"address": {
+					"description": "Adresa, na kterou budou zasílána oznámení.",
+					"optionAddress": "Adresa",
+					"placeholderEmail": "example@example.com",
+					"placeholderWebhook": "https://your-server.com/webhook",
+					"title": "Adresa"
+				},
+				"homeServer": {
+					"optionHomeServer": "Domovský server",
+					"placeholder": "example.com"
+				},
+				"matrix": {
+					"description": "Nastavte připojení k domovskému serveru Matrix pro oznámení.",
+					"title": "Konfigurace Matrix"
+				},
+				"notificationName": {
+					"description": "Popisný název kanálu oznámení",
+					"optionName": "Název kanálu",
+					"placeholder": "např. Produkční upozornění",
+					"title": "Název kanálu"
+				},
+				"pagerDuty": {
+					"description": "Váš integrační klíč PagerDuty pro příjem upozornění.",
+					"optionIntegrationKey": "Integrační klíč",
+					"placeholder": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6",
+					"title": "Integrační klíč"
+				},
+				"roomId": {
+					"optionRoomId": "ID místnosti",
+					"placeholder": "!abcdefg:matrix.org"
+				},
+				"type": {
+					"description": "Vyberte typ kanálu oznámení, který chcete vytvořit.",
+					"optionType": "Typ",
+					"title": "Typ kanálu",
+					"value": {
+						"email": "E-mail",
+						"slack": "Slack",
+						"discord": "Discord",
+						"webhook": "Webhook",
+						"rocket_chat": "Rocket.Chat",
+						"mattermost": "Mattermost",
+						"pager_duty": "PagerDuty",
+						"matrix": "Matrix",
+						"teams": "Teams",
+						"telegram": "Telegram",
+						"pushover": "Pushover",
+						"signalgrid": "Signalgrid",
+						"twilio": "Twilio",
+						"ntfy": "ntfy"
+					}
+				},
+				"telegram": {
+					"title": "Konfigurace Telegramu",
+					"description": "Nakonfigurujte svého Telegram bota pro odesílání oznámení.",
+					"optionBotToken": "Token bota",
+					"placeholderBotToken": "123456789:ABCdefGhIJKlmNoPQRsTUVwxyZ",
+					"optionChatId": "ID chatu",
+					"placeholderChatId": "-1001234567890",
+					"optionThreadId": "ID tématu (volitelné)",
+					"placeholderThreadId": "42"
+				},
+				"pushover": {
+					"title": "Konfigurace Pushover",
+					"description": "Zadejte token aplikace a uživatelský klíč Pushover.",
+					"optionAppToken": "Token aplikace",
+					"placeholderAppToken": "Zadejte token aplikace",
+					"optionUserKey": "Uživatelský klíč",
+					"placeholderUserKey": "Zadejte uživatelský klíč"
+				},
+				"signalgrid": {
+					"title": "Konfigurace Signalgrid",
+					"description": "Nakonfigurujte Signalgrid pro příjem push oznámení na vašich zařízeních.",
+					"optionClientKey": "Klientský klíč",
+					"placeholderClientKey": "Váš klientský klíč Signalgrid",
+					"optionChannel": "Kanál",
+					"placeholderChannel": "Váš kanál Signalgrid"
+				},
+				"twilio": {
+					"title": "Konfigurace Twilio",
+					"description": "Zadejte přihlašovací údaje účtu Twilio pro odesílání SMS.",
+					"optionAccountSid": "SID účtu",
+					"placeholderAccountSid": "Zadejte SID účtu",
+					"optionAuthToken": "Autentizační token",
+					"placeholderAuthToken": "Zadejte autentizační token",
+					"optionFromNumber": "Z čísla",
+					"placeholderFromNumber": "+1234567890",
+					"optionToNumber": "Na číslo",
+					"placeholderToNumber": "+1234567890"
+				},
+				"ntfy": {
+					"title": "Konfigurace ntfy",
+					"description": "Nakonfigurujte server ntfy a téma pro push oznámení.",
+					"optionServerUrl": "URL serveru",
+					"placeholderServerUrl": "https://ntfy.sh",
+					"optionTopic": "Téma",
+					"placeholderTopic": "checkmate-alerts"
+				}
+			},
+			"table": {
+				"headers": {
+					"destination": "Cíl"
+				}
+			},
+			"header": {
+				"title": "Notifikace",
+				"description": "Připojte Slack, Discord, e-mail, webhooky a další, aby se ti správní lidé dozvěděli o incidentech v okamžiku, kdy nastanou."
+			}
+		},
+		"pageSpeed": {
+			"charts": {
+				"common": {
+					"cls": "Kumulativní posun rozvržení (CLS)",
+					"fcp": "První vykreslení obsahu (FCP)",
+					"lcp": "Největší vykreslení obsahu (LCP)",
+					"si": "Index rychlosti (SI)",
+					"tbt": "Celková doba blokování (TBT)"
+				},
+				"legend": {
+					"title": "Zpráva PageSpeed",
+					"weight": "Váha"
+				},
+				"pie": {
+					"title": "Zpráva o výkonu"
+				}
+			},
+			"table": {
+				"headers": {
+					"pageSpeedScore": "Hodnocení PageSpeed"
+				}
+			},
+			"fallback": {
+				"actionButton": "Vytvořte monitor!",
+				"title": "Zatím žádné PageSpeed monitory",
+				"description": "Sledujte Core Web Vitals a skóre Lighthouse v čase a zachyťte regrese dříve než vaši uživatelé."
+			},
+			"header": {
+				"title": "Monitory PageSpeed",
+				"description": "Sledujte Core Web Vitals a skóre Lighthouse v čase a zachyťte regrese dříve než vaši uživatelé."
+			},
+			"strategy": {
+				"desktop": "Stolní počítač",
+				"mobile": "Mobil"
+			}
+		},
+		"settings": {
+			"tabs": {
+				"general": "Obecné",
+				"monitoring": "Monitorování",
+				"email": "E-mail",
+				"integrations": "Integrace",
+				"tags": "Štítky",
+				"groups": "Skupiny",
+				"proxies": "Proxy",
+				"apiKeys": "Klíče API",
+				"data": "Data",
+				"connect": "Checkmate Connect"
+			},
+			"form": {
+				"timezone": {
+					"title": "Datum a čas",
+					"description": "Vyberte časové pásmo a formát hodin používané k zobrazení data a času v celé aplikaci.",
+					"option": {
+						"timezone": {
+							"label": "Zobrazované časové pásmo",
+							"browserDefault": "Výchozí nastavení prohlížeče ({{timezone}})"
+						},
+						"timeFormat": {
+							"label": "Formát času",
+							"24h": "24hodinový",
+							"12h": "12hodinový"
+						}
+					}
+				},
+				"ui": {
+					"title": "Vzhled",
+					"description": "Přepínejte mezi světlým a tmavým režimem, měňte jazyk nebo upravte typ zobrazení grafů.",
+					"option": {
+						"theme": {
+							"label": "Režim motivu",
+							"light": "Světlý",
+							"dark": "Tmavý"
+						},
+						"language": {
+							"label": "Jazyk"
+						},
+						"chartType": {
+							"label": "Typ grafu",
+							"histogram": "Histogram",
+							"heatmap": "Heatmapa"
+						}
+					}
+				},
+				"globalProxy": {
+					"title": "Globální proxy",
+					"description": "Ve výchozím nastavení směrovat kontroly přes proxy. Platí pro všechny HTTP monitory s nastavením proxy „Výchozí“; monitory s nastavením „Nikdy nepoužívat proxy“ nebo s vlastní proxy nejsou ovlivněny.",
+					"option": {
+						"enabled": {
+							"label": "Použít globální proxy"
+						},
+						"proxy": {
+							"label": "Vyberte globální proxy"
+						},
+						"empty": {
+							"text": "Zatím nejsou nastaveny žádné proxy.",
+							"link": "Nejprve nějakou vytvořte"
+						}
+					}
+				},
+				"pagespeed": {
+					"title": "Klíč Google PageSpeed API",
+					"description": "Zadejte klíč Google PageSpeed API pro aktivaci sledování Google PageSpeed.",
+					"option": {
+						"apiKey": {
+							"label": "Klíč PageSpeed API",
+							"placeholder": "Zadejte klíč Google PageSpeed API"
+						}
+					}
+				},
+				"url": {
+					"title": "IP/URL monitoru na stavové stránce",
+					"description": "Zobrazí IP adresu nebo URL monitoru na veřejné stavové stránce. Pokud je tato možnost zakázána, zobrazí se pouze název monitoru pro ochranu citlivých informací.",
+					"option": {
+						"showURL": {
+							"label": "Zobrazit IP/URL na stavové stránce"
+						}
+					}
+				},
+				"stats": {
+					"title": "Historie monitoru",
+					"description": "Vymazat veškerou historii sledování a statistiky vašeho týmu. Tato akce je nevratná.",
+					"option": {
+						"clear": {
+							"label": "Vymazat všechny statistiky. Tato akce je nevratná."
+						}
+					},
+					"dialog": {
+						"title": "Vymazat veškerou historii sledování?",
+						"description": "Tuto akci nelze vrátit zpět"
+					}
+				},
+				"retention": {
+					"title": "Uchovávání dat",
+					"description": "Uchovávání kontrol určuje, jak dlouho se uchovávají jednotlivé kontroly pro nedávné grafy, seznam kontrol a stavové stránky. Dlouhodobá historie určuje, jak dlouho se uchovávají denní průměry pro grafy za týden, měsíc, rok a celé období.",
+					"option": {
+						"days": {
+							"label": "Uchovávání kontrol (dny)",
+							"unlimited": "Neomezeně"
+						},
+						"summaryDays": {
+							"label": "Dlouhodobá historie (dny)",
+							"validation": {
+								"belowChecks": "Dlouhodobá historie nemůže být kratší než uchovávání kontrol"
+							}
+						}
+					}
+				},
+				"thresholds": {
+					"title": "Globální prahové hodnoty",
+					"description": "Nastavte globální prahové hodnoty CPU, paměti, disku a teploty pro sledování infrastruktury. Platí pro všechny monitory infrastruktury, pokud nejsou přepsány.",
+					"option": {
+						"cpu": {
+							"label": "Prahová hodnota CPU (%)",
+							"placeholder": "1 - 100"
+						},
+						"memory": {
+							"label": "Prahová hodnota paměti (%)",
+							"placeholder": "1 - 100"
+						},
+						"disk": {
+							"label": "Prahová hodnota disku (%)",
+							"placeholder": "1 - 100"
+						},
+						"temperature": {
+							"label": "Prahová hodnota teploty (°C)",
+							"placeholder": "1 - 150"
+						}
+					}
+				},
+				"email": {
+					"title": "Nastavení emailu",
+					"description": "Nastavte emailovou konfiguraci pro váš systém. Používá se k odesílání oznámení a upozornění.",
+					"descriptionTransport": "Toto vytvoří SMTP transport pro NodeMailer",
+					"descriptionTransportLink": "Zobrazit specifikace zde",
+					"option": {
+						"host": {
+							"label": "Emailový hostitel - název hostitele nebo IP adresa pro připojení",
+							"placeholder": "smtp.gmail.com"
+						},
+						"port": {
+							"label": "Emailový port - port pro připojení",
+							"placeholder": "587"
+						},
+						"address": {
+							"label": "Emailová adresa - použitá pro ověření",
+							"placeholder": "you@example.com"
+						},
+						"user": {
+							"label": "Emailový uživatel - uživatelské jméno pro ověření, přepíše emailovou adresu, pokud je zadáno",
+							"placeholder": "Nechte prázdné, pokud není vyžadováno"
+						},
+						"password": {
+							"label": "Emailové heslo - heslo pro ověření",
+							"placeholder": "Zadejte heslo"
+						},
+						"tlsServername": {
+							"label": "Název TLS serveru - volitelný název hostitele pro TLS validaci, když je hostitel IP",
+							"placeholder": "example.com"
+						},
+						"connectionHost": {
+							"label": "Hostitel emailového připojení - název hostitele pro HELO/EHLO pozdrav",
+							"placeholder": "localhost"
+						},
+						"secure": {
+							"label": "Použít SSL (doporučeno): Šifrovat připojení pomocí SSL/TLS"
+						},
+						"pool": {
+							"label": "Povolit sdílení připojení: Opakované použití stávajících připojení pro vyšší výkon"
+						},
+						"ignoreTLS": {
+							"label": "Zakázat STARTTLS: Nepoužívat TLS, i když to server podporuje"
+						},
+						"requireTLS": {
+							"label": "Vynutit STARTTLS: Vyžadovat upgrade TLS, selhat pokud není podporován"
+						},
+						"rejectUnauthorized": {
+							"label": "Odmítnout neplatné certifikáty: Odmítnout připojení se sebou podepsanými nebo nedůvěryhodnými certifikáty"
+						},
+						"displayName": {
+							"label": "Jméno odesílatele (nepovinné) - Přátelské jméno zobrazené v poli Od",
+							"placeholder": "Oznámení Checkmate"
+						}
+					}
+				},
+				"egress": {
+					"title": "Autotest odchozího připojení",
+					"description": "Pravidelně z této instance testuje sadu cílů spolehlivosti. Dokud není dosažitelný žádný z nich, odchozí připojení se považuje za nedostupné a selhání monitorů se nezaznamenávají jako incidenty.",
+					"option": {
+						"enabled": {
+							"label": "Povolit autotest odchozího připojení"
+						},
+						"targets": {
+							"label": "Cíle spolehlivosti",
+							"placeholder": "https://example.com\ndns.google:53\n1.1.1.1",
+							"helper": "Jeden na řádek, nejvýše {{max}}. Ponechte prázdné pro výchozí hodnoty (https://www.google.com/generate_204, https://www.cloudflare.com/cdn-cgi/trace). Samotný host nebo IP se pinguje (ICMP), host:port otevře TCP spojení a URL http:// nebo https:// se načte přes HTTP.",
+							"validation": {
+								"max": "Maximálně {{max}} cílů",
+								"length": "Každý cíl může mít nejvýše {{max}} znaků",
+								"invalid": "„{{target}}“ není název hostitele ani IP adresa, host:port ani URL http(s)"
+							}
+						}
+					}
+				},
+				"demoMonitors": {
+					"title": "Ukázkové monitory",
+					"description": "Přidejte ukázkové monitory pro demonstrační účely."
+				},
+				"removeMonitors": {
+					"title": "Reset systému",
+					"description": "Odstranit všechny monitory ze systému.",
+					"dialog": {
+						"title": "Odebrat všechny monitory?",
+						"description": "Tuto akci nelze vrátit zpět.",
+						"paragraph": "Smaže se také veškerá historie kontrol, incidenty, naplánovaná údržbová okna a stavové stránky, které tyto monitory používaly. Pokud si chcete data zachovat, nejprve monitory exportujte."
+					}
+				},
+				"exportMonitors": {
+					"title": "Exportovat monitory"
+				},
+				"importExportMonitors": {
+					"title": "Import / Export monitorů",
+					"description": "Importujte nebo exportujte data monitorů jako JSON soubor pro zálohu nebo přenos.",
+					"backupNotice": "Tento soubor JSON obsahuje pouze vaše monitory, takže nejde o úplnou zálohu. K zálohování nebo obnovení dat Checkmate použijte Checkmate Connect.",
+					"connectTabLink": "Otevřít kartu Checkmate Connect",
+					"connectSiteLink": "Navštívit web Checkmate Connect"
+				},
+				"connect": {
+					"superadminOnly": "Tento server může zaregistrovat, měnit vzdálený přístup, spouštět či obnovovat zálohy nebo zrušit jeho registraci pouze superadministrátor. Pokud se vaše role nedávno změnila, odhlaste se a znovu se přihlaste.",
+					"clickToConfirm": "Klikněte znovu pro potvrzení",
+					"status": {
+						"title": "Stav",
+						"description": "Stav připojení této instalace.",
+						"enrolled": "Zaregistrováno",
+						"notEnrolled": "Nezaregistrováno",
+						"connected": "Tunel připojen",
+						"disconnected": "Tunel odpojen",
+						"connecting": "Tunel se připojuje",
+						"remoteAccessOff": "Vzdálený přístup vypnut",
+						"agentId": "ID agenta",
+						"lastConnected": "Naposledy připojeno",
+						"siteLink": "Otevřít {{site}}"
+					},
+					"getStarted": {
+						"title": "Začínáme",
+						"description": "Checkmate Connect vám umožní přistupovat k této instalaci odkudkoli a ukládá její šifrované zálohy v cloudu.",
+						"steps": {
+							"account": {
+								"title": "Vytvořte si účet Connect",
+								"body": "Zaregistrujte se na {{site}} pomocí e-mailu a hesla."
+							},
+							"server": {
+								"title": "Přidejte server",
+								"body": "Pojmenujte ho na nástěnce Connect a získáte blok přihlašovacích údajů. Zobrazí se jen jednou, proto si ho hned zkopírujte."
+							},
+							"paste": {
+								"title": "Vložte ho sem",
+								"body": "Vložte blok přihlašovacích údajů do pole níže a klikněte na Zaregistrovat."
+							},
+							"remoteAccess": {
+								"title": "Zapněte vzdálený přístup",
+								"body": "Vaše adresa Connect začne fungovat, jakmile se tunel připojí."
+							}
+						},
+						"button": "Přejít na {{site}}"
+					},
+					"enroll": {
+						"title": "Zaregistrovat instalaci",
+						"description": "Vložte blok přihlašovacích údajů z panelu Checkmate Connect. Údaje jsou uloženy šifrovaně v databázi této instalace a opouštějí ji pouze kvůli ověření u Checkmate Connect.",
+						"button": "Zaregistrovat"
+					},
+					"remoteAccess": {
+						"title": "Vzdálený přístup",
+						"description": "Udržuje otevřený odchozí tunel, abyste se k této instalaci dostali přes svou adresu Connect. Žádné příchozí porty se neotevírají."
+					},
+					"tooltips": {
+						"enroll": "Připojit tento server k vašemu účtu",
+						"unenroll": "Odpojit tento server od Connect",
+						"generateKey": "Vytvořit klíč, který odemyká vaše zálohy",
+						"lostKey": "Začít znovu s novým klíčem",
+						"runFull": "Zálohovat celou databázi hned",
+						"runConfig": "Zálohovat vše kromě historie kontrol",
+						"importKey": "Použít klíč z původního serveru",
+						"useKey": "Ověřit tento klíč na vašich zálohách",
+						"replaceKey": "Přepnout na jiný klíč pro obnovení",
+						"restore": "Nahradit data tohoto serveru touto zálohou"
+					},
+					"backup": {
+						"title": "Cloudové zálohy",
+						"description": "Šifrované zálohy databáze této instalace nahrávané do Checkmate Connect. Data se šifrují zde ještě před nahráním; cloud ukládá pouze šifrovaná data.",
+						"needsKey": "Pro zahájení zálohování níže nastavte klíč pro obnovení.",
+						"generateKey": "Vygenerovat klíč pro obnovení",
+						"existingBackups": "Tento účet už má cloudové zálohy. Pro jejich obnovení zadejte klíč pro obnovení z původního serveru.",
+						"lostKey": "Můj klíč se ztratil",
+						"lostKeyWarning": "Vaše stávající cloudové zálohy nelze bez původního klíče obnovit. Uchovávají se 30 dní od první zálohy s novým klíčem, takže se k nim můžete vrátit, pokud původní klíč najdete.",
+						"importKey": "Už mám klíč pro obnovení",
+						"importKeyHelp": "Vložte 64znakový klíč z původního serveru. Checkmate před uložením klíče dešifruje jednu z vašich cloudových záloh, aby jej ověřil.",
+						"replaceKey": "Použít jiný klíč pro obnovení",
+						"replaceKeyHelp": "Vložte 64znakový klíč, který chcete použít místo stávajícího. Checkmate dešifruje vaše cloudové zálohy, aby klíč ověřil, a pokud nejde otevřít žádná z nich, ponechá stávající klíč.",
+						"replaceKeyWarning": "Zálohy vytvořené stávajícím klíčem po přepnutí nepůjde obnovit.",
+						"importKeyConfirm": "Použít tento klíč",
+						"verifyOutcome": {
+							"ok": "Klíč pro obnovení uložen",
+							"wrong-key": "Tento klíč nedešifruje vaše cloudové zálohy",
+							"no-backups": "Žádné cloudové zálohy, na kterých by šlo klíč ověřit",
+							"failed": "Klíč nebylo možné ověřit: {{error}}"
+						},
+						"keyTitle": "Klíč pro obnovení",
+						"keyWarning": "Uložte tento klíč na bezpečné místo mimo tento server. Zobrazí se pouze jednou. Pokud ho ztratíte, cloudové zálohy nepůjde obnovit a nikdo vám ho nedokáže obnovit.",
+						"keyCopy": "Kopírovat klíč",
+						"keyLabel": "Váš klíč pro obnovení",
+						"keyContinue": "Mám ho uložený",
+						"keyDone": "Klíč mám uložený",
+						"keyShowAgain": "Zobrazit klíč znovu",
+						"keyVerifyHelp": "Otevřete místo, kam jste klíč uložili, a vložte ho sem, abyste potvrdili, že máte funkční kopii.",
+						"keyPlaceholder": "Klíč pro obnovení",
+						"keyAcknowledge": "Beru na vědomí, že pokud tento klíč ztratím, nebudu moci obnovit své cloudové zálohy.",
+						"keyMismatch": "Neodpovídá vašemu klíči pro obnovení. Zobrazte klíč znovu a uložte si novou kopii.",
+						"keyAckRequired": "Zaškrtnutím políčka potvrďte, že rozumíte.",
+						"toolsMissing": "Cloudové zálohy vyžadují mongodump a mongorestore, které na tomto serveru nebyly nalezeny.",
+						"toolsMac": "V macOS spusťte: brew install mongodb/brew/mongodb-database-tools",
+						"toolsLink": "Stáhnout MongoDB Database Tools pro Linux",
+						"toolsPath": "Pokud jsou nainstalované jinde, nastavte CONNECT_MONGODUMP_BIN a CONNECT_MONGORESTORE_BIN. Tato zpráva zmizí do minuty po nalezení nástrojů.",
+						"runFull": "Zálohovat nyní",
+						"runConfig": "Zálohovat pouze konfiguraci",
+						"kind": {
+							"full": "Celá databáze",
+							"config": "Pouze konfigurace"
+						},
+						"progress": {
+							"idle": "Nečinné",
+							"finished": {
+								"backup": {
+									"ok": "Záloha dokončena",
+									"failed": "Záloha selhala"
+								},
+								"restore": {
+									"ok": "Obnovení dokončeno",
+									"failed": "Obnovení selhalo"
+								},
+								"verify": {
+									"ok": "Klíč pro obnovení uložen",
+									"failed": "Ověření klíče selhalo"
+								}
+							},
+							"queued": {
+								"backup": "Úloha zálohy zařazena do fronty",
+								"restore": "Úloha obnovení zařazena do fronty"
+							},
+							"checking": "Ověřování klíče…",
+							"restore": {
+								"downloading": "Krok 1 ze 3: stahování zálohy",
+								"decrypting": "Krok 2 ze 3: dešifrování zálohy",
+								"restoring": "Krok 3 ze 3: obnovování databáze"
+							},
+							"verify": {
+								"downloading": "Ověřování klíče: stahování zálohy {{attempt}}/{{attempts}}",
+								"decrypting": "Ověřování klíče: dešifrování zálohy {{attempt}}/{{attempts}}"
+							},
+							"backup": {
+								"dumping": "Krok 1 ze 3: čtení a šifrování databáze",
+								"uploading": "Krok 2 ze 3: nahrávání šifrované zálohy",
+								"saving": "Krok 3 ze 3: ukládání zálohy do vašeho účtu"
+							}
+						},
+						"progressWithPercent": "{{step}} ({{percent}} %)",
+						"progressWithSize": "{{step}} ({{size}})",
+						"lastBackupSucceeded": "Poslední záloha ({{date}}): úspěšná",
+						"lastBackupSucceededSize": "Poslední záloha ({{date}}): úspěšná · {{size}}",
+						"lastBackupFailed": "Poslední záloha ({{date}}): neúspěšná — {{error}}",
+						"lastRestoreSucceeded": "Poslední obnovení ({{date}}): úspěšné",
+						"lastRestoreFailed": "Poslední obnovení ({{date}}): neúspěšné — {{error}}",
+						"restore": {
+							"title": "Obnovit zálohu",
+							"description": "Stáhne vybranou zálohu, ověří a dešifruje ji na tomto serveru a poté nahradí aktuální databázi.",
+							"empty": "Zatím žádné ověřené cloudové zálohy.",
+							"button": "Obnovit",
+							"confirmTitle": "Obnovit zálohu ({{kind}}, datum: {{date}})?",
+							"confirmBody": "Tímto se nahradí aktuální databáze a nelze to vrátit zpět. Nahrazeny budou i uživatelské účty, takže se poté přihlaste účtem ze zálohy.",
+							"differentKey": "Jiný klíč",
+							"expires": "Odstranění po: {{date}}"
+						}
+					},
+					"schedule": {
+						"title": "Plánované zálohy",
+						"description": "Automaticky spouští šifrovanou cloudovou zálohu. První se spustí hned po zapnutí a plánovaná záloha, na kterou přijde řada během jiné zálohy nebo obnovení, se přeskočí až do dalšího intervalu.",
+						"interval": "Zálohovat každých",
+						"kind": "Typ zálohy"
+					},
+					"recoveryKey": {
+						"title": "Klíč pro obnovení",
+						"description": "Šifruje vaše cloudové zálohy na tomto serveru. Nikdy tento server neopouští a bez něj nelze zálohy obnovit.",
+						"set": "Na tomto serveru je nastaven klíč pro obnovení."
+					},
+					"unenroll": {
+						"title": "Zrušit registraci",
+						"description": "Odpojí tuto instalaci od Checkmate Connect a smaže místní přihlašovací údaje. Místní monitorování není ovlivněno.",
+						"button": "Zrušit registraci"
+					}
+				},
+				"about": {
+					"title": "O aplikaci",
+					"developedBy": "Vyvinulo Bluewave Labs"
+				},
+				"validation": {
+					"errorMessage": "Opravte prosím následující chyby validace:"
+				},
+				"heartbeatKey": {
+					"title": "Klíč pro ping heartbeatu",
+					"description": "Klíč pro pingování heartbeat monitorů.",
+					"noKey": "Zatím žádný klíč. Vygenerujte ho, abyste mohli začít posílat heartbeat pingy.",
+					"keySet": "Klíč je nastaven. Obnovte ho a získáte nový klíč, který si můžete zkopírovat.",
+					"generate": "Vygenerovat klíč",
+					"rotate": "Obnovit klíč",
+					"rotateConfirmTitle": "Obnovit klíč pro ping heartbeatu?",
+					"rotateConfirmBody": "Současný klíč okamžitě přestane fungovat. Je nutné aktualizovat všechny úlohy, které pingují heartbeat monitor v tomto týmu.",
+					"keyLabel": "Klíč pro ping",
+					"copyNow": "Zkopírujte si klíč hned. Znovu se nezobrazí."
+				}
+			},
+			"header": {
+				"title": "Nastavení",
+				"description": "Nakonfigurujte SMTP, integrace, uchovávání a globální chování aplikace."
+			}
+		},
+		"statusPages": {
+			"deleteSuccess": "Stavová stránka byla úspěšně smazána",
+			"rangeSelectorAria": "Rozsah historie",
+			"range": {
+				"latest": "Nejnovější",
+				"30d": "30 dní",
+				"60d": "60 dní",
+				"90d": "90 dní"
+			},
+			"fallback": {
+				"title": "Zatím žádné stavové stránky",
+				"actionButton": "Vytvořte stavovou stránku!",
+				"description": "Publikujte veřejnou stránku, která zákazníkům a zúčastněným stranám zobrazuje dostupnost v reálném čase a historii incidentů."
+			},
+			"monitorsList": {
+				"chartTypeHeatmap": "Heatmapa",
+				"chartTypeHistogram": "Histogram",
+				"noData": "Žádná data nejsou k dispozici",
+				"infrastructure": {
+					"title": "Infrastruktura",
+					"cpu": "CPU",
+					"memory": "RAM",
+					"memoryText": "Paměť",
+					"disk": "Disk",
+					"usage": "Využití",
+					"used": "Použité",
+					"total": "Celkem"
+				},
+				"uptime": {
+					"title": "Dostupnost",
+					"responseTime": "Doba odezvy"
+				},
+				"chart": {
+					"avg": "průměr {{value}}",
+					"downTooltip": "Mimo provoz",
+					"heatmapAria": "Tepelná mapa doby odezvy",
+					"dayAria": "{{date}}, dostupnost {{uptime}}",
+					"dayUptime": "Dostupnost: {{uptime}} (kontroly: {{upChecks}}/{{totalChecks}})",
+					"dayAvgResponse": "Prům. odezva: {{value}}",
+					"max": "max {{value}}"
+				},
+				"status": {
+					"breached": "Překročen limit",
+					"down": "Mimo provoz",
+					"initializing": "Inicializace",
+					"maintenance": "Údržba",
+					"paused": "Pozastaveno",
+					"up": "V provozu"
+				},
+				"incidents": {
+					"modalTitle": "Incidenty: {{date}}",
+					"loading": "Načítání...",
+					"noIncidents": "Pro tento den nebyly hlášeny žádné incidenty.",
+					"ongoing": "Probíhá",
+					"errorLoading": "Nepodařilo se načíst incidenty."
+				}
+			},
+			"statusBar": {
+				"allDown": "Všechny systémy jsou nedostupné",
+				"allUp": "Všechny systémy fungují",
+				"degraded": "Některé systémy mají problémy",
+				"unknown": "Nelze určit stav systému",
+				"allBreached": "Všechny systémy překročily prahové hodnoty",
+				"allMaintenance": "Všechny systémy jsou v údržbě",
+				"allPaused": "Všechny systémy jsou pozastavené",
+				"allInitializing": "Všechny systémy se inicializují",
+				"breachedAndDown": "Některé systémy překročily prahové hodnoty a jsou nedostupné",
+				"breached": "Některé systémy překročily prahové hodnoty",
+				"maintenanceAndDown": "Některé systémy jsou nedostupné během údržby",
+				"maintenance": "Některé systémy jsou v údržbě",
+				"partiallyPaused": "Některé systémy jsou pozastavené",
+				"initializing": "Některé systémy se inicializují",
+				"noMonitors": "Nebyly nakonfigurovány žádné monitory",
+				"monitoringSummary": "Sledování {{count}} služby · Aktualizace každých 10 sekund",
+				"monitoringSummary_other": "Sledování {{count}} služeb · Aktualizace každých 10 sekund"
+			},
+			"table": {
+				"headers": {
+					"name": "Název stavové stránky",
+					"url": "Veřejná URL"
+				},
+				"published": "Publikováno",
+				"unpublished": "Nepublikováno"
+			},
+			"title": "Stavové stránky",
+			"details": {
+				"empty": {
+					"title": "Zatím zde nic není",
+					"addMonitor": "Přidejte monitor pro začátek"
+				},
+				"notFound": {
+					"title": "Stavová stránka nenalezena",
+					"description": "Tato stránka neexistuje nebo není zveřejněna."
+				}
+			},
+			"form": {
+				"access": {
+					"title": "Přístup",
+					"description": "Pokud je vaše stavová stránka připravena, můžete ji označit jako publikovanou.",
+					"option": {
+						"published": {
+							"name": "Publikováno a viditelné pro veřejnost"
+						}
+					}
+				},
+				"basicInfo": {
+					"title": "Základní informace",
+					"description": "Zadejte název společnosti a subdoménu, na kterou stavová stránka odkazuje.",
+					"option": {
+						"name": {
+							"label": "Název společnosti",
+							"placeholder": "Acme s.r.o."
+						},
+						"url": {
+							"label": "Adresa vaší stavové stránky",
+							"placeholder": "moje-stavova-stranka"
+						},
+						"customDomain": {
+							"label": "Vlastní doména",
+							"placeholder": "status.example.com",
+							"helper": "Volitelné. Nasměrujte záznam DNS na tuto instanci Checkmate, aby se stavová stránka zobrazovala na vaší vlastní doméně."
+						}
+					}
+				},
+				"monitors": {
+					"title": "Monitory",
+					"description": "Vyberte monitory, které se mají zobrazit na vaší stavové stránce.",
+					"noMonitors": "Žádné monitory nebyly vybrány",
+					"option": {
+						"monitors": {
+							"label": "Vybrat monitory",
+							"placeholder": "Hledejte a vyberte monitory..."
+						}
+					}
+				},
+				"timezone": {
+					"title": "Časové pásmo",
+					"description": "Vyberte časové pásmo, ve kterém se bude zobrazovat stavová stránka.",
+					"option": {
+						"timezone": {
+							"label": "Časové pásmo",
+							"placeholder": "Vyberte časové pásmo..."
+						}
+					}
+				},
+				"appearance": {
+					"title": "Vzhled",
+					"description": "Definujte výchozí vzhled vaší veřejné stavové stránky.",
+					"option": {
+						"logo": {
+							"label": "Logo"
+						},
+						"color": {
+							"label": "Barva značky"
+						}
+					}
+				},
+				"features": {
+					"title": "Funkce",
+					"description": "Nastavte, jaké informace se zobrazí na stavové stránce.",
+					"option": {
+						"showCharts": {
+							"label": "Zobrazit grafy doby odezvy"
+						},
+						"showUptimePercentage": {
+							"label": "Zobrazit procento dostupnosti"
+						},
+						"showAdminLoginLink": {
+							"label": "Zobrazit odkaz pro přihlášení administrátora"
+						},
+						"showInfrastructure": {
+							"label": "Zobrazit metriky infrastruktury"
+						}
+					}
+				},
+				"theme": {
+					"description": "Vyberte vizuální styl pro veřejnou stavovou stránku.",
+					"label": "Motiv",
+					"options": {
+						"bold": {
+							"description": "Velké písmo a sebevědomé rozložení. Vhodné pro stránky zaměřené na značku.",
+							"name": "Tučný"
+						},
+						"editorial": {
+							"description": "Patkové nadpisy a tenké oddělovače. Odlišný a klidný.",
+							"name": "Redakční"
+						},
+						"minimal": {
+							"name": "Minimalistický",
+							"description": "Plochý, soustředěný a kompaktní, jen to podstatné."
+						},
+						"modern": {
+							"description": "Úroveň SaaS s pulzující stavovou tečkou a jemně mizejícími kartami.",
+							"name": "Moderní"
+						},
+						"refined": {
+							"description": "Čistý, profesionální, blízký klasickému vzhledu Checkmate.",
+							"name": "Vytříbený"
+						}
+					},
+					"title": "Motiv stránky"
+				},
+				"themeMode": {
+					"auto": "Automaticky (podle zařízení návštěvníka)",
+					"dark": "Pouze tmavý",
+					"label": "Režim motivu",
+					"light": "Pouze světlý"
+				},
+				"customCSS": {
+					"title": "Vlastní CSS",
+					"description": "Přidejte vlastní CSS pro doladění vzhledu vaší veřejné stavové stránky.",
+					"option": {
+						"customCSS": {
+							"label": "Vlastní CSS",
+							"placeholder": "footer { display: none; }"
+						}
+					}
+				}
+			},
+			"header": {
+				"title": "Stavové stránky",
+				"description": "Publikujte veřejné stránky, které zákazníkům a zúčastněným stranám zobrazují dostupnost v reálném čase a historii incidentů."
+			},
+			"preview": {
+				"title": "Náhled stavové stránky"
+			},
+			"editorial": {
+				"allUp": "Všechny systémy fungují normálně.",
+				"reportTitle": "Zpráva o službě"
+			},
+			"footer": {
+				"poweredBy": "Provozováno službou"
+			}
+		},
+		"uptime": {
+			"filters": {
+				"search": {
+					"placeholder": "Hledat monitory..."
+				},
+				"activeTags": "Aktivní štítky"
+			},
+			"table": {
+				"headers": {
+					"responseTime": "Doba odezvy",
+					"uptime": "Dostupnost %"
+				}
+			},
+			"fallback": {
+				"actionButton": "Vytvořte monitor!",
+				"title": "Zatím žádné monitory dostupnosti",
+				"description": "Sledujte HTTP koncové body, pingy, kontejnery a porty — buďte upozorněni v okamžiku, kdy něco vypadne."
+			},
+			"header": {
+				"title": "Monitory dostupnosti",
+				"description": "Sledujte HTTP koncové body, pingy, kontejnery a porty — buďte upozorněni v okamžiku, kdy něco vypadne."
+			},
+			"details": {
+				"heartbeat": {
+					"title": "Heartbeat URL",
+					"description": "Nechte úlohu při každém spuštění zavolat tuto URL. Pokud během okna upozornění nepřijde žádný požadavek, monitor přejde do stavu nedostupný.",
+					"pingUrl": "URL pro ping",
+					"examplesTitle": "Způsoby odeslání pingu",
+					"examplesDescription": "Vyberte ten, který se hodí k vaší úloze. Každý příklad je samostatný příkaz, takže potřebujete jen jeden.",
+					"examples": {
+						"post": "Ping při úspěchu",
+						"cron": "Ping po úspěšném dokončení úlohy cron",
+						"exitCode": "Nahlásit návratový kód úlohy (0 znamená dostupný, cokoli jiného nedostupný)",
+						"fail": "Nahlásit selhání",
+						"duration": "Nahlásit návratový kód a dobu trvání úlohy"
+					},
+					"options": {
+						"title": "Sestavení URL pro ping",
+						"description": "Na konec URL pro ping přidejte kteroukoli z těchto částí:",
+						"fail": "zaznamená selhání",
+						"exitCode": "zaznamená návratový kód: 0 je v provozu, cokoli jiného je mimo provoz",
+						"duration": "zaznamená, jak dlouho úloha běžela, v milisekundách",
+						"msg": "připojí ke kontrole zprávu",
+						"combine": "Použijte /fail nebo návratový kód, ne obojí. Parametry dotazu fungují s jakoukoli URL a lze je spojit pomocí &, například /1?duration=5000&msg=disk%20full."
+					},
+					"keyHint": "Nahraďte <pingKey> klíčem pro ping vašeho týmu.",
+					"keyLink": "Spravujte ho v Nastavení → Monitorování"
+				}
+			}
+		},
+		"docker": {
+			"table": {
+				"headers": {
+					"host": "Hostitel",
+					"containers": "Kontejnery"
+				},
+				"containersRunning": "{{running}} z {{total}} běží"
+			},
+			"header": {
+				"title": "Docker monitory",
+				"description": "Monitorujte své Docker hostitele a každý kontejner, který na nich běží."
+			},
+			"fallback": {
+				"title": "Zatím žádné Docker monitory",
+				"description": "Přidejte Docker hostitele, abyste monitorovali jeho kontejnery.",
+				"actionButton": "Vytvořit monitor"
+			},
+			"container": {
+				"header": {
+					"title": "Podrobnosti kontejneru",
+					"description": "Stav, využití zdrojů a logy tohoto kontejneru."
+				},
+				"tabs": {
+					"overview": "Přehled",
+					"logs": "Logy"
+				},
+				"logs": {
+					"recentLines": "{{count}} nedávných řádků",
+					"loading": "Načítání...",
+					"updatedSecondsAgo": "Aktualizováno před {{count}} s",
+					"updatedMinutesAgo": "Aktualizováno před {{count}} min",
+					"skipped": "Některé záznamy logu byly vynechány",
+					"loadOlder": "Načíst starší logy",
+					"loadingOlder": "Načítání...",
+					"noOlder": "Začátek uchovávaných logů",
+					"loadError": "Logy se nepodařilo načíst",
+					"loadOlderError": "Starší logy se nepodařilo načíst",
+					"empty": {
+						"title": "Zatím nebyly sebrány žádné logy",
+						"description": "Řádky se zde zobrazí po další kontrole. Ukládá se pouze výstup zapsaný od zapnutí sběru."
+					},
+					"disabled": {
+						"title": "Sběr logů je pro tohoto hostitele vypnutý",
+						"description": "Zapněte logy kontejnerů v nastavení monitoru, aby se začaly sbírat.",
+						"action": "Nastavit monitor"
+					},
+					"forbidden": {
+						"title": "Nemáte přístup k logům kontejnerů",
+						"description": "Logy mohou zobrazit pouze administrátoři. Pokud je potřebujete vidět, požádejte administrátora o přístup."
+					}
+				}
+			},
+			"host": {
+				"statBoxes": {
+					"containers": "Kontejnery",
+					"running": "Běžící",
+					"stopped": "Zastavené",
+					"unhealthy": "Nezdravé"
+				},
+				"table": {
+					"headers": {
+						"container": "Kontejnery",
+						"cpu": "CPU",
+						"memory": "Paměť"
+					}
+				}
+			}
+		},
+		"dashboard": {
+			"noData": "Momentálně nejsou dostupná žádná data.",
+			"monitorStatus": {
+				"ofUp": "z {{total}} běží"
+			},
+			"cards": {
+				"monitorStatus": "Stav monitorů",
+				"currentlyDown": "Aktuálně nedostupné",
+				"uptime": "Dostupnost monitorů",
+				"monitorsByType": "Monitory podle typu",
+				"diagnostic": "Diagnostika Checkmate",
+				"queue": "Fronta"
+			},
+			"uptimeCard": {
+				"toggleSortOrder": "Přepnout řazení"
+			},
+			"currentlyDown": {
+				"empty": "Momentálně není žádný monitor nedostupný."
+			},
+			"diagnostic": {
+				"version": "Verze",
+				"updateAvailable": "{{version}} k dispozici",
+				"heapUsage": "Využití haldy",
+				"cpuUsage": "Využití CPU",
+				"eventLoopDelay": "Zpoždění smyčky událostí",
+				"dbSize": "Velikost databáze",
+				"dbOperations": "Operace databáze",
+				"dbOperationsSummary": "{{reads}} čtení/s · {{writes}} zápisů/s"
+			},
+			"queue": {
+				"jobs": "Úlohy",
+				"activeJobs": "Aktivní úlohy",
+				"failingJobs": "Selhávající úlohy",
+				"workers": "Workery",
+				"overdueChecks": "Opožděné kontroly"
+			},
+			"header": {
+				"title": "Přehled",
+				"description": "Podívejte se na všechny typy monitorů na jednom místě a všimněte si, co potřebuje pozornost."
+			},
+			"editCards": "Upravit karty",
+			"editCardsModal": {
+				"title": "Karty přehledu",
+				"description": "Vyberte karty, které se zobrazí ve vašem přehledu.",
+				"groups": {
+					"uptime": "Dostupnost"
+				},
+				"done": "Hotovo"
+			},
+			"arrange": {
+				"start": "Uspořádat",
+				"done": "Hotovo",
+				"reset": "Obnovit pořadí",
+				"handle": "Přetažením přesunete {{card}}"
+			}
+		}
+	}
+}
