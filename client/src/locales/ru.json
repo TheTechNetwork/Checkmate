@@ -1,480 +1,2666 @@
 {
-  "dontHaveAccount": "Нет аккаунта",
-  "doNotHaveAccount": "У вас нет учетной записи?",
-  "registerHere": "Зарегистрироваться здесь",
-  "email": "Почта",
-  "forgotPassword": "Забыли пароль",
-  "password": "Пароль",
-  "signUp": "Зарегистрироваться",
-  "submit": "Подтвердить",
-  "title": "Название",
-  "continue": "Продолжить",
-  "enterEmail": "Введите свой email",
-  "authLoginTitle": "Войти",
-  "authLoginEnterPassword": "Введите свой пароль",
-  "commonPassword": "Пароль",
-  "commonBack": "Назад",
-  "authForgotPasswordTitle": "Забыли пароль?",
-  "authForgotPasswordResetPassword": "Сбросить пароль",
-  "authForgotPasswordInstructions": "Не волнуйтесь, мы отправим вам инструкции по сбросу.",
-  "createPassword": "Создайте свой пароль",
-  "createAPassword": "Пароль",
-  "authRegisterAlreadyHaveAccount": "Уже есть аккаунт?",
-  "authRegisterLoginLink": "Войти",
-  "commonAppName": "Checkmate",
-  "welcomeBack": "Добро пожаловать обратно! Вы успешно вошли в систему.",
-  "authLoginEnterEmail": "Введите свой email",
-  "authRegisterTitle": "Создать аккаунт",
-  "authRegisterStepOneTitle": "Создайте свой аккаут",
-  "authRegisterStepOneDescription": "Введите свои данные, чтобы начать",
-  "authRegisterStepTwoTitle": "Настройте свой профиль",
-  "authRegisterStepTwoDescription": "Расскажите нам о себе",
-  "authRegisterStepThreeTitle": "Почти готово!",
-  "authRegisterStepThreeDescription": "Проверьте свою информацию",
-  "authForgotPasswordDescription": "Не волнуйтесь, мы вышлем вам инструкции по сбросу настроек.",
-  "authForgotPasswordSendInstructions": "Отправить инструкции",
-  "authForgotPasswordBackTo": "Назад к",
-  "authCheckEmailTitle": "Проверьте свою почту",
-  "authCheckEmailDescription": "Мы отправили ссылку для сброса пароля",
-  "authCheckEmailResendEmail": "Отправить письмо повторно",
-  "authCheckEmailBackTo": "Назад к",
-  "goBackTo": "Назад к",
-  "authCheckEmailDidntReceiveEmail": "Не получили письмо?",
-  "authCheckEmailClickToResend": "Нажмите, чтобы отправить повторно",
-  "authSetNewPasswordTitle": "Установите новый пароль",
-  "authSetNewPasswordDescription": "Ваш новый пароль должен отличаться от ранее использованных паролей.",
-  "authSetNewPasswordNewPassword": "Новый пароль",
-  "authSetNewPasswordConfirmPassword": "Подтвердите пароль",
-  "confirmPassword": "Введите пароль еще раз для подтверждения",
-  "confirmNewPasswordPlaceholder": "Подтвердите ваш новый пароль",
-  "authSetNewPasswordResetPassword": "Сбросить пароль",
-  "authSetNewPasswordBackTo": "Назад к",
-  "authPasswordMustBeAtLeast": "Должно быть как минимум",
-  "authPasswordCharactersLong": "длиной 8 символов",
-  "authPasswordMustContainAtLeast": "Должен содержать как минимум",
-  "authPasswordSpecialCharacter": "один специальный символ",
-  "authPasswordOneNumber": "одно число",
-  "authPasswordUpperCharacter": "один верхний символ",
-  "authPasswordLowerCharacter": "один нижний символ",
-  "authPasswordConfirmAndPassword": "Подтвердите пароль и пароль",
-  "authPasswordMustMatch": "Пароли должны совпадать",
-  "authRegisterCreateAccount": "Создайте свою учетную запись, чтобы начать",
-  "authRegisterCreateSuperAdminAccount": "Создайте учетную запись суперадминистратора, чтобы начать работу",
-  "authRegisterSignUpWithEmail": "Создать учетную запись суперадминистратора",
-  "authRegisterBySigningUp": "Создавая учетную запись, вы соглашаетесь с нашими <a1>Условиями использования</a1> и <a2>Политикой конфиденциальности</a2>.",
-  "authRegisterFirstName": "Имя",
-  "authRegisterLastName": "Фамилия",
-  "authRegisterEmail": "Эл. почта",
-  "authRegisterEmailRequired": "Чтобы продолжить, пожалуйста, введите ваш адрес электронной почты",
-  "authRegisterEmailInvalid": "Пожалуйста, введите действительный адрес электронной почты",
-  "bulkImport": {
-    "title": "Массовый импорт",
-    "selectFileTips": "Выберите CSV-файл для загрузки",
-    "selectFileDescription": "Вы можете скачать наш <template>шаблон</template> или <sample>пример</sample>",
-    "selectFile": "Выбрать файл",
-    "parsingFailed": "Ошибка анализа",
-    "uploadSuccess": "Мониторы успешно созданы!",
-    "validationFailed": "Ошибка проверки",
-    "noFileSelected": "Файл не выбран",
-    "fallbackPage": "Импортируйте файл для загрузки списка серверов"
-  },
-  "distributedStatusHeaderText": "Охват реального времени и реального устройства",
-  "distributedStatusSubHeaderText": "Работает на миллионах устройств по всему миру, просматривайте производительность системы по глобальному региону, стране или городу",
-  "settingsGeneralSettings": "Общие настройки",
-  "settingsDisplayTimezone": "Отображать часовой пояс",
-  "settingsDisplayTimezoneDescription": "Выберите часовой пояс, используемый для отображения дат и времени в приложении.",
-  "settingsAppearance": "Внешний вид",
-  "settingsAppearanceDescription": "Переключение между светлым и темным режимом или изменение языка пользовательского интерфейса",
-  "settingsThemeMode": "Тема",
-  "settingsThemeModeLight": "Светлая",
-  "settingsThemeModeDark": "Тёмная",
-  "settingsLanguage": "Язык",
-  "settingsDistributedUptime": "Distributed uptime",
-  "settingsDistributedUptimeDescription": "Включить/выключить distributed uptime monitoring.",
-  "settingsEnabled": "Включено",
-  "settingsDisabled": "Выключено",
-  "settingsHistoryAndMonitoring": "История мониторинга",
-  "settingsHistoryAndMonitoringDescription": "Определите, как долго вы хотите хранить исторические данные. Вы также можете очистить все существующие данные.",
-  "settingsTTLLabel": "Дни, за которыми вы хотите следить.",
-  "settingsTTLOptionalLabel": "0 для бесконечности",
-  "settingsClearAllStats": "Очистить всю статистику. Это необратимо.",
-  "settingsClearAllStatsButton": "Очистить всю статистику",
-  "settingsClearAllStatsDialogTitle": "Хотите очистить всю статистику?",
-  "settingsClearAllStatsDialogDescription": "После удаления история мониторинга и статистика не могут быть восстановлены.",
-  "settingsClearAllStatsDialogConfirm": "Да, очистить всю статистику",
-  "settingsClearAllStatsDialogCancel": "Отмена",
-  "settingsDemoMonitors": "Демо мониторы",
-  "settingsDemoMonitorsDescription": "Добавьте примеры мониторов для демонстрации.",
-  "settingsAddDemoMonitors": "Добавление демонстрационных мониторов",
-  "settingsAddDemoMonitorsButton": "Добавьте демонстрационные мониторы",
-  "settingsSystemReset": "Сброс системы",
-  "settingsSystemResetDescription": "Удалить все мониторы из вашей системы.",
-  "settingsRemoveAllMonitors": "Удаление всех мониторов",
-  "settingsRemoveAllMonitorsButton": "Удалить все мониторы",
-  "settingsRemoveAllMonitorsDialogTitle": "Хотите удалить все мониторы?",
-  "settingsRemoveAllMonitorsDialogConfirm": "Да, удалить все мониторы",
-  "settingsWallet": "Кошелёк",
-  "settingsWalletDescription": "Подключите свой кошелек здесь. Это необходимо для того, чтобы монитор Distributed Uptime мог подключиться к нескольким узлам по всему миру.",
-  "settingsAbout": "О",
-  "settingsDevelopedBy": "Developed by Bluewave Labs.",
-  "settingsSave": "Сохранить",
-  "commonSave": "Сохранить",
-  "commonSaving": "Сохранение...",
-  "settingsSuccessSaved": "Настройки успешно сохранены",
-  "settingsFailedToSave": "Не удалось сохранить настройки",
-  "settingsStatsCleared": "Статистика успешно очищена",
-  "settingsFailedToClearStats": "Не удалось очистить статистику",
-  "FirstName": "Имя",
-  "LastName": "Фамилия",
-  "YourPhoto": "Фото профиля",
-  "PhotoDescriptionText": "Это фото будет отображаться на странице вашего профиля.",
-  "EmailDescriptionText": "Ваш текущий email—его нельзя изменить.",
-  "DeleteAccountTitle": "Удалить аккаунт",
-  "DeleteAccountButton": "Удалить аккаунт",
-  "DeleteDescriptionText": "Это удалит аккаунт и все связанные данные с сервера. Это необратимо.",
-  "DeleteAccountWarning": "Удаление аккаунта означает, что вы не сможете снова войти в систему, и все ваши данные будут удалены. Это необратимо.",
-  "DeleteWarningTitle": "Действительно удалить этот аккаунт?",
-  "settingsDemoMonitorsAdded": "Успешно добавлены демонстрационные мониторы",
-  "settingsFailedToAddDemoMonitors": "Не удалось добавить демонстрационные мониторы",
-  "settingsMonitorsDeleted": "Успешно удалены все мониторы",
-  "settingsFailedToDeleteMonitors": "Не удалось удалить все мониторы",
-  "backendUnreachable": "Ошибка подключения к серверу",
-  "backendUnreachableMessage": "Мы не можем подключиться к серверу. Пожалуйста, проверьте ваше интернет-соединение или проверьте конфигурацию развертывания, если проблема не устраняется.",
-  "backendUnreachableError": "Невозможно подключиться к серверу. Пожалуйста, повторите попытку позже.",
-  "retryConnection": "Повторить подключение",
-  "retryingConnection": "Подключение...",
-  "backendReconnected": "Успешно восстановлено подключение к серверу.",
-  "backendStillUnreachable": "Сервер по-прежнему недоступен. Пожалуйста, повторите попытку позже.",
-  "backendConnectionError": "Ошибка подключения к серверу. Пожалуйста, проверьте ваше сетевое подключение.",
-  "starPromptTitle": "Star Checkmate",
-  "starPromptDescription": "Ознакомьтесь с последними релизами и помогите развить сообщество на GitHub",
-  "https": "HTTPS",
-  "http": "HTTP",
-  "monitor": "монитор",
-  "aboutus": "О Нас",
-
-  "now": "Сейчас",
-  "delete": "Удалить",
-  "configure": "Настроить",
-  "networkError": "Ошибка сети",
-  "responseTime": "Время ответа",
-  "ms": "мс",
-  "bar": "Bar",
-  "area": "Area",
-  "country": "СТРАНА",
-  "city": "ГОРОД",
-  "response": "ОТВЕТ",
-  "checkConnection": "Пожалуйста, проверьте ваше соединение",
-  "passwordreset": "Сброс пароля",
-  "authRegisterStepOnePersonalDetails": "Введите свои личные данные",
-  "authCheckEmailOpenEmailButton": "Откройте приложение почты",
-  "authNewPasswordConfirmed": "Ваш пароль успешно сброшен. Нажмите ниже, чтобы войти в систему магическим образом.",
-  "monitorStatusUp": "Монитор {name} ({url}) теперь включен и отвечает",
-  "monitorStatusDown": "Монитор {name} ({url}) ОТКЛЮЧЕН и не отвечает",
-  "webhookSendSuccess": "Уведомление Webhook успешно отправлено",
-  "webhookSendError": "Ошибка отправки уведомления webhook на {platform}",
-  "webhookUnsupportedPlatform": "Неподдерживаемая платформа: {platform}",
-  "distributedRightCategoryTitle": "Монитор",
-  "distributedStatusServerMonitors": "Серверные мониторы",
-  "distributedStatusServerMonitorsDescription": "Мониторинг состояния связанных серверов",
-  "distributedUptimeCreateSelectURL": "Здесь вы можете выбрать URL-адрес хоста, а также тип монитора.",
-  "distributedUptimeCreateChecks": "Проверки, которые необходимо выполнить",
-  "distributedUptimeCreateChecksDescription": "Вы всегда можете добавить или удалить проверки после добавления своего сайта.",
-  "distributedUptimeCreateIncidentNotification": "Уведомления об инцидентах",
-  "distributedUptimeCreateIncidentDescription": "В случае возникновения инцидента сообщите об этом пользователям.",
-  "distributedUptimeCreateAdvancedSettings": "Расширенные настройки",
-  "distributedUptimeDetailsNoMonitorHistory": "Для этого монитора пока нет истории проверок.",
-  "distributedUptimeDetailsFooterHeading": "Made with ❤️ by UpRock & Bluewave Labs",
-  "distributedUptimeDetailsFooterBuilt": "Built on",
-  "distributedUptimeDetailsFooterSolana": "Solana",
-  "distributedUptimeDetailsMonitorHeader": "Distributed Uptime Monitoring powered by DePIN",
-  "distributedUptimeDetailsStatusHeaderUptime": "Аптайм:",
-  "distributedUptimeDetailsStatusHeaderLastUpdate": "Последнее обновление",
-  "notifications": {
-    "enableNotifications": "Включить уведомления {{platform}}",
-    "testNotification": "Тестовое уведомление",
-    "addOrEditNotifications": "Добавить или изменить уведомления",
-    "slack": {
-      "label": "Slack",
-      "description": "Чтобы включить уведомления Slack, создайте приложение Slack и включите входящие вебхуки. После этого просто укажите URL вебхука здесь.",
-      "webhookLabel": "URL вебхука",
-      "webhookPlaceholder": "https://hooks.slack.com/services/..."
-    },
-    "discord": {
-      "label": "Discord",
-      "description": "Чтобы отправить данные на канал Discord из Checkmate через уведомления Discord с использованием веб-хуков, вы можете использовать функцию входящих веб-хуков Discord.",
-      "webhookLabel": "Discord Webhook URL",
-      "webhookPlaceholder": "https://discord.com/api/webhooks/..."
-    },
-    "telegram": {
-      "label": "Telegram",
-      "description": "Чтобы включить уведомления Telegram, создайте бота Telegram с помощью BotFather, официального бота для создания и управления ботами Telegram. Затем получите токен API и идентификатор чата и запишите их здесь.",
-      "tokenLabel": "Ваш токен бота",
-      "tokenPlaceholder": "123456:ABC-DEF1234ghIkl-zyx57W2v1u123ew11",
-      "chatIdLabel": "ID Вашего Чата",
-      "chatIdPlaceholder": "-1001234567890"
-    },
-    "webhook": {
-      "label": "Вебхуки",
-      "description": "Вы можете настроить пользовательский вебхук для получения уведомлений о возникновении инцидентов.",
-      "urlLabel": "URL вебхука",
-      "urlPlaceholder": "https://your-server.com/webhook"
-    },
-    "testNotificationDevelop": "Тестовое уведомление 2",
-    "integrationButton": ""
-  },
-  "testLocale": "testLocale",
-  "add": "Добавить",
-  "monitors": "мониторы",
-  "distributedUptimeStatusCreateStatusPage": "страница статуса",
-  "distributedUptimeStatusCreateStatusPageAccess": "Доступ",
-  "distributedUptimeStatusCreateStatusPageReady": "Если ваша страница статуса готова, вы можете отметить ее как опубликованную.",
-  "distributedUptimeStatusBasicInfoHeader": "Основная информация",
-  "distributedUptimeStatusBasicInfoDescription": "Определите название компании и поддомен, на который ссылается ваша страница статуса.",
-  "distributedUptimeStatusLogoHeader": "Логотип",
-  "distributedUptimeStatusLogoDescription": "Загрузите логотип для своей страницы статуса",
-  "distributedUptimeStatusLogoUploadButton": "Загрузить логотип",
-  "distributedUptimeStatusStandardMonitorsHeader": "Стандартные Мониторы",
-  "distributedUptimeStatusStandardMonitorsDescription": "Прикрепите стандартные мониторы к своей странице статуса.",
-  "distributedUptimeStatusCreateYour": "Создайте свой",
-  "distributedUptimeStatusEditYour": "Отредактируйте свой",
-  "distributedUptimeStatusPublishedLabel": "Опубликовано и доступно для общественности",
-  "distributedUptimeStatusCompanyNameLabel": "Название компании",
-  "distributedUptimeStatusPageAddressLabel": "Адрес вашей страницы статуса",
-  "distributedUptimeStatus30Days": "30 дней",
-  "distributedUptimeStatus60Days": "60 дней",
-  "distributedUptimeStatus90Days": "90 дней",
-  "distributedUptimeStatusPageNotSetUp": "Страница статуса не настроена.",
-  "distributedUptimeStatusContactAdmin": "Пожалуйста, свяжитесь с вашим администратором",
-  "distributedUptimeStatusPageNotPublic": "Эта страница статуса не является публичной.",
-  "distributedUptimeStatusPageDeleteDialog": "Вы хотите удалить эту страницу статуса?",
-  "distributedUptimeStatusPageDeleteConfirm": "Да, удалить страницу статуса",
-  "distributedUptimeStatusPageDeleteDescription": "После удаления ваша страница статуса не может быть восстановлена.",
-  "distributedUptimeStatusDevices": "Устройства",
-  "distributedUptimeStatusUpt": "UPT",
-  "distributedUptimeStatusUptBurned": "UPT Burned",
-  "distributedUptimeStatusUptLogo": "Upt Logo",
-  "incidentsTableNoIncidents": "Инцидентов не зафиксировано",
-  "incidentsTablePaginationLabel": "инциденты",
-  "incidentsTableMonitorName": "Имя Монитора",
-  "incidentsTableStatus": "Статус",
-  "incidentsTableDateTime": "Дата и Время",
-  "incidentsTableStatusCode": "Код Статуса",
-  "incidentsTableMessage": "Сообщение",
-  "incidentsOptionsHeader": "Инцидент для:",
-  "incidentsOptionsHeaderFilterBy": "Фильтровать по:",
-  "incidentsOptionsHeaderFilterAll": "Все",
-  "incidentsOptionsHeaderFilterDown": "Недоступно",
-  "incidentsOptionsHeaderFilterCannotResolve": "Невозможно решить",
-  "incidentsOptionsHeaderShow": "Показать:",
-  "incidentsOptionsHeaderLastHour": "Последний час",
-  "incidentsOptionsHeaderLastDay": "Последний день",
-  "incidentsOptionsHeaderLastWeek": "Последняя неделя",
-  "incidentsOptionsPlaceholderAllServers": "Все сервера",
-  "infrastructureCreateYour": "Создайте свой",
-  "infrastructureCreateGeneralSettingsDescription": "Здесь вы можете выбрать URL-адрес хоста, а также понятное имя и секретный ключ авторизации для подключения к агенту сервера.",
-  "infrastructureServerRequirement": "Сервер, который вы отслеживаете, должен быть запущен",
-  "infrastructureCustomizeAlerts": "Настройте оповещения",
-  "infrastructureAlertNotificationDescription": "Отправлять уведомления пользователям, когда пороговые значения превышают указанный процент.",
-  "infrastructureCreateMonitor": "Создать Монитор Инфраструктуры",
-  "infrastructureProtocol": "Протокол",
-  "infrastructureServerUrlLabel": "URL Сервера",
-  "infrastructureDisplayNameLabel": "Отображаемое имя",
-  "infrastructureAuthorizationSecretLabel": "Секрет авторизации",
-  "gb": "ГБ",
-  "mb": "МБ",
-  "mem": "Mem",
-  "memoryUsage": "Использование памяти",
-  "cpu": "CPU",
-  "cpuUsage": "Использование CPU",
-  "cpuTemperature": "Температура CPU",
-  "diskUsage": "Использование диска",
-  "used": "Использовал",
-  "total": "Всего",
-  "cores": "Ядра",
-  "frequency": "Частота",
-  "status": "Статус",
-  "cpuPhysical": "CPU (физический)",
-  "cpuLogical": "CPU (логический)",
-  "cpuFrequency": "Частота CPU",
-  "avgCpuTemperature": "Средняя температура CPU",
-  "memory": "Память",
-  "disk": "Диск",
-  "uptime": "Аптайм",
-  "os": "ОС",
-  "host": "Хост",
-  "actions": "Действия",
-  "integrations": "Интеграции",
-  "integrationsPrism": "Подключите Prism к вашему любимому сервису.",
-  "integrationsSlack": "Slack",
-  "integrationsSlackInfo": "Подключитесь к Slack и просматривайте инциденты в канале",
-  "integrationsDiscord": "Discord",
-  "integrationsDiscordInfo": "Подключитесь к Discord и просматривайте инциденты прямо в канале",
-  "integrationsZapier": "Zapier",
-  "integrationsZapierInfo": "Отправляйте все инциденты в Zapier, и тогда вы сможете видеть их везде",
-  "createYour": "",
-  "createMonitor": "",
-  "pause": "",
-  "resume": "",
-  "editing": "",
-  "url": "",
-  "access": "",
-  "timezone": "",
-  "features": "",
-  "administrator": "",
-  "loginHere": "",
-  "displayName": "",
-  "urlMonitor": "",
-  "portToMonitor": "",
-  "websiteMonitoring": "",
-  "websiteMonitoringDescription": "",
-  "pingMonitoring": "",
-  "pingMonitoringDescription": "",
-  "dockerContainerMonitoring": "",
-  "window": "",
-  "cancel": "",
-  "message": "",
-  "low": "",
-  "high": "",
-  "statusCode": "",
-  "date&Time": "",
-  "type": "",
-  "statusPageName": "",
-  "publicURL": "",
-  "repeat": "",
-  "edit": "",
-  "createA": "",
-  "remove": "",
-  "maintenanceWindowDescription": "",
-  "startTime": "",
-  "timeZoneInfo": "",
-  "monitorsToApply": "",
-  "nextWindow": "",
-  "notFoundButton": "",
-  "pageSpeedConfigureSettingsDescription": "",
-  "monitorDisplayName": "",
-  "whenNewIncident": "",
-  "notifySMS": "",
-  "notifyEmails": "",
-  "seperateEmails": "",
-  "checkFrequency": "",
-  "matchMethod": "",
-  "expectedValue": "",
-  "deleteDialogTitle": "",
-  "deleteDialogDescription": "",
-  "pageSpeedMonitor": "",
-  "shown": "",
-  "ago": "",
-  "companyName": "",
-  "pageSpeedDetailsPerformanceReport": "",
-  "pageSpeedDetailsPerformanceReportCalculator": "",
-  "checkingEvery": "",
-  "statusPageCreateSettings": "",
-  "basicInformation": "",
-  "statusPageCreateBasicInfoDescription": "",
-  "statusPageCreateSelectTimeZoneDescription": "",
-  "statusPageCreateAppearanceDescription": "",
-  "statusPageCreateSettingsCheckboxLabel": "",
-  "statusPageCreateBasicInfoStatusPageAddress": "",
-  "statusPageCreateTabsContent": "",
-  "statusPageCreateTabsContentDescription": "",
-  "statusPageCreateTabsContentFeaturesDescription": "",
-  "showCharts": "",
-  "showUptimePercentage": "",
-  "removeLogo": "",
-  "statusPageStatus": "",
-  "statusPageStatusContactAdmin": "",
-  "statusPageStatusNotPublic": "",
-  "statusPageStatusNoPage": "",
-  "statusPageStatusServiceStatus": "",
-  "deleteStatusPage": "",
-  "deleteStatusPageConfirm": "",
-  "deleteStatusPageDescription": "",
-  "uptimeCreate": "",
-  "uptimeCreateJsonPath": "",
-  "uptimeCreateJsonPathQuery": "",
-  "maintenanceTableActionMenuDialogTitle": "",
-  "incidentsPageTitle": "Инциденты",
-  "passwordPanel": {
-    "passwordChangedSuccess": "Ваш пароль был успешно изменен.",
-    "passwordInputIncorrect": "Ваш пароль введен неверно.",
-    "currentPassword": "Текущий пароль",
-    "enterCurrentPassword": "Введите ваш текущий пароль",
-    "newPassword": "Новый пароль",
-    "enterNewPassword": "Введите ваш новый пароль",
-    "confirmNewPassword": "Подтвердите новый пароль",
-    "passwordRequirements": "Новый пароль должен содержать не менее 8 символов и должен иметь как минимум одну заглавную букву, одну строчную букву, одну цифру и один специальный символ.",
-    "saving": "Сохранение..."
-  },
-  "pageSpeedWarning": "Предупреждение: Вы не добавили ключ API Google PageSpeed. Без него монитор PageSpeed не будет работать.",
-  "pageSpeedLearnMoreLink": "Нажмите здесь, чтобы узнать",
-  "pageSpeedAddApiKey": "как добавить ваш ключ API.",
-  "createNew": "Создать новый",
-  "greeting": {
-    "prepend": "Привет",
-    "append": "День прекрасен для новых достижений!",
-    "overview": "Вот обзор ваших мониторов {{type}}."
-  },
-  "monitorStatus": {
-    "up": "работает",
-    "down": "не работает",
-    "paused": "приостановлен"
-  },
-  "roles": {
-    "superAdmin": "Суперадминистратор",
-    "admin": "Администратор",
-    "teamMember": "Член команды",
-    "demoUser": "Демо-пользователь"
-  },
-  "teamPanel": {
-    "teamMembers": "Члены команды",
-    "filter": {
-      "all": "Все",
-      "member": "Член"
-    },
-    "inviteTeamMember": "Пригласить члена команды",
-    "inviteNewTeamMember": "Пригласить нового члена команды",
-    "inviteDescription": "Когда вы добавляете нового члена команды, он получит доступ ко всем мониторам.",
-    "email": "Эл. почта",
-    "selectRole": "Выберите роль",
-    "inviteLink": "Ссылка для приглашения",
-    "cancel": "Отмена",
-    "noMembers": "Нет членов команды с этой ролью",
-    "getToken": "Получить токен",
-    "emailToken": "Отправить токен по эл. почте",
-    "table": {
-      "name": "Имя",
-      "email": "Эл. почта",
-      "role": "Роль",
-      "created": "Создан"
-    }
-  },
-  "monitorState": {
-    "paused": "приостановлен",
-    "resumed": "возобновлен",
-    "active": "активный"
-  },
-  "menu": {
-    "uptime": "Аптайм",
-    "pagespeed": "Скорость страницы",
-    "infrastructure": "Инфраструктура",
-    "distributedUptime": "Распределенный Аптайм",
-    "incidents": "Инциденты",
-    "statusPages": "Страницы статуса",
-    "maintenance": "Обслуживание",
-    "integrations": "Интеграции",
-    "settings": "Настройки",
-    "support": "Поддержка",
-    "profile": "Профиль",
-    "password": "Пароль",
-    "team": "Команда",
-    "logOut": "Выйти",
-    "discussions": "Обсуждения",
-    "docs": "Документация",
-    "changelog": "История изменений"
-  },
-  "navControls": "Управление",
-  "statusBreadCrumbsStatusPages": "Страницы статуса",
-  "statusBreadCrumbsDetails": "Подробности",
-  "uptimeCreateSelectURL": "Введите URL или IP для мониторинга (например, https://example.com/ или 192.168.1.100) и добавьте понятное отображаемое имя, которое будет показано на панели управления."
+	"common": {
+		"auth": {
+			"roles": {
+				"admin": "Администратор",
+				"demo": "Демо",
+				"superadmin": "Суперадминистратор",
+				"user": "Пользователь"
+			}
+		},
+		"alerts": {
+			"pageSpeedApiKey": {
+				"content": "Внимание: Вы ещё не добавили ключ API Google PageSpeed. Перейдите в <settingsLink>Настройки</settingsLink>, чтобы добавить его. Без него монитор PageSpeed не будет работать."
+			}
+		},
+		"appName": "Checkmate",
+		"breadcrumbs": {
+			"details": "Подробности",
+			"home": "Главная"
+		},
+		"buttons": {
+			"addMember": "Добавить участника",
+			"cancel": "Отмена",
+			"close": "Закрыть",
+			"configure": "Настроить",
+			"confirm": "Подтвердить",
+			"create": "Создать",
+			"delete": "Удалить",
+			"generateToken": "Сгенерировать токен",
+			"incidents": "Инциденты",
+			"inviteMember": "Пригласить участника",
+			"pause": "Пауза",
+			"resume": "Продолжить",
+			"save": "Сохранить",
+			"next": "Далее",
+			"back": "Назад",
+			"sendInvite": "Отправить приглашение",
+			"test": "Тест",
+			"testNotifications": "Тестовые уведомления",
+			"toggleTheme": "Переключить тему",
+			"flushQueue": "Очистить очередь",
+			"notFound": "Перейти на главную панель",
+			"resetPassword": "Сбросить пароль",
+			"clear": "Очистить",
+			"addDemo": "Добавить демо-мониторы",
+			"removeMonitors": "Удалить мониторы",
+			"sendTestEmail": "Отправить тестовое письмо",
+			"exportToJSON": "Экспорт в JSON",
+			"importFromJSON": "Импорт из JSON",
+			"clearFilters": "Очистить фильтры",
+			"removeUser": "Удалить пользователя",
+			"removeItem": "Удалить: {{item}}"
+		},
+		"charts": {
+			"labels": {
+				"averageResponseTime": "Среднее время ответа",
+				"checkCount": "Проверки",
+				"cpuUsage": "Загрузка CPU",
+				"downtime": "Простой",
+				"high": "высокий",
+				"low": "низкий",
+				"memoryUsage": "Использование памяти",
+				"responseTime": "Время ответа",
+				"timingPhases": "Этапы запроса",
+				"totalResponseTime": "Общее время ответа",
+				"uptime": "Аптайм"
+			},
+			"histogram": {
+				"avg": "Сред: {{value}}",
+				"max": "Макс: {{value}}",
+				"responseTime": "Время ответа: {{value}}",
+				"total": "Всего: {{value}}",
+				"avgCpuUsage": "Средняя загрузка CPU: {{value}}",
+				"avgMemoryUsage": "Среднее использование памяти: {{value}}"
+			},
+			"phases": {
+				"dns": "DNS",
+				"tcp": "TCP",
+				"tls": "TLS",
+				"request": "Запрос",
+				"firstByte": "Первый байт",
+				"download": "Скачивание"
+			}
+		},
+		"dialogs": {
+			"delete": {
+				"description": "Это действие нельзя отменить.",
+				"title": "Вы уверены, что хотите удалить это?"
+			}
+		},
+		"labels": {
+			"active": "Активный",
+			"paused": "приостановлен",
+			"na": "Н/Д",
+			"resolved": "Решён",
+			"responseTime": "Время ответа",
+			"state": "Состояние",
+			"uptime": "Время работы",
+			"health": "Работоспособность",
+			"restarts": "Перезапуски",
+			"idle": "Бездействие",
+			"running": "Выполняется"
+		},
+		"form": {
+			"autocomplete": {
+				"placeholder": "Начните вводить для поиска"
+			},
+			"role": {
+				"option": {
+					"role": {
+						"label": "Роли"
+					}
+				}
+			},
+			"name": {
+				"option": {
+					"firstName": {
+						"label": "Имя",
+						"placeholder": "Jordan"
+					},
+					"lastName": {
+						"label": "Фамилия",
+						"placeholder": "Ellis"
+					}
+				}
+			},
+			"email": {
+				"option": {
+					"email": {
+						"label": "Эл. почта",
+						"placeholder": "you@example.com"
+					}
+				}
+			}
+		},
+		"table": {
+			"empty": "Здесь пусто",
+			"headers": {
+				"actions": "Действия",
+				"dateTime": "Дата и время",
+				"message": "Сообщение",
+				"monitor": "Монитор",
+				"monitorId": "ID монитора",
+				"name": "Имя",
+				"status": "Статус",
+				"type": "Тип",
+				"url": "URL",
+				"interval": "Интервал",
+				"active": "Активный",
+				"responseTime": "Время ответа",
+				"tags": "Теги"
+			}
+		},
+		"statusCode": {
+			"down": "Не работает",
+			"networkError": {
+				"dns": "Не удалось разрешить имя хоста (поиск DNS не удался).",
+				"refused": "Сервер отказал в соединении (порт закрыт или служба не прослушивает).",
+				"reset": "Соединение было сброшено до получения ответа.",
+				"timeout": "Сервер не ответил вовремя (тайм-аут запроса).",
+				"tls": "Сбой рукопожатия TLS или SSL (проблема с сертификатом или шифрованием).",
+				"unknown": "HTTP-ответ от цели не получен."
+			}
+		},
+		"copy": {
+			"copy": "Копировать в буфер обмена",
+			"copied": "Скопировано в буфер обмена",
+			"copyFailed": "Не удалось скопировать. Выделите текст и скопируйте его вручную."
+		},
+		"filters": {
+			"any": "Любой",
+			"state": "Состояние"
+		},
+		"fallback": {
+			"error": {
+				"title": "Что-то пошло не так",
+				"description": "Пожалуйста, повторите попытку позже",
+				"action": "Перезагрузить"
+			}
+		},
+		"secret": {
+			"stored": "Значение сохранено.",
+			"replace": "Заменить",
+			"remove": "Удалить",
+			"keep": "Оставить сохранённое значение",
+			"willBeRemoved": "Будет удалено при сохранении.",
+			"undo": "Отменить"
+		}
+	},
+	"components": {
+		"imageUpload": {
+			"clickToUpload": "Нажмите для загрузки",
+			"dragAndDrop": "drag and drop",
+			"supportedFormats": "Поддерживаемые форматы",
+			"maxSize": "Максимальный размер",
+			"orDragAndDrop": "или перетащите",
+			"errors": {
+				"invalidFileSize": "Размер файла слишком велик!",
+				"invalidFileFormat": "Неподдерживаемый формат файла!"
+			}
+		},
+		"multiSelect": {
+			"selectedCount_one": "Выбран {{count}}",
+			"selectedCount_few": "Выбрано {{count}}",
+			"selectedCount_many": "Выбрано {{count}}",
+			"selectedCount_other": "Выбрано {{count}}"
+		},
+		"headerStatusPageControls": {
+			"publicLink": "Публичная ссылка"
+		},
+		"headerTimeRange": {
+			"labels": {
+				"day": "День",
+				"month": "Месяц",
+				"recent": "Недавние",
+				"week": "Неделя",
+				"year": "Год",
+				"all": "Все"
+			},
+			"description": {
+				"recent": "Статистика за последние 2 часа.",
+				"day": "Статистика за последние 24 часа.",
+				"week": "Статистика за последние 7 дней.",
+				"month": "Статистика за последние 30 дней.",
+				"year": "Статистика за последние 365 дней.",
+				"all": "Статистика за всё время."
+			},
+			"rangeExceedsRetention": "История хранится {{days}} дн., поэтому этот диапазон показывает не более последних {{days}} дн.",
+			"retentionSettingsLink": "Изменить срок хранения"
+		},
+		"offlineBanner": {
+			"serverUnreachable": "Не удаётся подключиться к серверу",
+			"retry": "Повторить",
+			"retrying": "Повторная попытка...",
+			"reconnected": "Успешное повторное подключение к серверу."
+		},
+		"egressBanner": {
+			"degraded": "Checkmate не может связаться со своими контрольными узлами. Исходящее подключение, по-видимому, недоступно с {{time}}; сбои мониторов не регистрируются как инциденты до его восстановления.",
+			"degradedNoTime": "Checkmate не может связаться со своими контрольными узлами. Исходящее подключение, по-видимому, недоступно; сбои мониторов не регистрируются как инциденты до его восстановления.",
+			"degradedWorkers": "{{degraded}} из {{total}} воркеров потеряли исходящее подключение с {{time}}. Их сбои мониторов не регистрируются как инциденты до его восстановления.",
+			"degradedWorkersNoTime": "{{degraded}} из {{total}} воркеров потеряли исходящее подключение. Их сбои мониторов не регистрируются как инциденты до его восстановления."
+		},
+		"sidebar": {
+			"menu": {
+				"uptime": "Аптайм",
+				"pagespeed": "Pagespeed",
+				"infrastructure": "Инфраструктура",
+				"docker": "Docker",
+				"notifications": "Уведомления",
+				"checks": "Проверки",
+				"incidents": "Инциденты",
+				"statusPages": "Страницы статуса",
+				"maintenance": "Обслуживание",
+				"logs": "Логи",
+				"settings": "Настройки",
+				"groups": {
+					"monitoring": "Мониторинг",
+					"alerting": "Оповещения",
+					"reporting": "Отчёты",
+					"configuration": "Конфигурация"
+				},
+				"dashboard": "Панель"
+			},
+			"bottomMenu": {
+				"support": "Поддержка",
+				"discussions": "Обсуждения",
+				"docs": "Документация",
+				"changelog": "Журнал изменений"
+			},
+			"accountMenu": {
+				"profile": "Профиль",
+				"password": "Пароль",
+				"team": "Команда"
+			},
+			"starPrompt": {
+				"title": "Star Checkmate",
+				"description": "Следите за последними релизами и помогайте развивать сообщество на GitHub"
+			},
+			"authFooter": {
+				"navControls": "Управления",
+				"logOut": "Выйти",
+				"roles": {
+					"superAdmin": "Суперадминистратор",
+					"admin": "Администратор",
+					"user": "Пользователь",
+					"demoUser": "Демо пользователь"
+				}
+			},
+			"toggle": {
+				"collapse": "Свернуть боковую панель",
+				"expand": "Развернуть боковую панель"
+			},
+			"cards": {
+				"forExample": "Например",
+				"readDocs": "Читать документацию",
+				"dashboard": {
+					"description": "Ваша главная страница. Карточки показывают статус мониторов, какие из них сейчас недоступны, и аптайм ваших мониторов.",
+					"examples": {
+						"first": "Откройте её утром первым делом, чтобы узнать, не упало ли что-нибудь.",
+						"second": "Перетащите карточки в нужном порядке и скройте те, которые вам не нужны."
+					}
+				},
+				"uptime": {
+					"description": "Мониторы, которые по расписанию проверяют, доступен ли сервис. Типы: HTTP, ping, порт, DNS, heartbeat, WebSocket, gRPC и игровые серверы.",
+					"examples": {
+						"first": "HTTP-монитор, который каждую минуту проверяет ваш сайт и предупреждает, когда он перестаёт отвечать.",
+						"second": "Heartbeat-монитор, на который ночной бэкап отправляет пинг по завершении, чтобы вы узнали, если задача не запустилась."
+					}
+				},
+				"docker": {
+					"description": "Один монитор на Docker-хост. Checkmate отслеживает каждый контейнер на нём, у каждого свои графики ресурсов и логи.",
+					"examples": {
+						"first": "Подключите Docker-демон домашнего сервера и откройте любой контейнер, чтобы увидеть его CPU, память и логи.",
+						"second": "Сразу видно, какие контейнеры на хосте остановлены."
+					}
+				},
+				"infrastructure": {
+					"description": "Метрики CPU, памяти, диска и сети ваших серверов, которые собирает агент Capture, установленный на каждом из них.",
+					"examples": {
+						"first": "Получите оповещение, когда диск сервера заполнен более чем на 90%.",
+						"second": "Смотрите на графике температуру CPU небольшого домашнего сервера."
+					}
+				},
+				"pagespeed": {
+					"description": "По расписанию запускает Google Lighthouse для страницы и сохраняет оценки «Производительность», «Доступность», «Рекомендации» и «SEO».",
+					"examples": {
+						"first": "Следите за оценкой производительности главной страницы, чтобы найти релиз, который её замедлил.",
+						"second": "Проверьте лендинг как мобильный посетитель, чтобы узнать его оценку на телефонах."
+					}
+				},
+				"incidents": {
+					"description": "Периоды, когда монитор был недоступен. Инцидент открывается, когда монитор падает, и закрывается, когда он восстанавливается или кто-то его решает.",
+					"examples": {
+						"first": "Узнайте, когда ваш API упал прошлой ночью, сколько длился сбой и когда он восстановился.",
+						"second": "Закройте инцидент вручную и оставьте комментарий о том, что помогло."
+					}
+				},
+				"notifications": {
+					"description": "Куда отправляются оповещения: email, Slack, Discord, Telegram, PagerDuty, вебхуки и другое. Настройте канал один раз и подключите его к любому числу мониторов.",
+					"examples": {
+						"first": "Настройте одно уведомление в Slack и подключите его ко всем продакшен-мониторам.",
+						"second": "Отправьте тестовое сообщение, чтобы проверить токен Telegram-бота, прежде чем подключать его к монитору."
+					}
+				},
+				"maintenance": {
+					"description": "Запланированное время, когда выбранные мониторы не проверяются, поэтому плановый простой не создаёт инцидентов и оповещений. Окна бывают разовыми или повторяются ежедневно или еженедельно.",
+					"examples": {
+						"first": "Еженедельное окно каждое воскресенье в 2:00, пока создаётся резервная копия базы данных.",
+						"second": "Разовое двухчасовое окно в субботу вечером для миграции сервера."
+					}
+				},
+				"status": {
+					"description": "Публичные страницы со статусом выбранных вами мониторов. Мониторы, которые вы не добавили, остаются скрытыми.",
+					"examples": {
+						"first": "Страница, которую клиенты могут проверить во время сбоя, вместо того чтобы писать в поддержку.",
+						"second": "Добавьте логотип и фирменный цвет, чтобы страница выглядела частью вашего сайта."
+					}
+				},
+				"checks": {
+					"description": "Каждый результат, записанный вашими мониторами: прошла ли проверка, сколько она длилась и какая была ошибка. Проверки лежат в основе аптайма, графиков и инцидентов.",
+					"examples": {
+						"first": "Отфильтруйте проверки монитора по сбоям за прошлую неделю, чтобы увидеть ошибку каждой из них.",
+						"second": "Сузьте список до одного монитора и последних суток, чтобы увидеть, когда именно начались сбои."
+					}
+				},
+				"logs": {
+					"description": "Состояние самого Checkmate: логи приложения, очередь задач и диагностика сервера. Только для администраторов.",
+					"examples": {
+						"first": "Если мониторы перестали обновляться, проверьте, обрабатывает ли очередь задач проверки.",
+						"second": "Отфильтруйте логи приложения по ошибкам, чтобы понять, почему что-то не сработало."
+					}
+				},
+				"settings": {
+					"description": "Ваши личные настройки и конфигурация всего экземпляра: пороги оповещений по умолчанию, хранение проверок, email и интеграции.",
+					"examples": {
+						"first": "Измените срок хранения истории проверок или добавьте API-ключ Google PageSpeed, чтобы аудиты не ограничивались.",
+						"second": "Укажите SMTP-сервер, через который Checkmate отправляет оповещения по email."
+					}
+				}
+			}
+		},
+		"starPrompt": {
+			"title": "Star Checkmate",
+			"description": "Следите за последними релизами и помогайте развивать сообщество на GitHub"
+		},
+		"pageHeader": {
+			"links": {
+				"support": "Поддержка",
+				"discussions": "Обсуждения",
+				"docs": "Документация",
+				"changelog": "Журнал изменений"
+			},
+			"update": {
+				"available": "Доступна версия {{version}}",
+				"tooltip": "Доступна новая версия Checkmate. Посмотреть примечания к выпуску."
+			}
+		},
+		"whatsNew": {
+			"eyebrow": "Новое в Checkmate {{version}}",
+			"stepCount": "{{current}} из {{total}}",
+			"goToStep": "Перейти к шагу {{step}}",
+			"skip": "Пропустить",
+			"done": "Готово",
+			"connectTag": "Checkmate Connect",
+			"connectHint": "Суперадмин регистрирует этот сервер в разделе «{{settings}}».",
+			"connectAskSuperadmin": "Попросите суперадмина настроить это в разделе «{{settings}}».",
+			"connectCta": "Настроить Checkmate Connect",
+			"steps": {
+				"dashboard": {
+					"title": "Панель мониторинга теперь ваша стартовая страница",
+					"description": "Checkmate открывается на панели, где видно состояние мониторов, какие из них не работают и доступность каждого. Администраторы также видят очередь задач и диагностику Checkmate. Расставьте карточки в нужном порядке с помощью «{{arrange}}». Скройте ненужные с помощью «{{editCards}}»."
+				},
+				"heartbeat": {
+					"title": "Мониторы heartbeat для заданий по расписанию",
+					"description": "Задания cron, резервные копии и скрипты отправляют ping в Checkmate при каждом запуске. Если за окно оповещения ping не пришёл, монитор переходит в состояние «не работает» и отправляются ваши уведомления."
+				},
+				"remoteAccess": {
+					"title": "Открывайте Checkmate откуда угодно без открытия портов",
+					"description": "С Checkmate Connect этот сервер держит открытым исходящий туннель. Вы подключаетесь к нему по адресу Connect без открытия входящих портов и без настройки VPN."
+				},
+				"backups": {
+					"title": "Зашифрованные резервные копии в облако по расписанию",
+					"description": "Создавайте копии в Checkmate Connect каждые 1, 3 или 7 дней: всей базы данных или только конфигурации. Этот сервер шифрует данные перед отправкой. Восстановить копию можно в разделе «{{settings}}»."
+				},
+				"intervals": {
+					"title": "Проверяйте мониторы раз в час или раз в день",
+					"description": "Теперь монитор может запускаться каждые 1, 2, 6 или 12 часов либо раз в день. Если нужного интервала нет в списке, введите его. Длинные интервалы подходят мониторам, которым не нужна проверка каждую минуту, например PageSpeed."
+				}
+			},
+			"scene": {
+				"heartbeat": {
+					"monitorName": "Ночная резервная копия",
+					"subtitle": "{{type}} · окно оповещения {{window}}",
+					"downTitle": "{{name}} не работает",
+					"pingNotReceived": "Ping не получен"
+				},
+				"remote": {
+					"network": "Ваша сеть",
+					"server": "Сервер Checkmate",
+					"tunnel": "Исходящий туннель",
+					"noInbound": "Входящие порты закрыты",
+					"laptop": "Ваш ноутбук"
+				},
+				"backup": {
+					"encrypted": "Шифруется здесь перед отправкой. В облаке хранится только шифротекст.",
+					"database": "База данных",
+					"connect": "Connect"
+				},
+				"interval": {
+					"createMonitor": "Создать монитор",
+					"checksInADay": "Проверки за день",
+					"checksPerDay_one": "{{formatted}} проверка в день",
+					"checksPerDay_few": "{{formatted}} проверки в день",
+					"checksPerDay_many": "{{formatted}} проверок в день",
+					"checksPerDay_other": "{{formatted}} проверки в день",
+					"nextCheck": "Следующая проверка через {{interval}}"
+				}
+			}
+		},
+		"notifications": {
+			"title": "Уведомления",
+			"empty": "Новых уведомлений нет",
+			"showRecent": "Показать за последнюю неделю",
+			"emptyRecent": "За последнюю неделю инцидентов нет",
+			"newIncidents": "Новые инциденты: {{count}}"
+		}
+	},
+	"pages": {
+		"proxies": {
+			"header": {
+				"title": "Прокси",
+				"description": "Управляйте прокси-серверами для маршрутизации трафика HTTP-мониторинга."
+			},
+			"fallback": {
+				"title": "Прокси пока нет",
+				"description": "Направляйте проверки HTTP-мониторов через прокси-сервер. После создания прокси его можно выбрать для отдельных мониторов или назначить глобальным по умолчанию в настройках.",
+				"actionButton": "Создать прокси"
+			},
+			"form": {
+				"name": {
+					"title": "Название прокси",
+					"description": "Понятное название для идентификации этого прокси",
+					"optionName": "Название прокси",
+					"placeholder": "Мой прокси"
+				},
+				"server": {
+					"title": "Прокси-сервер",
+					"description": "Где доступен прокси-сервер. Укажите протокол, по которому Checkmate к нему подключается, его имя хоста или IP-адрес и порт, на котором он принимает подключения.",
+					"option": {
+						"protocol": {
+							"label": "Протокол"
+						},
+						"host": {
+							"label": "Имя хоста / IP-адрес",
+							"placeholder": "proxy.example.com"
+						},
+						"port": {
+							"label": "Порт"
+						}
+					}
+				},
+				"auth": {
+					"title": "Аутентификация",
+					"description": "Необязательно. Требуется, только если прокси-сервер использует базовую аутентификацию.",
+					"option": {
+						"username": {
+							"label": "Имя пользователя",
+							"placeholder": "Имя пользователя прокси"
+						},
+						"password": {
+							"label": "Пароль"
+						}
+					}
+				}
+			},
+			"table": {
+				"headers": {
+					"protocol": "Протокол",
+					"host": "Хост",
+					"port": "Порт"
+				}
+			}
+		},
+		"notFound": {
+			"title": "Ой! Вы уронили суши!",
+			"subtitle": "Либо URL не существует, либо у Вас нет к нему доступа."
+		},
+		"account": {
+			"tabs": {
+				"profile": "Профиль",
+				"password": "Пароль",
+				"team": "Команда"
+			},
+			"form": {
+				"name": {
+					"title": "Имя",
+					"description": "Обновите свою личную информацию"
+				},
+				"photo": {
+					"title": "Фото профиля",
+					"description": "Загрузите фото профиля"
+				},
+				"currentPassword": {
+					"title": "Текущий пароль",
+					"description": "Введите текущий пароль для подтверждения личности",
+					"option": {
+						"label": "Текущий пароль",
+						"placeholder": "Введите текущий пароль"
+					}
+				},
+				"newPassword": {
+					"title": "Новый пароль",
+					"description": "Выберите надёжный пароль длиной не менее 8 символов",
+					"option": {
+						"newPassword": {
+							"label": "Новый пароль",
+							"placeholder": "Введите новый пароль"
+						},
+						"confirm": {
+							"label": "Подтвердите пароль",
+							"placeholder": "Подтвердите новый пароль"
+						}
+					}
+				},
+				"deleteAccount": {
+					"title": "Удалить аккаунт",
+					"description": "Это действие необратимо и не может быть отменено"
+				}
+			},
+			"team": {
+				"filter": {
+					"placeholder": "Фильтр по роли",
+					"all": "Все",
+					"admin": "Администратор",
+					"member": "Член"
+				},
+				"table": {
+					"headers": {
+						"email": "Эл. почта",
+						"role": "Роль",
+						"created": "Создано"
+					}
+				},
+				"addMember": {
+					"title": "Зарегистрировать нового участника",
+					"description": "Создайте новый аккаунт. После создания безопасно передайте учётные данные."
+				},
+				"invite": {
+					"title": "Пригласить участника команды",
+					"description": "Отправить приглашение в Вашу команду",
+					"email": {
+						"label": "Адрес эл. почты",
+						"placeholder": "Введите адрес эл. почты"
+					},
+					"role": {
+						"label": "Роль",
+						"placeholder": "Выберите роль"
+					},
+					"linkLabel": "Ссылка-приглашение"
+				},
+				"fallback": {
+					"title": "Пока нет участников команды",
+					"description": "Пригласите коллег по электронной почте или добавьте их напрямую. Как только они присоединятся, они появятся здесь со своей ролью."
+				}
+			},
+			"header": {
+				"title": "Учётная запись",
+				"description": "Управляйте профилем, паролем, командой и настройками рабочего пространства."
+			}
+		},
+		"auth": {
+			"brandPanel": {
+				"eyebrow": "Мониторинг инфраструктуры с открытым исходным кодом",
+				"tagline": "Следите за каждым шагом ваших серверов.",
+				"description": "Мониторинг доступности, времени отклика и инцидентов в реальном времени - self-hosted и принадлежит вам."
+			},
+			"common": {
+				"passwordRules": {
+					"length": {
+						"beginning": "Должен быть как минимум",
+						"highlighted": "8 символов в длину"
+					},
+					"lowercase": {
+						"beginning": "Должен содержать как минимум",
+						"highlighted": "одну прописную букву"
+					},
+					"match": {
+						"beginning": "Пароли",
+						"highlighted": "должны совпадать"
+					},
+					"number": {
+						"beginning": "Должен содержать как минимум",
+						"highlighted": "одно число"
+					},
+					"special": {
+						"beginning": "Должен содержать как минимум",
+						"highlighted": "один спецсимвол"
+					},
+					"uppercase": {
+						"beginning": "Должен содержать как минимум",
+						"highlighted": "одну заглавную букву"
+					}
+				},
+				"form": {
+					"option": {
+						"email": {
+							"label": "Эл. почта",
+							"placeholder": "me@example.com"
+						},
+						"password": {
+							"label": "Пароль",
+							"placeholder": "********"
+						},
+						"confirmPassword": {
+							"label": "Подтвердите пароль"
+						}
+					}
+				}
+			},
+			"login": {
+				"title": "С возвращением в Checkmate!",
+				"subtitle": "Войдите, чтобы продолжить",
+				"submit": "Войти",
+				"links": {
+					"forgotPassword": {
+						"text": "Забыли пароль?",
+						"linkText": "Сбросить пароль"
+					},
+					"register": {
+						"text": "Нет аккаунта?",
+						"linkText": "Зарегистрируйтесь"
+					}
+				}
+			},
+			"register": {
+				"title": "С возвращением в Checkmate!",
+				"subtitle": "Зарегистрируйтесь, чтобы начать",
+				"submit": "Регистрация",
+				"form": {
+					"option": {
+						"setupToken": {
+							"label": "Токен настройки",
+							"placeholder": "Значение SETUP_TOKEN, заданное на сервере"
+						}
+					}
+				},
+				"setupNotice": "Эта страница доступна только во время первоначальной настройки. После регистрации суперадминистратора дополнительных пользователей можно пригласить из настроек команды."
+			},
+			"forgotPassword": {
+				"title": "Забыли пароль?",
+				"subtitle": "Не беспокойтесь, мы отправим Вам инструкции по сбросу.",
+				"submit": "Запросить восстановление",
+				"links": {
+					"login": {
+						"text": "Вернуться к",
+						"linkText": "входу"
+					}
+				}
+			},
+			"setNewPassword": {
+				"title": "Сбросить пароль",
+				"subtitle": "Новый пароль должен отличаться от ранее использованных паролей."
+			}
+		},
+		"checks": {
+			"selects": {
+				"monitor": {
+					"all": "Все мониторы"
+				},
+				"status": {
+					"all": "Все",
+					"down": "Недоступен",
+					"up": "Доступен",
+					"degraded": "Исходящее подключение нарушено"
+				}
+			},
+			"table": {
+				"empty": "Нет проверок с ошибками за этот период",
+				"egressDegraded": "Исходящее подключение нарушено",
+				"headers": {
+					"statusCode": "Код статуса",
+					"location": "Расположение"
+				}
+			},
+			"fallback": {
+				"title": "Пока нет проверок",
+				"description": "Как только вы создадите монитор, каждая проверка состояния и время отклика появятся здесь."
+			},
+			"header": {
+				"title": "Проверки",
+				"description": "Каждый зонд, который Checkmate выполняет к вашим мониторам, появится здесь с кодом состояния и временем отклика."
+			}
+		},
+		"common": {
+			"monitors": {
+				"actions": {
+					"configure": "Настроить",
+					"delete": "Удалить",
+					"generateToken": "Сгенерировать токен",
+					"details": "Подробности",
+					"incidents": "Инциденты",
+					"inviteMember": "Пригласить участника",
+					"openSite": "Открыть сайт",
+					"pause": "Пауза",
+					"resume": "Продолжить",
+					"addToGroup": "Добавить в группу",
+					"moveToGroup": "Переместить в группу",
+					"removeFromGroup": "Удалить из группы",
+					"selectAll": "Выбрать все мониторы",
+					"selectMonitor": "Выбрать {{name}}",
+					"bulkSelected_one": "Выбран {{count}} монитор",
+					"bulkSelected_other": "Выбрано {{count}} мониторов"
+				},
+				"statBoxes": {
+					"activeFor": "Активен",
+					"checkingEvery": "Интервал проверки: {{interval}}",
+					"certificateExpiry": "Истечение сертификата",
+					"domainExpiry": "Истечение домена",
+					"lastCheck": "Последняя проверка",
+					"lastResponseTime": "Последнее время ответа",
+					"serviceIsDown": "Сервис недоступен"
+				},
+				"status": {
+					"down": "недоступен",
+					"breached": "порог превышен",
+					"initializing": "инициализация",
+					"maintenance": "обслуживание",
+					"paused": "приостановлен",
+					"total": "всего",
+					"up": "доступен",
+					"degraded": "исходящее подключение нарушено"
+				},
+				"monitorTypes": {
+					"optionDocker": "Docker",
+					"optionGame": "Игра",
+					"optionHttp": "HTTP(S)",
+					"optionPing": "Ping",
+					"optionPort": "Порт",
+					"optionPagespeed": "PageSpeed",
+					"optionHardware": "Инфраструктура",
+					"optionGrpc": "gRPC",
+					"optionWebSocket": "WebSocket",
+					"optionDns": "DNS",
+					"optionHeartbeat": "Heartbeat"
+				},
+				"bulkPause": {
+					"paused_one": "{{count}} монитор приостановлен",
+					"paused_other": "{{count}} мониторов приостановлено",
+					"resumed_one": "{{count}} монитор возобновлен",
+					"resumed_other": "{{count}} мониторов возобновлено",
+					"alreadyPaused_one": "Выбранный монитор уже приостановлен",
+					"alreadyPaused_other": "Все выбранные мониторы уже приостановлены",
+					"alreadyRunning_one": "Выбранный монитор уже запущен",
+					"alreadyRunning_other": "Все выбранные мониторы уже запущены",
+					"partialFailure": "Обновлено {{successCount}} мониторов, но {{failedCount}} не удалось синхронизировать с очередью задач"
+				},
+				"groups": {
+					"ungrouped": "Без группы",
+					"monitorCount_one": "{{count}} монитор",
+					"monitorCount_few": "{{count}} монитора",
+					"monitorCount_many": "{{count}} мониторов",
+					"monitorCount_other": "{{count}} монитора",
+					"headline": {
+						"allUp": "Все работают",
+						"down": "{{count}} недоступно",
+						"breached": "{{count}} выше порога",
+						"checking": "Проверка",
+						"maintenance": "На обслуживании",
+						"paused": "Приостановлено",
+						"partlyPaused": "Частично приостановлено"
+					},
+					"counts": {
+						"up": "работает",
+						"down": "недоступно",
+						"breached": "выше порога",
+						"paused": "приостановлено",
+						"initializing": "инициализация",
+						"maintenance": "на обслуживании"
+					}
+				}
+			}
+		},
+		"createMonitor": {
+			"form": {
+				"advanced": {
+					"description": "Дополнительные настройки для расширенных сценариев",
+					"option": {
+						"method": {
+							"label": "Метод запроса",
+							"description": {
+								"GET": "GET получает полный ответ, включая тело. Расширенное сопоставление полностью поддерживается",
+								"HEAD": "HEAD получает только заголовки ответа, что снижает нагрузку на цель. Поддерживается сопоставление кода статуса, но не расширенное сопоставление, так как тела нет."
+							}
+						},
+						"advancedMatching": {
+							"label": "Использовать расширенное сопоставление"
+						},
+						"expectedValue": {
+							"label": "Ожидаемое значение"
+						},
+						"jsonPath": {
+							"description": "Это выражение будет вычислено для JSON-данных ответа, и результат будет сопоставлен с ожидаемым значением. См. документацию по языку запросов на <jmesLink>jmespath.org</jmesLink>.",
+							"label": "Выражение JSONPath"
+						},
+						"matchMethod": {
+							"label": "Метод сопоставления",
+							"equal": "Равный",
+							"include": "Включить",
+							"regex": "Regex"
+						},
+						"customUpCodes": {
+							"label": "Допустимые коды статуса",
+							"description": "Добавьте коды вне диапазона 2xx, которые также следует считать успешными."
+						}
+					},
+					"title": "Расширенные настройки"
+				},
+				"frequency": {
+					"description": "Как часто Вы хотите проверять статус этого монитора?",
+					"customHint": "Нет в списке? Введите любое число, затем выберите секунды, минуты, часы или дни.",
+					"option": {
+						"frequency": {
+							"label": "Частота проверки",
+							"value": {
+								"fifteenMinutes": "15 минут",
+								"fifteenSeconds": "15 секунд",
+								"fiveMinutes": "5 минут",
+								"fourMinutes": "4 минуты",
+								"oneMinute": "1 минута",
+								"tenMinutes": "10 минут",
+								"thirtyMinutes": "30 минут",
+								"thirtySeconds": "30 секунд",
+								"threeMinutes": "3 минуты",
+								"twoMinutes": "2 минуты"
+							}
+						}
+					},
+					"heartbeat": {
+						"title": "Окно оповещения",
+						"description": "Сколько ждать пинг, прежде чем отметить этот монитор как недоступный?",
+						"label": "Оповестить, если нет пинга в течение",
+						"hint": "Выберите расписание задачи с запасом, например 65 минут для ежечасной задачи."
+					},
+					"title": "Частота проверки"
+				},
+				"general": {
+					"url": {
+						"alert": "Будущие проверки будут использовать новый URL. Исторические данные этого монитора сохраняются, но они были собраны со старого URL."
+					},
+					"option": {
+						"host": {
+							"label": "Хост",
+							"placeholder": "192.168.1.100 или example.com"
+						},
+						"name": {
+							"label": "Отображаемое имя",
+							"placeholder": "напр. Мой сайт"
+						},
+						"secret": {
+							"label": "Секрет авторизации",
+							"placeholder": "Введите Ваш секретный ключ"
+						},
+						"url": {
+							"label": "URL",
+							"placeholder": "https://www.google.com"
+						},
+						"proxyMode": {
+							"label": "Прокси",
+							"value": {
+								"inheritDirect": "По умолчанию (прямое подключение)",
+								"inheritGlobal": "По умолчанию ({{name}})",
+								"none": "Никогда не использовать прокси",
+								"custom": "Свой прокси"
+							},
+							"description": {
+								"inheritDirect": "Глобальный прокси не настроен, подключение напрямую. Если глобальный прокси будет настроен позже, этот монитор будет его использовать.",
+								"inheritGlobal": "Использовать глобальную настройку прокси",
+								"none": "Всегда подключается напрямую, даже если позже будет включён глобальный прокси.",
+								"custom": "Направлять проверки этого монитора через определённый прокси. Переопределяет глобальный прокси"
+							}
+						},
+						"proxy": {
+							"label": "Прокси-сервер"
+						},
+						"game": {
+							"label": "URL для мониторинга",
+							"placeholder": "localhost"
+						},
+						"port": {
+							"label": "Порт для мониторинга",
+							"placeholder": "80"
+						},
+						"grpcServiceName": {
+							"label": "Имя сервиса",
+							"placeholder": "напр. my.service.v1 (оставьте пустым для общей проверки)"
+						},
+						"wsUrl": {
+							"label": "WebSocket URL",
+							"placeholder": "wss://example.com/socket"
+						},
+						"captureUrl": {
+							"label": "Эндпоинт Capture",
+							"placeholder": "http://192.168.1.10:5001/api/v1/metrics"
+						},
+						"dnsRecordType": {
+							"label": "Тип записи DNS",
+							"value": {
+								"A": "A",
+								"AAAA": "AAAA",
+								"CNAME": "CNAME",
+								"MX": "MX",
+								"NS": "NS",
+								"TXT": "TXT"
+							}
+						},
+						"dnsServer": {
+							"label": "DNS-сервер",
+							"placeholder": "8.8.8.8"
+						},
+						"strategy": {
+							"desktop": "Десктоп",
+							"label": "Стратегия",
+							"mobile": "Мобильный"
+						},
+						"dockerHost": {
+							"label": "Хост Docker",
+							"placeholder": "unix:///var/run/docker.sock"
+						}
+					},
+					"title": "Основные настройки",
+					"description": {
+						"http": "Введите URL или IP для мониторинга (напр., https://example.com/ или 192.168.1.100) и добавьте понятное имя для отображения на панели.",
+						"ping": "Ведите IP-адрес или имя хоста для пинга (например, 192.168.1.100 или example.com) и добавьте понятное имя, которое будет отображаться на панели инструментов.",
+						"port": "Введите URL-адрес или IP-адрес сервера, номер порта и понятное имя, которое будет отображаться на панели инструментов.",
+						"docker": "Введите Docker ID вашего контейнера. Docker ID должен быть полным 64-символьным Docker ID. Вы можете запустить docker inspect <short_id>, чтобы получить полный ID контейнера.",
+						"game": "Введите IP-адрес или имя хоста и номер порта для пинга (например, 192.168.1.100 или example.com) и выберите тип игры. Некоторым играм требуется включить серверные запросы в файле конфигурации — проверьте документацию вашего игрового сервера. См. <gamedigLink>список поддерживаемых игр</gamedigLink> для деталей протокола.",
+						"pagespeed": "Отслеживайте производительность загрузки, Core Web Vitals и показатели оптимизации для Вашего сайта.",
+						"grpc": "Введите имя хоста и порт gRPC-сервера, при необходимости укажите имя сервиса для проверки состояния и добавьте отображаемое имя.",
+						"websocket": "Введите WebSocket URL для мониторинга (напр., wss://example.com/socket) и добавьте отображаемое имя.",
+						"hardware": "Отслеживайте использование ЦП, памяти, диска и температуру вашей инфраструктуры. URL эндпоинта Capture должен включать полный путь /api/v1/metrics (например, http://192.168.1.10:5001/api/v1/metrics). В секрете авторизации укажите только строку токена — не включайте 'Bearer'.",
+						"dns": "Отслеживайте, отвечает ли конкретный DNS-сервер.",
+						"heartbeat": "Добавьте понятное отображаемое имя, которое будет показано на панели. URL для пинга появится на странице сведений о мониторе после сохранения."
+					},
+					"heartbeatAutoCreate": "Задания могут и сами создавать heartbeat-мониторы: добавьте <code>?create=true</code> к URL пинга."
+				},
+				"headers": {
+					"title": "Заголовки запроса",
+					"description": "Пользовательские заголовки, отправляемые с каждым запросом этого монитора. Они отбрасываются, если запрос перенаправляется на другой источник, поэтому указывайте конечный URL.",
+					"option": {
+						"name": {
+							"placeholder": "Имя заголовка"
+						},
+						"value": {
+							"placeholder": "Значение заголовка",
+							"stored": "Сохранено, оставьте пустым, чтобы не менять"
+						},
+						"addButton": "Добавить заголовок",
+						"removeAriaLabel": "Удалить заголовок"
+					}
+				},
+				"ignoreTls": {
+					"description": "Настройте проверку сертификатов TLS/SSL для HTTPS-подключений.",
+					"option": {
+						"tls": {
+							"label": "Игнорировать ошибки TLS/SSL"
+						}
+					},
+					"title": "Настройки TLS/SSL"
+				},
+				"incidents": {
+					"description": "Скользящее окно используется для определения момента, когда монитор становится недоступным. Статус монитора изменится только когда процент проверок в скользящем окне достигнет указанного значения.",
+					"option": {
+						"checks": {
+							"label": "Количество проверок в скользящем окне"
+						},
+						"percentage": {
+							"label": "Какой процент проверок в скользящем окне должен завершиться неудачей/успехом, прежде чем статус монитора изменится?"
+						}
+					},
+					"title": "Инциденты"
+				},
+				"notifications": {
+					"description": "Выберите каналы уведомлений, которые хотите использовать",
+					"title": "Уведомления"
+				},
+				"tags": {
+					"description": "Выберите теги, которые хотите применить к этому монитору",
+					"title": "Теги"
+				},
+				"type": {
+					"description": "Выберите тип проверки",
+					"optionDockerDescription": "Используйте Docker для мониторинга работы контейнера.",
+					"optionGameDescription": "Мониторинг доступности игрового сервера.",
+					"optionGrpcDescription": "Мониторинг gRPC-сервисов с использованием стандартного протокола проверки состояния.",
+					"optionWebSocketDescription": "Мониторинг WebSocket-эндпоинтов: состояние подключения и время ответа.",
+					"optionHttpDescription": "Используйте HTTP(S) для мониторинга Вашего сайта или API-эндпоинта.",
+					"optionPingDescription": "Используйте ICMP Ping для проверки доступности сервера.",
+					"optionPortDescription": "Мониторинг доступности определённого порта на сервере.",
+					"title": "Тип",
+					"optionDnsDescription": "Отслеживайте, отвечает ли конкретный DNS-сервер.",
+					"optionHeartbeatDescription": "Получайте оповещение, когда cron-задача или запланированное задание перестаёт выходить на связь."
+				},
+				"thresholds": {
+					"title": "Пороги оповещений",
+					"description": "Определите пороговые значения, при которых должны срабатывать оповещения для этого монитора оборудования.",
+					"option": {
+						"cpuThreshold": {
+							"label": "Порог оповещения CPU (%)"
+						},
+						"memoryThreshold": {
+							"label": "Порог оповещения памяти (%)"
+						},
+						"diskThreshold": {
+							"label": "Порог оповещения диска (%)"
+						},
+						"tempThreshold": {
+							"label": "Порог оповещения температуры (°C)"
+						}
+					}
+				},
+				"geoChecks": {
+					"title": "Гео-распределённые проверки",
+					"description": "Запускайте проверки из нескольких географических точек для мониторинга глобальной доступности и производительности.",
+					"option": {
+						"enabled": {
+							"label": "Включить гео-распределённые проверки"
+						},
+						"locations": {
+							"label": "Расположения",
+							"placeholder": "Выберите расположения",
+							"options": {
+								"EU": "Европа",
+								"NA": "Северная Америка",
+								"AS": "Азия",
+								"SA": "Южная Америка",
+								"AF": "Африка",
+								"OC": "Океания"
+							}
+						},
+						"interval": {
+							"label": "Интервал проверки",
+							"value": {
+								"fiveMinutes": "5 минут",
+								"tenMinutes": "10 минут",
+								"fifteenMinutes": "15 минут",
+								"thirtyMinutes": "30 минут"
+							}
+						}
+					}
+				},
+				"stats": {
+					"title": "История мониторинга",
+					"description": "Очистить всю историю мониторинга и статистику Вашей команды. Это действие необратимо.",
+					"buttonText": "Очистить всю статистику",
+					"dialog": {
+						"title": "Очистить всю историю мониторинга?",
+						"description": "Это навсегда удалит всю историю мониторинга, статистику и данные проверок Вашей команды. Это действие нельзя отменить.",
+						"confirm": "Да, очистить всю статистику"
+					}
+				},
+				"dockerLogs": {
+					"title": "Журналы контейнеров",
+					"description": "При каждой проверке собирает последние строки журнала из каждого контейнера на этом хосте. Журналы хранятся 7 дней. На хостах с многословными контейнерами оставьте эту опцию выключенной, чтобы сэкономить место в базе данных.",
+					"option": {
+						"enabled": {
+							"label": "Собирать журналы контейнеров"
+						}
+					}
+				},
+				"dockerAlerts": {
+					"title": "Оповещения о контейнерах",
+					"description": "Помечает этот хост как нарушенный, пока какой-либо контейнер на нём остановлен или не проходит проверку работоспособности, и уведомляет об изменении. Контейнеры, завершившиеся с кодом 0, не считаются остановленными. Capture не сообщает коды завершения, поэтому на хостах с Capture учитывается каждый остановленный контейнер.",
+					"option": {
+						"onStopped": {
+							"label": "Оповещать, когда контейнер остановлен"
+						},
+						"onUnhealthy": {
+							"label": "Оповещать, когда контейнер неисправен"
+						}
+					}
+				},
+				"dockerTls": {
+					"title": "Учётные данные TLS",
+					"description": "Подключается к удалённому демону Docker по взаимному TLS. Вставьте файлы PEM, которые вы передали бы команде docker --tlsverify. Клиентский ключ шифруется перед сохранением и больше никогда не отображается.",
+					"option": {
+						"ca": {
+							"label": "Сертификат CA",
+							"placeholder": "-----BEGIN CERTIFICATE-----"
+						},
+						"cert": {
+							"label": "Сертификат клиента",
+							"placeholder": "-----BEGIN CERTIFICATE-----"
+						},
+						"key": {
+							"label": "Ключ клиента",
+							"placeholder": "-----BEGIN PRIVATE KEY-----"
+						},
+						"ignoreTls": {
+							"label": "Игнорировать ошибки TLS/SSL",
+							"description": "Пропускает проверку сертификата демона, поэтому сертификат CA становится необязательным. Клиентский сертификат и ключ по-прежнему обязательны, поскольку демон их проверяет."
+						},
+						"useTls": {
+							"label": "Использовать TLS",
+							"plainWarning": "Без TLS Checkmate подключается по обычному TCP (порт по умолчанию 2375). Соединение не шифруется и не аутентифицируется, поэтому используйте его только в доверенной сети."
+						}
+					}
+				},
+				"heartbeatSlug": {
+					"label": "Слаг",
+					"hint": "Определяет этот монитор в URL пинга. Строчные латинские буквы, цифры и дефисы.",
+					"editAlert": "Изменение слага меняет URL пинга. Задания, использующие текущий URL, перестанут работать."
+				},
+				"group": {
+					"title": "Группа",
+					"description": "Поместите этот монитор в группу, чтобы он отображался в отдельном разделе списка мониторов. Группы создаются в настройках. Оставьте пустым, чтобы не добавлять в группу.",
+					"option": {
+						"name": {
+							"label": "Группа",
+							"placeholder": "Выберите группу"
+						}
+					}
+				}
+			}
+		},
+		"editUser": {
+			"form": {
+				"roles": {
+					"title": "Роли",
+					"description": "Назначьте роли пользователю. Можно выбрать несколько ролей."
+				}
+			},
+			"dialog": {
+				"removeUser": {
+					"title": "Удалить пользователя",
+					"content": "Вы уверены, что хотите удалить {{name}} из Вашей команды? Это действие нельзя отменить."
+				}
+			}
+		},
+		"incidents": {
+			"fallback": {
+				"title": "Инцидентов нет — все системы исправны",
+				"description": "Когда монитор перестаёт работать или восстанавливается, инцидент появится здесь со временем, деталями монитора и историей решения."
+			},
+			"dialog": {
+				"resolveIncident": {
+					"title": "Решить инцидент",
+					"option": {
+						"comment": {
+							"label": "Комментарий (необязательно)",
+							"placeholder": "Добавьте комментарий о решении..."
+						}
+					}
+				},
+				"details": {
+					"analysis": "Анализ инцидента",
+					"comment": "Комментарий:",
+					"detailsLabel": "Подробности",
+					"downtime": "Простой:",
+					"message": "Сообщение:",
+					"monitor": "Монитор:",
+					"overview": "Обзор",
+					"resolutionDetails": "Подробности решения",
+					"resolutionType": "Тип:",
+					"resolutionTypes": {
+						"automatic": "Автоматически",
+						"manual": "Вручную"
+					},
+					"resolve": "Решить инцидент",
+					"resolvedAt": "Решён в:",
+					"resolvedBy": "Решён:",
+					"startedAt": "Начался в:",
+					"status": "Статус:",
+					"statusCode": "Код статуса:",
+					"timeline": "Хронология",
+					"title": "Подробности инцидента",
+					"url": "URL:"
+				}
+			},
+			"filters": {
+				"allMonitors": "Все мониторы",
+				"monitor": "Монитор",
+				"resolutionType": "Тип решения",
+				"resolutionTypes": {
+					"manual": "Вручную",
+					"automatic": "Автоматически",
+					"all": "Все"
+				}
+			},
+			"summaryCard": {
+				"activeIncidents": {
+					"title": "Активные инциденты",
+					"active_zero": "Нет активных инцидентов",
+					"active_one": "{{count}} активный инцидент",
+					"active_other": "{{count}} активных инцидентов"
+				},
+				"incidentStats": {
+					"avgResolutionTime": "Среднее время решения",
+					"mostAffectedMonitor": "Наиболее затронутый монитор",
+					"title": "Статистика инцидентов",
+					"totalIncidents": "Всего инцидентов"
+				},
+				"latestIncidents": {
+					"title": "Последние инциденты"
+				}
+			},
+			"table": {
+				"actions": {
+					"details": "Подробности",
+					"goToMonitor": "Перейти к монитору",
+					"resolveManually": "Решить вручную"
+				},
+				"activeIncidents": "Активные инциденты",
+				"headers": {
+					"endTime": "Время окончания",
+					"resolutionType": "Тип решения",
+					"startTime": "Время начала",
+					"statusCode": "Код статуса"
+				},
+				"resolvedIncidents": "Решённые инциденты",
+				"status": {
+					"active": "Активный",
+					"resolved": "Решён"
+				}
+			},
+			"header": {
+				"title": "Инциденты",
+				"description": "Когда монитор перестаёт работать или восстанавливается, инцидент появляется здесь со временем, деталями монитора и историей решения."
+			}
+		},
+		"infrastructure": {
+			"charts": {
+				"labels": {
+					"disk": "Использование диска",
+					"loopbackOnlyNotice": "Capture видит только сетевые интерфейсы контейнера, и ни один из них не передаёт реальный трафик. Это нормально, когда Capture работает внутри контейнера, который видит только собственное сетевое пространство имён — интерфейсы с именами как у хоста (eth0, ens3) являются виртуальными интерфейсами контейнера, а не хоста. Запустите Capture непосредственно на хосте, чтобы видеть реальную сетевую активность.",
+					"temp": "Температура",
+					"sensor": "Датчик {{number}}",
+					"available": "Доступно"
+				}
+			},
+			"disks": {
+				"inodeUsage": "Использование inode",
+				"space": "Место",
+				"inodes": "Inode",
+				"throughput": "Скорость чтения и записи",
+				"queueDepth": "Глубина очереди ввода-вывода",
+				"read": "Чтение",
+				"write": "Запись"
+			},
+			"network": {
+				"throughput": "Пропускная способность",
+				"packets": "Пакетов в секунду",
+				"errors": "Ошибки и отброшенные пакеты",
+				"sent": "Отправлено",
+				"received": "Получено",
+				"errIn": "Ошибки на входе",
+				"errOut": "Ошибки на выходе",
+				"dropIn": "Отброшено на входе",
+				"dropOut": "Отброшено на выходе",
+				"fifoIn": "Ошибки FIFO на входе",
+				"fifoOut": "Ошибки FIFO на выходе"
+			},
+			"raid": {
+				"state": "Состояние",
+				"level": "Уровень",
+				"disks": "Диски",
+				"degradedDisks": "Деградировавшие диски",
+				"syncAction": "Действие синхронизации",
+				"syncProgress": "Ход синхронизации",
+				"member": "Участник",
+				"time": "Время"
+			},
+			"agentErrors": {
+				"title": "Значения, которые агент не смог прочитать"
+			},
+			"gauges": {
+				"cpu": {
+					"lowerLabel": "Макс. частота",
+					"title": "Загрузка CPU",
+					"upperLabel": "Текущая частота"
+				},
+				"disk": {
+					"lowerLabel": "Свободно",
+					"upperLabel": "Использовано"
+				},
+				"memory": {
+					"title": "Использование памяти",
+					"upperLabel": "Использовано"
+				}
+			},
+			"statBoxes": {
+				"cpuFrequency": "Частота CPU",
+				"cpuLogical": "CPU (логический)",
+				"cpuPhysical": "CPU (физический)",
+				"memory": "Память",
+				"os": "ОС",
+				"host": "Хост",
+				"kernel": "Ядро",
+				"agent": "Агент",
+				"maxFrequency": "Макс. частота"
+			},
+			"table": {
+				"headers": {
+					"cpu": "CPU",
+					"disk": "Диск",
+					"memory": "Память"
+				}
+			},
+			"tabs": {
+				"labels": {
+					"network": "Сеть",
+					"overview": "Обзор",
+					"disks": "Диски",
+					"raid": "RAID"
+				}
+			},
+			"fallback": {
+				"actionButton": "Создать монитор!",
+				"title": "Пока нет инфраструктурных мониторов",
+				"description": "Отслеживайте производительность серверов, выявляйте узкие места и обеспечивайте надёжность с мониторингом в реальном времени."
+			},
+			"header": {
+				"title": "Инфраструктурные мониторы",
+				"description": "Отслеживайте производительность серверов, выявляйте узкие места и обеспечивайте надёжность с мониторингом в реальном времени."
+			}
+		},
+		"apiKeys": {
+			"fallback": {
+				"title": "Ключей API пока нет",
+				"description": "Создайте ключ API, чтобы другой инструмент, например Home Assistant, мог читать данные этого Checkmate или управлять им.",
+				"actionButton": "Создать ключ API"
+			},
+			"table": {
+				"headers": {
+					"access": "Доступ",
+					"created": "Создан",
+					"lastUsed": "Последнее использование",
+					"expires": "Истекает"
+				},
+				"never": "Никогда"
+			},
+			"access": {
+				"read": {
+					"label": "Только чтение",
+					"description": "Может просматривать и ничего не изменяет."
+				},
+				"readWrite": {
+					"label": "Чтение и запись",
+					"description": "Может также создавать, изменять и удалять."
+				}
+			},
+			"role": {
+				"user": {
+					"description": "Видит то же, что и любой участник команды: мониторы, проверки, инциденты, окна обслуживания, каналы уведомлений, страницы статуса и теги."
+				},
+				"admin": {
+					"description": "Видит также то, что видят только администраторы: диагностику сервера, журналы контейнеров Docker и экспорт мониторов, который содержит секреты мониторов. Нужна, чтобы что-либо изменять."
+				}
+			},
+			"form": {
+				"name": {
+					"title": "Название",
+					"description": "Название, по которому вы узнаете этот ключ, например инструмент, который его использует.",
+					"optionName": "Название",
+					"placeholder": "Home Assistant"
+				},
+				"access": {
+					"title": "Область",
+					"description": "Может ли этот ключ только читать или ещё и изменять."
+				},
+				"role": {
+					"title": "Роль",
+					"description": "Чей взгляд у этого ключа."
+				}
+			},
+			"created": {
+				"title": "Ваш новый ключ API",
+				"description": "Используйте этот ключ как bearer-токен в запросах к API Checkmate.",
+				"keyLabel": "Ключ API",
+				"copyNow": "Скопируйте ключ сейчас. Он показывается один раз, и прочитать его снова будет нельзя.",
+				"done": "Готово"
+			},
+			"mcp": {
+				"title": "Подключить ИИ-агента",
+				"descriptionWithKey": "Вы можете подключить ИИ-агента через наш MCP-сервер. Скопируйте настройку для своего агента; она уже содержит этот ключ.",
+				"descriptionWithoutKey": "Вы можете подключить ИИ-агента через наш MCP-сервер. Скопируйте настройку для своего агента. Если вы не сохранили свой API-ключ, создайте новый.",
+				"urlLabel": "URL MCP-сервера",
+				"claudeCodeLabel": "Claude Code: выполните эту команду",
+				"codexLabel": "Codex: добавьте это в ~/.codex/config.toml",
+				"enable": {
+					"title": "Сервер MCP",
+					"description": "Разрешите ИИ-агентам, таким как Claude, читать мониторы и управлять ими. Каждый агент подключается с помощью API-ключа."
+				}
+			},
+			"delete": {
+				"description": "Всё, что использует этот ключ, сразу перестанет работать. Это действие нельзя отменить."
+			}
+		},
+		"tags": {
+			"header": {
+				"title": "Теги",
+				"description": "Упорядочивайте мониторы с помощью тегов"
+			},
+			"fallback": {
+				"title": "Тегов пока нет",
+				"description": "Упорядочивайте мониторы с помощью тегов. Создав тег и назначив его монитору, Вы сможете фильтровать по нему во всём приложении и просматривать здесь сведения о теге.",
+				"actionButton": "Создать тег"
+			},
+			"table": {
+				"headers": {
+					"color": "Цвет",
+					"appearance": "Внешний вид"
+				}
+			},
+			"form": {
+				"name": {
+					"title": "Название тега",
+					"description": "Выберите название для тега",
+					"optionName": "Название тега",
+					"placeholder": "например, Группа 1"
+				},
+				"color": {
+					"title": "Цвет тега",
+					"description": "Выберите цвет для тега",
+					"optionName": "Цвет тега",
+					"placeholder": "например, #13715B"
+				}
+			}
+		},
+		"groups": {
+			"fallback": {
+				"title": "Групп пока нет",
+				"description": "Группы показывают связанные мониторы вместе в списках мониторов, каждая группа в отдельной карточке. Создайте группу здесь, затем выберите её в мониторе.",
+				"actionButton": "Создать группу"
+			},
+			"actions": {
+				"rename": "Переименовать"
+			},
+			"form": {
+				"name": {
+					"title": "Название группы",
+					"description": "Выберите название группы. Монитор может состоять в одной группе.",
+					"optionName": "Название группы",
+					"placeholder": "напр. Сайты"
+				}
+			},
+			"delete": {
+				"title": "Удалить группу {{name}}?",
+				"description": "Её мониторы сохранятся и больше не будут входить в группу. Это действие нельзя отменить."
+			}
+		},
+		"logs": {
+			"fallback": {
+				"title": "Пока нет журналов",
+				"description": "Активность сервера, предупреждения и ошибки появятся здесь во время работы Checkmate."
+			},
+			"tabs": {
+				"diagnostics": "Диагностика",
+				"logs": "Серверные логи",
+				"queue": "Очередь заданий"
+			},
+			"logLevelSelect": {
+				"label": "Уровень логов"
+			},
+			"workers": "Воркеры",
+			"workersExplainers": "Показывает процессы воркеров. ID воркеров сокращены, наведите курсор, чтобы увидеть полный ID",
+			"jobQueue": "Очередь заданий",
+			"jobQueueExplainer": "<highlight>Выделенные строки</highlight> — это задания, которые в данный момент обрабатываются воркером.",
+			"failedJobs": "Неудачные задания",
+			"failedJobsExplainer": "Недавние сбои по мониторам — время последнего сбоя, количество сбоев и причина.",
+			"noLogs": "Логи не найдены",
+			"metrics": {
+				"jobs": "Задания",
+				"activeJobs": "Активные задания",
+				"failingJobs": "Неудачные задания",
+				"totalRuns": "Всего запусков",
+				"totalFailures": "Всего ошибок"
+			},
+			"diagnostics": {
+				"stats": {
+					"eventLoopDelay": "Задержка цикла событий",
+					"uptime": "Аптайм",
+					"usedHeapSize": "Используемый размер кучи",
+					"totalHeapSize": "Общий размер кучи",
+					"osMemoryLimit": "Лимит памяти ОС"
+				},
+				"mongoDBStats": {
+					"readyState": "Состояние готовности",
+					"readsPerSecond": "Чтения/с",
+					"insertsPerSecond": "Вставки/с",
+					"updatesPerSecond": "Обновления/с",
+					"deletesPerSecond": "Удаления/с",
+					"writesPerSecond": "Всего записей/с",
+					"host": "Хост",
+					"port": "Порт",
+					"dbName": "Имя базы данных",
+					"storageSize": "Размер хранилища"
+				},
+				"mongoDBCollectionStats": {
+					"documents": "Документы: {{count}}",
+					"bucketCount": "Число бакетов: {{count}}",
+					"storageSize": "Размер хранилища: {{size}}",
+					"indexSize": "Размер индексов: {{size}}",
+					"totalSize": "Общий размер: {{size}}",
+					"dbUsageTooltip": "{{percentage}}% хранилища БД"
+				},
+				"gauges": {
+					"heapAllocation": "Выделение кучи",
+					"heapUsage": "Использование кучи",
+					"heapUtilization": "Утилизация кучи",
+					"instantCpuUsage": "Загрузка CPU",
+					"availableMemoryPercentage": "% доступной памяти",
+					"allocatedPercentage": "% выделено",
+					"usedSPercentage": "% одного ядра CPU",
+					"total": "Всего",
+					"used": "Использовано"
+				},
+				"sections": {
+					"runtimeStats": {
+						"title": "Статистика выполнения",
+						"description": "Снимок процесса Node.js и хост-машины. Обновляется каждые 5 секунд."
+					},
+					"memoryCpu": {
+						"title": "Память и ЦП",
+						"description": "Как процесс использует выделенную память и ЦП хоста."
+					},
+					"mongoDBStats": {
+						"title": "Статистика MongoDB",
+						"description": "Снимок метрик MongoDB"
+					},
+					"mongoDBCollectionStats": {
+						"title": "Статистика коллекций MongoDB",
+						"description": "Статистика по коллекциям MongoDB"
+					}
+				}
+			},
+			"table": {
+				"headers": {
+					"host": "Хост",
+					"processId": "ID процесса",
+					"workerId": "ID воркера",
+					"workerMode": "Режим воркера",
+					"lastSeenAt": "Последняя активность",
+					"timestamp": "Метка времени",
+					"level": "Уровень",
+					"service": "Сервис",
+					"monitorId": "ID монитора",
+					"runCount": "Кол-во запусков",
+					"failCount": "Кол-во ошибок",
+					"nextScheduledAt": "Следующий запуск",
+					"lockedBy": "Кем заблокировано",
+					"lastFinishedAt": "Последнее завершение",
+					"lastFailedAt": "Последняя ошибка",
+					"failReason": "Причина ошибки",
+					"state": "Состояние"
+				}
+			},
+			"queueFallback": {
+				"title": "В очереди нет заданий",
+				"description": "Запланированные или выполняемые проверки мониторов будут отображаться здесь. Пустая очередь означает, что всё актуально."
+			},
+			"header": {
+				"title": "Журналы и очередь",
+				"description": "Изучайте журналы сервера, очередь заданий мониторов и диагностику в одном месте."
+			},
+			"details": {
+				"fields": "Поля",
+				"stack": "Трассировка стека"
+			}
+		},
+		"maintenanceWindow": {
+			"fallback": {
+				"actionButton": "Создать окно обслуживания!",
+				"title": "Нет запланированных окон обслуживания",
+				"description": "Планируйте плановые простои, чтобы оповещения были подавлены, а команда и пользователи знали, чего ожидать."
+			},
+			"table": {
+				"headers": {
+					"nextWindow": "Следующее окно",
+					"repeat": "Повторить"
+				}
+			},
+			"form": {
+				"general": {
+					"title": "Основные настройки",
+					"description": "Задайте имя и параметры повтора для окна обслуживания.",
+					"option": {
+						"name": {
+							"label": "Имя",
+							"placeholder": "напр. Еженедельное обслуживание"
+						},
+						"repeat": {
+							"label": "Повтор"
+						}
+					}
+				},
+				"startDate": {
+					"title": "Дата начала",
+					"description": "Выберите дату начала окна обслуживания.",
+					"option": {
+						"startDate": {
+							"label": "Дата начала"
+						}
+					}
+				},
+				"startTime": {
+					"title": "Время начала",
+					"description": "Задайте время начала и продолжительность окна обслуживания. Все значения указаны в UTC",
+					"option": {
+						"duration": {
+							"label": "Продолжительность"
+						},
+						"startTime": {
+							"label": "Время начала"
+						}
+					},
+					"monitors": {
+						"title": "Мониторы",
+						"description": "Мониторы, к которым применяется окно обслуживания",
+						"option": {
+							"addMonitors": {
+								"label": "Добавить мониторы"
+							}
+						}
+					}
+				}
+			},
+			"header": {
+				"title": "Окна обслуживания",
+				"description": "Планируйте плановые простои, чтобы оповещения были подавлены, а команда и пользователи знали, чего ожидать."
+			}
+		},
+		"notifications": {
+			"fallback": {
+				"actionButton": "Создать канал",
+				"title": "Пока нет каналов уведомлений",
+				"description": "Подключите Slack, Discord, email, вебхуки и другое, чтобы нужные люди узнавали об инцидентах сразу же."
+			},
+			"form": {
+				"accessToken": {
+					"optionAccessToken": "Токен доступа",
+					"placeholder": "syt_YWxleF9ob2xsaWRheQ_VmtScmV0U2VjcmV0S2V5_abc123"
+				},
+				"address": {
+					"description": "Адрес, на который будут отправляться уведомления.",
+					"optionAddress": "Адрес",
+					"placeholderEmail": "example@example.com",
+					"placeholderWebhook": "https://your-server.com/webhook",
+					"title": "Адрес"
+				},
+				"homeServer": {
+					"optionHomeServer": "Домашний сервер",
+					"placeholder": "example.com"
+				},
+				"matrix": {
+					"description": "Настройте подключение к Matrix-серверу для уведомлений.",
+					"title": "Настройка Matrix"
+				},
+				"notificationName": {
+					"description": "Описательное имя канала уведомлений",
+					"optionName": "Имя канала",
+					"placeholder": "напр. Оповещения продакшена",
+					"title": "Имя канала"
+				},
+				"pagerDuty": {
+					"description": "Ваш ключ интеграции PagerDuty для получения оповещений.",
+					"optionIntegrationKey": "Ключ интеграции",
+					"placeholder": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6",
+					"title": "Ключ интеграции"
+				},
+				"roomId": {
+					"optionRoomId": "ID комнаты",
+					"placeholder": "!abcdefg:matrix.org"
+				},
+				"type": {
+					"description": "Выберите тип канала уведомлений для создания.",
+					"optionType": "Тип",
+					"title": "Тип канала",
+					"value": {
+						"email": "Эл. почта",
+						"slack": "Slack",
+						"discord": "Discord",
+						"webhook": "Webhook",
+						"rocket_chat": "Rocket.Chat",
+						"mattermost": "Mattermost",
+						"pager_duty": "PagerDuty",
+						"matrix": "Matrix",
+						"teams": "Teams",
+						"telegram": "Telegram",
+						"pushover": "Pushover",
+						"signalgrid": "Signalgrid",
+						"twilio": "Twilio",
+						"ntfy": "ntfy"
+					}
+				},
+				"telegram": {
+					"title": "Настройка Telegram",
+					"description": "Чтобы включить уведомления Telegram, создайте бота Telegram с помощью BotFather, официального бота для создания и управления ботами Telegram. Затем получите токен API и идентификатор чата и запишите их здесь.",
+					"optionBotToken": "Токен бота",
+					"placeholderBotToken": "123456789:ABCdefGhIJKlmNoPQRsTUVwxyZ",
+					"optionChatId": "ID чата",
+					"placeholderChatId": "-1001234567890",
+					"optionThreadId": "ID темы (необязательно)",
+					"placeholderThreadId": "42"
+				},
+				"pushover": {
+					"title": "Настройка Pushover",
+					"description": "Введите токен приложения и ключ пользователя Pushover.",
+					"optionAppToken": "Токен приложения",
+					"placeholderAppToken": "Введите токен приложения",
+					"optionUserKey": "Ключ пользователя",
+					"placeholderUserKey": "Введите ключ пользователя"
+				},
+				"signalgrid": {
+					"title": "Настройка Signalgrid",
+					"description": "Настройте Signalgrid для получения push-уведомлений на Ваших устройствах.",
+					"optionClientKey": "Клиентский ключ",
+					"placeholderClientKey": "Ваш клиентский ключ Signalgrid",
+					"optionChannel": "Канал",
+					"placeholderChannel": "Ваш канал Signalgrid"
+				},
+				"twilio": {
+					"title": "Настройка Twilio",
+					"description": "Введите учётные данные аккаунта Twilio для отправки SMS.",
+					"optionAccountSid": "SID аккаунта",
+					"placeholderAccountSid": "Введите SID аккаунта",
+					"optionAuthToken": "Токен аутентификации",
+					"placeholderAuthToken": "Введите токен аутентификации",
+					"optionFromNumber": "Номер отправителя",
+					"placeholderFromNumber": "+1234567890",
+					"optionToNumber": "Номер получателя",
+					"placeholderToNumber": "+1234567890"
+				},
+				"ntfy": {
+					"title": "Настройка ntfy",
+					"description": "Настройте сервер ntfy и тему для push-уведомлений.",
+					"optionServerUrl": "URL сервера",
+					"placeholderServerUrl": "https://ntfy.sh",
+					"optionTopic": "Тема",
+					"placeholderTopic": "checkmate-alerts"
+				}
+			},
+			"table": {
+				"headers": {
+					"destination": "Назначение"
+				}
+			},
+			"header": {
+				"title": "Уведомления",
+				"description": "Подключите Slack, Discord, email, вебхуки и другое, чтобы нужные люди узнавали об инцидентах сразу же."
+			}
+		},
+		"pageSpeed": {
+			"charts": {
+				"common": {
+					"cls": "Cumulative Layout Shift (CLS)",
+					"fcp": "First Contentful Paint (FCP)",
+					"lcp": "Largest Contentful Paint (LCP)",
+					"si": "Speed Index (SI)",
+					"tbt": "Total Blocking Time (TBT)"
+				},
+				"legend": {
+					"title": "Отчёт PageSpeed",
+					"weight": "Вес"
+				},
+				"pie": {
+					"title": "Отчёт о производительности"
+				}
+			},
+			"table": {
+				"headers": {
+					"pageSpeedScore": "Оценка PageSpeed"
+				}
+			},
+			"fallback": {
+				"actionButton": "Создать монитор!",
+				"title": "Пока нет мониторов PageSpeed",
+				"description": "Отслеживайте Core Web Vitals и оценки Lighthouse во времени, чтобы заметить регрессии раньше пользователей."
+			},
+			"header": {
+				"title": "Мониторы PageSpeed",
+				"description": "Отслеживайте Core Web Vitals и оценки Lighthouse во времени, чтобы заметить регрессии раньше пользователей."
+			},
+			"strategy": {
+				"desktop": "Десктоп",
+				"mobile": "Мобильный"
+			}
+		},
+		"settings": {
+			"tabs": {
+				"general": "Общие",
+				"monitoring": "Мониторинг",
+				"email": "Электронная почта",
+				"integrations": "Интеграции",
+				"tags": "Теги",
+				"groups": "Группы",
+				"proxies": "Прокси",
+				"apiKeys": "Ключи API",
+				"data": "Данные",
+				"connect": "Checkmate Connect"
+			},
+			"form": {
+				"timezone": {
+					"title": "Дата и время",
+					"description": "Выберите часовой пояс и формат часов для отображения дат и времени во всём приложении.",
+					"option": {
+						"timezone": {
+							"label": "Часовой пояс отображения",
+							"browserDefault": "По умолчанию в браузере ({{timezone}})"
+						},
+						"timeFormat": {
+							"label": "Формат времени",
+							"24h": "24-часовой",
+							"12h": "12-часовой"
+						}
+					}
+				},
+				"ui": {
+					"title": "Внешний вид",
+					"description": "Переключайтесь между светлой и тёмной темой, меняйте язык или настраивайте тип отображения графиков.",
+					"option": {
+						"theme": {
+							"label": "Режим темы",
+							"light": "Светлая",
+							"dark": "Тёмная"
+						},
+						"language": {
+							"label": "Язык"
+						},
+						"chartType": {
+							"label": "Тип графика",
+							"histogram": "Гистограмма",
+							"heatmap": "Тепловая карта"
+						}
+					}
+				},
+				"globalProxy": {
+					"title": "Глобальный прокси",
+					"description": "Направлять проверки мониторинга через прокси по умолчанию. Применяется ко всем HTTP-мониторам с настройкой прокси «По умолчанию»; мониторы с настройкой «Никогда не использовать прокси» или со своим прокси не затрагиваются.",
+					"option": {
+						"enabled": {
+							"label": "Использовать глобальный прокси"
+						},
+						"proxy": {
+							"label": "Выберите глобальный прокси"
+						},
+						"empty": {
+							"text": "Прокси пока не настроены.",
+							"link": "Сначала создайте прокси"
+						}
+					}
+				},
+				"pagespeed": {
+					"title": "Ключ API Google PageSpeed",
+					"description": "Введите ключ API Google PageSpeed для включения мониторинга Google PageSpeed.",
+					"option": {
+						"apiKey": {
+							"label": "Ключ API PageSpeed",
+							"placeholder": "Введите Ваш ключ API Google PageSpeed"
+						}
+					}
+				},
+				"url": {
+					"title": "IP/URL монитора на странице статуса",
+					"description": "Отображать IP-адрес или URL монитора на публичной странице статуса. Если отключено, будет показано только имя монитора для защиты конфиденциальной информации.",
+					"option": {
+						"showURL": {
+							"label": "Отображать IP/URL на странице статуса"
+						}
+					}
+				},
+				"stats": {
+					"title": "История мониторинга",
+					"description": "Очистить всю историю мониторинга и статистику Вашей команды. Это действие необратимо.",
+					"option": {
+						"clear": {
+							"label": "Очистить всю статистику. Это действие необратимо."
+						}
+					},
+					"dialog": {
+						"title": "Очистить всю историю мониторинга?",
+						"description": "Это действие нельзя отменить"
+					}
+				},
+				"retention": {
+					"title": "Хранение данных",
+					"description": "Хранение проверок определяет, как долго хранятся отдельные проверки для недавних графиков, списка проверок и страниц статуса. Долгосрочная история определяет, как долго хранятся среднесуточные значения для графиков за неделю, месяц, год и всё время.",
+					"option": {
+						"days": {
+							"label": "Хранение проверок (дни)",
+							"unlimited": "Без ограничений"
+						},
+						"summaryDays": {
+							"label": "Долгосрочная история (дни)",
+							"validation": {
+								"belowChecks": "Долгосрочная история не может быть короче срока хранения проверок"
+							}
+						}
+					}
+				},
+				"thresholds": {
+					"title": "Глобальные пороги",
+					"description": "Задайте глобальные пороги CPU, памяти, дисков и температуры для мониторинга инфраструктуры. Они применяются ко всем мониторам оборудования, если не переопределены.",
+					"option": {
+						"cpu": {
+							"label": "Порог CPU (%)",
+							"placeholder": "1 - 100"
+						},
+						"memory": {
+							"label": "Порог памяти (%)",
+							"placeholder": "1 - 100"
+						},
+						"disk": {
+							"label": "Порог диска (%)",
+							"placeholder": "1 - 100"
+						},
+						"temperature": {
+							"label": "Порог температуры (°C)",
+							"placeholder": "1 - 150"
+						}
+					}
+				},
+				"email": {
+					"title": "Настройки эл. почты",
+					"description": "Настройте параметры эл. почты для Вашей системы. Используется для отправки уведомлений и оповещений.",
+					"descriptionTransport": "Это создает SMTP-транспорт для NodeMailer.",
+					"descriptionTransportLink": "Смотрите спецификации здесь",
+					"option": {
+						"host": {
+							"label": "Хост эл. почты — имя хоста или IP-адрес для подключения",
+							"placeholder": "smtp.gmail.com"
+						},
+						"port": {
+							"label": "Порт эл. почты — порт для подключения",
+							"placeholder": "587"
+						},
+						"address": {
+							"label": "Адрес эл. почты — используется для аутентификации",
+							"placeholder": "you@example.com"
+						},
+						"user": {
+							"label": "Пользователь эл. почты — имя пользователя для аутентификации, если указано, заменяет адрес",
+							"placeholder": "Оставьте пустым, если не требуется"
+						},
+						"password": {
+							"label": "Пароль эл. почты — пароль для аутентификации",
+							"placeholder": "Введите пароль"
+						},
+						"tlsServername": {
+							"label": "Имя TLS-сервера — необязательное имя хоста для проверки TLS, когда хост является IP",
+							"placeholder": "example.com"
+						},
+						"connectionHost": {
+							"label": "Хост подключения — имя хоста для приветствия HELO/EHLO",
+							"placeholder": "localhost"
+						},
+						"secure": {
+							"label": "Использовать SSL (рекомендуется): шифрование подключения с помощью SSL/TLS"
+						},
+						"pool": {
+							"label": "Включить пул соединений: повторное использование соединений для повышения производительности"
+						},
+						"ignoreTLS": {
+							"label": "Отключить STARTTLS: не использовать TLS, даже если сервер его поддерживает"
+						},
+						"requireTLS": {
+							"label": "Принудительный STARTTLS: требовать обновление до TLS, ошибка если не поддерживается"
+						},
+						"rejectUnauthorized": {
+							"label": "Отклонять недействительные сертификаты: отклонять соединения с самоподписанными или ненадёжными сертификатами"
+						},
+						"displayName": {
+							"label": "Имя отправителя (необязательно) - Понятное имя в поле От",
+							"placeholder": "Уведомления Checkmate"
+						}
+					}
+				},
+				"egress": {
+					"title": "Самопроверка исходящего подключения",
+					"description": "Периодически проверяет набор контрольных узлов с этого экземпляра. Пока ни один из них недоступен, исходящее подключение считается нарушенным, а сбои мониторов не регистрируются как инциденты.",
+					"option": {
+						"enabled": {
+							"label": "Включить самопроверку исходящего подключения"
+						},
+						"targets": {
+							"label": "Контрольные узлы",
+							"placeholder": "https://example.com\ndns.google:53\n1.1.1.1",
+							"helper": "По одному в строке, не более {{max}}. Оставьте пустым, чтобы использовать значения по умолчанию (https://www.google.com/generate_204, https://www.cloudflare.com/cdn-cgi/trace). Отдельный хост или IP проверяется пингом (ICMP), host:port открывает TCP-соединение, а URL http:// или https:// запрашивается по HTTP.",
+							"validation": {
+								"max": "Не более {{max}} узлов",
+								"length": "Каждый узел должен содержать не более {{max}} символов",
+								"invalid": "«{{target}}» не является именем хоста, IP-адресом, host:port или URL http(s)"
+							}
+						}
+					}
+				},
+				"demoMonitors": {
+					"title": "Демо-мониторы",
+					"description": "Добавить примеры мониторов для демонстрации."
+				},
+				"removeMonitors": {
+					"title": "Сброс системы",
+					"description": "Удалить все мониторы из вашей системы.",
+					"dialog": {
+						"title": "Удалить все мониторы?",
+						"description": "Это действие нельзя отменить.",
+						"paragraph": "Также будут удалены вся история проверок, инциденты, запланированные окна обслуживания и страницы состояния, использовавшие эти мониторы. Сначала экспортируйте мониторы, если хотите сохранить резервную копию их данных."
+					}
+				},
+				"exportMonitors": {
+					"title": "Экспорт мониторов"
+				},
+				"importExportMonitors": {
+					"title": "Импорт / Экспорт мониторов",
+					"description": "Импортируйте или экспортируйте данные мониторов в формате JSON для резервного копирования или переноса.",
+					"backupNotice": "Этот файл JSON содержит только Ваши мониторы, поэтому это не полная резервная копия. Чтобы создать резервную копию или восстановить данные Checkmate, используйте Checkmate Connect.",
+					"connectTabLink": "Открыть вкладку Checkmate Connect",
+					"connectSiteLink": "Перейти на сайт Checkmate Connect"
+				},
+				"connect": {
+					"superadminOnly": "Только суперадминистратор может зарегистрировать этот сервер, изменить удалённый доступ, запускать или восстанавливать резервные копии, а также отменить его регистрацию. Если Ваша роль недавно изменилась, выйдите и войдите снова.",
+					"clickToConfirm": "Нажмите ещё раз для подтверждения",
+					"status": {
+						"title": "Статус",
+						"description": "Состояние подключения этой установки.",
+						"enrolled": "Зарегистрировано",
+						"notEnrolled": "Не зарегистрировано",
+						"connected": "Туннель подключён",
+						"disconnected": "Туннель отключён",
+						"connecting": "Туннель подключается",
+						"remoteAccessOff": "Удалённый доступ выключен",
+						"agentId": "ID агента",
+						"lastConnected": "Последнее подключение",
+						"siteLink": "Открыть {{site}}"
+					},
+					"getStarted": {
+						"title": "Начало работы",
+						"description": "Checkmate Connect позволяет подключаться к этой установке откуда угодно и хранит её зашифрованные резервные копии в облаке.",
+						"steps": {
+							"account": {
+								"title": "Создайте аккаунт Connect",
+								"body": "Зарегистрируйтесь на {{site}} с помощью адреса электронной почты и пароля."
+							},
+							"server": {
+								"title": "Добавьте сервер",
+								"body": "Укажите его имя на панели Connect, чтобы получить блок учётных данных. Он показывается только один раз, поэтому сразу скопируйте его."
+							},
+							"paste": {
+								"title": "Вставьте его сюда",
+								"body": "Вставьте блок учётных данных в поле ниже и нажмите «Зарегистрировать»."
+							},
+							"remoteAccess": {
+								"title": "Включите удалённый доступ",
+								"body": "Ваш адрес Connect заработает, как только туннель подключится."
+							}
+						},
+						"button": "Перейти на {{site}}"
+					},
+					"enroll": {
+						"title": "Зарегистрировать установку",
+						"description": "Вставьте блок учётных данных из панели Checkmate Connect. Учётные данные хранятся в зашифрованном виде в базе данных этой установки и покидают её только для аутентификации в Checkmate Connect.",
+						"button": "Зарегистрировать"
+					},
+					"remoteAccess": {
+						"title": "Удалённый доступ",
+						"description": "Держит открытым исходящий туннель, чтобы Вы могли подключаться к этой установке по своему адресу Connect. Входящие порты не открываются."
+					},
+					"tooltips": {
+						"enroll": "Подключить этот сервер к Вашему аккаунту",
+						"unenroll": "Отключить этот сервер от Connect",
+						"generateKey": "Создать ключ, открывающий Ваши резервные копии",
+						"lostKey": "Начать заново с новым ключом",
+						"runFull": "Создать копию всей базы данных сейчас",
+						"runConfig": "Копия всего, кроме истории проверок",
+						"importKey": "Использовать ключ с исходного сервера",
+						"useKey": "Проверить этот ключ на резервных копиях",
+						"replaceKey": "Перейти на другой ключ восстановления",
+						"restore": "Заменить данные этого сервера этой резервной копией"
+					},
+					"backup": {
+						"title": "Облачные резервные копии",
+						"description": "Зашифрованные резервные копии базы данных этой установки, загружаемые в Checkmate Connect. Данные шифруются здесь до загрузки; в облаке хранятся только зашифрованные данные.",
+						"needsKey": "Настройте ключ восстановления ниже, чтобы начать резервное копирование.",
+						"generateKey": "Создать ключ восстановления",
+						"existingBackups": "У этого аккаунта уже есть облачные резервные копии. Введите ключ восстановления с исходного сервера, чтобы восстановить их.",
+						"lostKey": "Ключ утерян",
+						"lostKeyWarning": "Существующие облачные резервные копии невозможно восстановить без исходного ключа. Они хранятся 30 дней после первой резервной копии с новым ключом, поэтому Вы сможете вернуться к исходному ключу, если найдёте его.",
+						"importKey": "У меня уже есть ключ восстановления",
+						"importKeyHelp": "Вставьте 64-символьный ключ с исходного сервера. Перед сохранением ключа Checkmate расшифровывает одну из Ваших облачных резервных копий, чтобы проверить его.",
+						"replaceKey": "Использовать другой ключ восстановления",
+						"replaceKeyHelp": "Вставьте 64-символьный ключ, который хотите использовать вместо текущего. Checkmate расшифровывает Ваши облачные резервные копии для проверки ключа и сохраняет текущий ключ, если ни одна из них не открывается.",
+						"replaceKeyWarning": "После переключения резервные копии, созданные с текущим ключом, нельзя будет восстановить.",
+						"importKeyConfirm": "Использовать этот ключ",
+						"verifyOutcome": {
+							"ok": "Ключ восстановления сохранён",
+							"wrong-key": "Этот ключ не расшифровывает Ваши облачные резервные копии",
+							"no-backups": "Нет облачных резервных копий для проверки этого ключа",
+							"failed": "Не удалось проверить ключ: {{error}}"
+						},
+						"keyTitle": "Ключ восстановления",
+						"keyWarning": "Храните этот ключ в надёжном месте отдельно от этого сервера. Он показывается только один раз. Если Вы его потеряете, облачные резервные копии нельзя будет восстановить, и никто не сможет восстановить ключ за Вас.",
+						"keyCopy": "Копировать ключ",
+						"keyLabel": "Ваш ключ восстановления",
+						"keyContinue": "Ключ сохранён",
+						"keyDone": "Ключ сохранён в надёжном месте",
+						"keyShowAgain": "Показать ключ ещё раз",
+						"keyVerifyHelp": "Откройте место, где Вы сохранили ключ, и вставьте его сюда, чтобы подтвердить, что у Вас есть рабочая копия.",
+						"keyPlaceholder": "Ключ восстановления",
+						"keyAcknowledge": "Я понимаю, что при потере этого ключа не смогу восстановить облачные резервные копии.",
+						"keyMismatch": "Это не совпадает с Вашим ключом восстановления. Покажите ключ ещё раз и сохраните новую копию.",
+						"keyAckRequired": "Отметьте флажок, чтобы подтвердить, что Вы понимаете.",
+						"toolsMissing": "Для облачных резервных копий нужны mongodump и mongorestore, которые не найдены на этом сервере.",
+						"toolsMac": "В macOS выполните: brew install mongodb/brew/mongodb-database-tools",
+						"toolsLink": "Скачать MongoDB Database Tools для Linux",
+						"toolsPath": "Если они установлены в другом месте, задайте CONNECT_MONGODUMP_BIN и CONNECT_MONGORESTORE_BIN. Это сообщение исчезнет в течение минуты после обнаружения инструментов.",
+						"runFull": "Создать копию сейчас",
+						"runConfig": "Копия только конфигурации",
+						"kind": {
+							"full": "Вся база данных",
+							"config": "Только конфигурация"
+						},
+						"progress": {
+							"idle": "Ожидание",
+							"finished": {
+								"backup": {
+									"ok": "Резервное копирование завершено",
+									"failed": "Ошибка резервного копирования"
+								},
+								"restore": {
+									"ok": "Восстановление завершено",
+									"failed": "Ошибка восстановления"
+								},
+								"verify": {
+									"ok": "Ключ восстановления сохранён",
+									"failed": "Ошибка проверки ключа"
+								}
+							},
+							"queued": {
+								"backup": "Задание резервного копирования поставлено в очередь",
+								"restore": "Задание восстановления поставлено в очередь"
+							},
+							"checking": "Проверка ключа…",
+							"restore": {
+								"downloading": "Шаг 1 из 3: загрузка резервной копии",
+								"decrypting": "Шаг 2 из 3: расшифровка резервной копии",
+								"restoring": "Шаг 3 из 3: восстановление базы данных"
+							},
+							"verify": {
+								"downloading": "Проверка ключа: загрузка резервной копии {{attempt}}/{{attempts}}",
+								"decrypting": "Проверка ключа: расшифровка резервной копии {{attempt}}/{{attempts}}"
+							},
+							"backup": {
+								"dumping": "Шаг 1 из 3: чтение и шифрование базы данных",
+								"uploading": "Шаг 2 из 3: отправка зашифрованной резервной копии",
+								"saving": "Шаг 3 из 3: сохранение резервной копии в Вашем аккаунте"
+							}
+						},
+						"progressWithPercent": "{{step}} ({{percent}}%)",
+						"progressWithSize": "{{step}} ({{size}})",
+						"lastBackupSucceeded": "Последняя резервная копия ({{date}}): успешно",
+						"lastBackupSucceededSize": "Последняя резервная копия ({{date}}): успешно · {{size}}",
+						"lastBackupFailed": "Последняя резервная копия ({{date}}): ошибка — {{error}}",
+						"lastRestoreSucceeded": "Последнее восстановление ({{date}}): успешно",
+						"lastRestoreFailed": "Последнее восстановление ({{date}}): ошибка — {{error}}",
+						"restore": {
+							"title": "Восстановить резервную копию",
+							"description": "Загружает выбранную резервную копию, проверяет и расшифровывает её на этом сервере, затем заменяет текущую базу данных.",
+							"empty": "Проверенных облачных резервных копий пока нет.",
+							"button": "Восстановить",
+							"confirmTitle": "Восстановить резервную копию ({{kind}}, дата: {{date}})?",
+							"confirmBody": "Это заменит текущую базу данных, и отменить это невозможно. Учётные записи пользователей тоже будут заменены, поэтому после этого войдите с учётной записью из резервной копии.",
+							"differentKey": "Другой ключ",
+							"expires": "Удаление после: {{date}}"
+						}
+					},
+					"schedule": {
+						"title": "Резервное копирование по расписанию",
+						"description": "Автоматически создавайте зашифрованную облачную резервную копию. Первая запускается сразу после включения, а плановая копия, срок которой наступает во время другого резервного копирования или восстановления, пропускается до следующего интервала.",
+						"interval": "Создавать копию каждые",
+						"kind": "Тип резервной копии"
+					},
+					"recoveryKey": {
+						"title": "Ключ восстановления",
+						"description": "Шифрует Ваши облачные резервные копии на этом сервере. Он никогда не покидает этот сервер, и без него резервные копии невозможно восстановить.",
+						"set": "На этом сервере задан ключ восстановления."
+					},
+					"unenroll": {
+						"title": "Отменить регистрацию",
+						"description": "Отключает эту установку от Checkmate Connect и удаляет локальные учётные данные. Локальный мониторинг не затрагивается.",
+						"button": "Отменить регистрацию"
+					}
+				},
+				"about": {
+					"title": "О программе",
+					"developedBy": "Разработано Bluewave Labs"
+				},
+				"validation": {
+					"errorMessage": "Пожалуйста, исправьте следующие ошибки валидации:"
+				},
+				"heartbeatKey": {
+					"title": "Ключ пинга heartbeat",
+					"description": "Ключ для пингов heartbeat-мониторов.",
+					"noKey": "Ключа пока нет. Создайте его, чтобы начать отправлять heartbeat-пинги.",
+					"keySet": "Ключ задан. Смените его, чтобы получить новый ключ для копирования.",
+					"generate": "Создать ключ",
+					"rotate": "Сменить ключ",
+					"rotateConfirmTitle": "Сменить ключ пинга heartbeat?",
+					"rotateConfirmBody": "Текущий ключ сразу перестанет работать. Нужно обновить все задания, которые пингуют heartbeat-мониторы этой команды.",
+					"keyLabel": "Ключ пинга",
+					"copyNow": "Скопируйте ключ сейчас. Больше он показан не будет."
+				}
+			},
+			"header": {
+				"title": "Настройки",
+				"description": "Настройте SMTP, интеграции, сроки хранения и общее поведение приложения."
+			}
+		},
+		"statusPages": {
+			"deleteSuccess": "Страница статуса успешно удалена",
+			"rangeSelectorAria": "Диапазон истории",
+			"range": {
+				"latest": "Последние",
+				"30d": "30 дней",
+				"60d": "60 дней",
+				"90d": "90 дней"
+			},
+			"fallback": {
+				"title": "Пока нет страниц состояния",
+				"actionButton": "Создать страницу статуса!",
+				"description": "Опубликуйте публичную страницу, показывающую клиентам и заинтересованным сторонам реальное время работы и историю инцидентов."
+			},
+			"monitorsList": {
+				"chartTypeHeatmap": "Тепловая карта",
+				"chartTypeHistogram": "Гистограмма",
+				"noData": "Нет доступных данных",
+				"infrastructure": {
+					"title": "Инфраструктура",
+					"cpu": "CPU",
+					"memory": "RAM",
+					"memoryText": "Память",
+					"disk": "Диск",
+					"usage": "Использование",
+					"used": "Использовано",
+					"total": "Всего"
+				},
+				"uptime": {
+					"title": "Аптайм",
+					"responseTime": "Время ответа"
+				},
+				"chart": {
+					"avg": "ср {{value}}",
+					"downTooltip": "Не работает",
+					"heatmapAria": "Тепловая карта времени отклика",
+					"dayAria": "{{date}}, аптайм {{uptime}}",
+					"dayUptime": "Аптайм: {{uptime}} (проверки: {{upChecks}}/{{totalChecks}})",
+					"dayAvgResponse": "Сред. ответ: {{value}}",
+					"max": "макс {{value}}"
+				},
+				"status": {
+					"breached": "Превышен порог",
+					"down": "Не работает",
+					"initializing": "Инициализация",
+					"maintenance": "Обслуживание",
+					"paused": "Приостановлено",
+					"up": "Работает"
+				},
+				"incidents": {
+					"modalTitle": "Инциденты: {{date}}",
+					"loading": "Загрузка...",
+					"noIncidents": "За этот день инцидентов не зафиксировано.",
+					"ongoing": "Продолжается",
+					"errorLoading": "Не удалось загрузить инциденты."
+				}
+			},
+			"statusBar": {
+				"allDown": "Все системы недоступны",
+				"allUp": "Все системы работают",
+				"degraded": "Некоторые системы испытывают проблемы",
+				"unknown": "Не удаётся определить статус системы",
+				"allBreached": "Все системы превысили пороговые значения",
+				"allMaintenance": "Все системы на техническом обслуживании",
+				"allPaused": "Все системы приостановлены",
+				"allInitializing": "Все системы инициализируются",
+				"breachedAndDown": "Некоторые системы превысили пороги и недоступны",
+				"breached": "Некоторые системы превысили пороги",
+				"maintenanceAndDown": "Некоторые системы недоступны во время техобслуживания",
+				"maintenance": "Некоторые системы на техобслуживании",
+				"partiallyPaused": "Некоторые системы приостановлены",
+				"initializing": "Некоторые системы инициализируются",
+				"noMonitors": "Мониторы не настроены",
+				"monitoringSummary": "Отслеживается {{count}} сервис · Обновление каждые 10 секунд",
+				"monitoringSummary_other": "Отслеживается {{count}} сервисов · Обновление каждые 10 секунд"
+			},
+			"table": {
+				"headers": {
+					"name": "Имя страницы статуса",
+					"url": "Публичный URL"
+				},
+				"published": "Опубликовано",
+				"unpublished": "Не опубликовано"
+			},
+			"title": "Страницы статуса",
+			"details": {
+				"empty": {
+					"title": "Здесь пока ничего нет",
+					"addMonitor": "Добавьте монитор, чтобы начать"
+				},
+				"notFound": {
+					"title": "Страница статуса не найдена",
+					"description": "Эта страница не существует или не опубликована."
+				}
+			},
+			"form": {
+				"access": {
+					"title": "Доступ",
+					"description": "Если Ваша страница статуса готова, Вы можете отметить её как опубликованную.",
+					"option": {
+						"published": {
+							"name": "Опубликовано и доступно публично"
+						}
+					}
+				},
+				"basicInfo": {
+					"title": "Основная информация",
+					"description": "Укажите название компании и субдомен, на который указывает Ваша страница статуса.",
+					"option": {
+						"name": {
+							"label": "Название компании",
+							"placeholder": "Acme Inc."
+						},
+						"url": {
+							"label": "Адрес Вашей страницы статуса",
+							"placeholder": "my-status-page"
+						},
+						"customDomain": {
+							"label": "Свой домен",
+							"placeholder": "status.example.com",
+							"helper": "Необязательно. Направьте DNS-запись на этот экземпляр Checkmate, чтобы страница статуса открывалась на Вашем собственном домене."
+						}
+					}
+				},
+				"monitors": {
+					"title": "Мониторы",
+					"description": "Выберите мониторы для отображения на Вашей странице статуса.",
+					"noMonitors": "Мониторы не выбраны",
+					"option": {
+						"monitors": {
+							"label": "Выберите мониторы",
+							"placeholder": "Поиск и выбор мониторов..."
+						}
+					}
+				},
+				"timezone": {
+					"title": "Часовой пояс",
+					"description": "Выберите часовой пояс для отображения Вашей страницы статуса.",
+					"option": {
+						"timezone": {
+							"label": "Часовой пояс",
+							"placeholder": "Выберите часовой пояс..."
+						}
+					}
+				},
+				"appearance": {
+					"title": "Внешний вид",
+					"description": "Определите внешний вид Вашей публичной страницы статуса.",
+					"option": {
+						"logo": {
+							"label": "Логотип"
+						},
+						"color": {
+							"label": "Цвет бренда"
+						}
+					}
+				},
+				"features": {
+					"title": "Функции",
+					"description": "Настройте, какая информация отображается на Вашей странице статуса.",
+					"option": {
+						"showCharts": {
+							"label": "Показывать графики времени ответа"
+						},
+						"showUptimePercentage": {
+							"label": "Показывать процент аптайма"
+						},
+						"showAdminLoginLink": {
+							"label": "Показывать ссылку входа администратора"
+						},
+						"showInfrastructure": {
+							"label": "Показывать метрики инфраструктуры"
+						}
+					}
+				},
+				"theme": {
+					"description": "Выберите визуальный стиль для вашей публичной страницы состояния.",
+					"label": "Тема",
+					"options": {
+						"bold": {
+							"description": "Крупная типографика и уверенные отступы. Отлично подходит для брендовых страниц.",
+							"name": "Жирный"
+						},
+						"editorial": {
+							"description": "Заголовки с засечками и тонкие разделители. Отличительный и спокойный.",
+							"name": "Редакционный"
+						},
+						"minimal": {
+							"name": "Минималистичный",
+							"description": "Плоский, сфокусированный и компактный — только самое необходимое."
+						},
+						"modern": {
+							"description": "Уровень SaaS с пульсирующей точкой состояния и плавно исчезающими карточками.",
+							"name": "Современный"
+						},
+						"refined": {
+							"description": "Чистый, профессиональный, близкий к классическому виду Checkmate.",
+							"name": "Утонченный"
+						}
+					},
+					"title": "Тема страницы"
+				},
+				"themeMode": {
+					"auto": "Авто (по устройству посетителя)",
+					"dark": "Только темная",
+					"label": "Режим темы",
+					"light": "Только светлая"
+				},
+				"customCSS": {
+					"title": "Пользовательский CSS",
+					"description": "Добавьте свой CSS, чтобы точно настроить внешний вид публичной страницы статуса.",
+					"option": {
+						"customCSS": {
+							"label": "Пользовательский CSS",
+							"placeholder": "footer { display: none; }"
+						}
+					}
+				}
+			},
+			"header": {
+				"title": "Страницы состояния",
+				"description": "Публикуйте публичные страницы со временем работы и историей инцидентов для клиентов и заинтересованных сторон."
+			},
+			"preview": {
+				"title": "Предпросмотр страницы статуса"
+			},
+			"editorial": {
+				"allUp": "Все системы работают в нормальном режиме.",
+				"reportTitle": "Отчет о сервисе"
+			},
+			"footer": {
+				"poweredBy": "Работает на"
+			}
+		},
+		"uptime": {
+			"filters": {
+				"search": {
+					"placeholder": "Поиск мониторов..."
+				},
+				"activeTags": "Активные теги"
+			},
+			"table": {
+				"headers": {
+					"responseTime": "Время ответа",
+					"uptime": "Аптайм %"
+				}
+			},
+			"fallback": {
+				"actionButton": "Создать монитор!",
+				"title": "Пока нет мониторов работоспособности",
+				"description": "Наблюдайте за HTTP-конечными точками, пингами, контейнерами и портами — получайте уведомления в момент отказа."
+			},
+			"header": {
+				"title": "Мониторы работоспособности",
+				"description": "Наблюдайте за HTTP-конечными точками, пингами, контейнерами и портами — получайте уведомления в момент отказа."
+			},
+			"details": {
+				"heartbeat": {
+					"title": "URL heartbeat",
+					"description": "Пусть задача обращается к этому URL при каждом запуске. Если в течение окна оповещения запрос не поступит, монитор станет недоступным.",
+					"pingUrl": "URL для пинга",
+					"examplesTitle": "Способы отправить пинг",
+					"examplesDescription": "Выберите подходящий для вашего задания. Каждый пример — готовая команда, поэтому нужен только один.",
+					"examples": {
+						"post": "Пинг при успехе",
+						"cron": "Пинг после успешного выполнения cron-задачи",
+						"exitCode": "Сообщить код завершения задачи (0 — доступен, любое другое значение — недоступен)",
+						"fail": "Сообщить о сбое",
+						"duration": "Сообщить код выхода и длительность задания"
+					},
+					"options": {
+						"title": "Как составить URL для пинга",
+						"description": "Добавьте любой из этих вариантов в конец URL для пинга:",
+						"fail": "записывает сбой",
+						"exitCode": "записывает код выхода: 0 — работает, любое другое значение — не работает",
+						"duration": "записывает длительность задания в миллисекундах",
+						"msg": "прикрепляет сообщение к проверке",
+						"combine": "Используйте /fail или код выхода, но не оба сразу. Параметры запроса работают с любым URL и объединяются через &, например /1?duration=5000&msg=disk%20full."
+					},
+					"keyHint": "Замените <pingKey> ключом пинга вашей команды.",
+					"keyLink": "Управление: Настройки → Мониторинг"
+				}
+			}
+		},
+		"docker": {
+			"table": {
+				"headers": {
+					"host": "Хост",
+					"containers": "Контейнеры"
+				},
+				"containersRunning": "{{running}} из {{total}} работают"
+			},
+			"header": {
+				"title": "Мониторы Docker",
+				"description": "Отслеживайте свои хосты Docker и каждый запущенный на них контейнер."
+			},
+			"fallback": {
+				"title": "Мониторов Docker ещё нет",
+				"description": "Добавьте хост Docker, чтобы отслеживать его контейнеры.",
+				"actionButton": "Создать монитор"
+			},
+			"container": {
+				"header": {
+					"title": "Сведения о контейнере",
+					"description": "Состояние, использование ресурсов и журналы этого контейнера."
+				},
+				"tabs": {
+					"overview": "Обзор",
+					"logs": "Журналы"
+				},
+				"logs": {
+					"recentLines": "{{count}} последних строк",
+					"loading": "Загрузка...",
+					"updatedSecondsAgo": "Обновлено {{count}} с назад",
+					"updatedMinutesAgo": "Обновлено {{count}} мин назад",
+					"skipped": "Некоторые записи журнала пропущены",
+					"loadOlder": "Загрузить более старые журналы",
+					"loadingOlder": "Загрузка...",
+					"noOlder": "Начало сохранённых журналов",
+					"loadError": "Не удалось загрузить журналы",
+					"loadOlderError": "Не удалось загрузить более старые журналы",
+					"empty": {
+						"title": "Журналы пока не собраны",
+						"description": "Строки появятся здесь после следующей проверки. Сохраняется только вывод, записанный после включения сбора."
+					},
+					"disabled": {
+						"title": "Сбор журналов для этого хоста отключён",
+						"description": "Включите журналы контейнеров в настройках монитора, чтобы начать сбор.",
+						"action": "Настроить монитор"
+					},
+					"forbidden": {
+						"title": "У вас нет доступа к журналам контейнеров",
+						"description": "Журналы могут просматривать только администраторы. Если вам нужен доступ, обратитесь к администратору."
+					}
+				}
+			},
+			"host": {
+				"statBoxes": {
+					"containers": "Контейнеры",
+					"running": "Работают",
+					"stopped": "Остановлены",
+					"unhealthy": "Неисправны"
+				},
+				"table": {
+					"headers": {
+						"container": "Контейнеры",
+						"cpu": "CPU",
+						"memory": "Память"
+					}
+				}
+			}
+		},
+		"dashboard": {
+			"noData": "Сейчас данных нет.",
+			"monitorStatus": {
+				"ofUp": "из {{total}} работают"
+			},
+			"cards": {
+				"monitorStatus": "Состояние мониторов",
+				"currentlyDown": "Сейчас недоступны",
+				"uptime": "Доступность мониторов",
+				"monitorsByType": "Мониторы по типу",
+				"diagnostic": "Диагностика Checkmate",
+				"queue": "Очередь"
+			},
+			"uptimeCard": {
+				"toggleSortOrder": "Изменить порядок сортировки"
+			},
+			"currentlyDown": {
+				"empty": "Сейчас недоступных мониторов нет."
+			},
+			"diagnostic": {
+				"version": "Версия",
+				"updateAvailable": "Доступна версия {{version}}",
+				"heapUsage": "Использование кучи",
+				"cpuUsage": "Загрузка CPU",
+				"eventLoopDelay": "Задержка цикла событий",
+				"dbSize": "Размер базы данных",
+				"dbOperations": "Операции с базой данных",
+				"dbOperationsSummary": "{{reads}} чтений/с · {{writes}} записей/с"
+			},
+			"queue": {
+				"jobs": "Задания",
+				"activeJobs": "Активные задания",
+				"failingJobs": "Сбойные задания",
+				"workers": "Воркеры",
+				"overdueChecks": "Просроченные проверки"
+			},
+			"header": {
+				"title": "Панель",
+				"description": "Все типы мониторов в одном месте, чтобы сразу видеть, что требует внимания."
+			},
+			"editCards": "Изменить карточки",
+			"editCardsModal": {
+				"title": "Карточки панели",
+				"description": "Выберите карточки для отображения на панели.",
+				"groups": {
+					"uptime": "Доступность"
+				},
+				"done": "Готово"
+			},
+			"arrange": {
+				"start": "Упорядочить",
+				"done": "Готово",
+				"reset": "Сбросить порядок",
+				"handle": "Перетащите, чтобы переместить {{card}}"
+			}
+		}
+	}
 }

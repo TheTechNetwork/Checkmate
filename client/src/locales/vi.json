@@ -1,0 +1,2658 @@
+{
+	"common": {
+		"auth": {
+			"roles": {
+				"admin": "Quản trị viên",
+				"demo": "Demo",
+				"superadmin": "Quản trị viên cấp cao",
+				"user": "Người dùng"
+			}
+		},
+		"alerts": {
+			"pageSpeedApiKey": {
+				"content": "Cảnh báo: Bạn chưa thêm khóa API Google PageSpeed. Truy cập <settingsLink>Cài đặt</settingsLink> để thêm. Nếu không có khóa này, trình giám sát PageSpeed sẽ không hoạt động."
+			}
+		},
+		"appName": "Checkmate",
+		"breadcrumbs": {
+			"details": "Chi tiết",
+			"home": "Trang chủ"
+		},
+		"buttons": {
+			"addMember": "Thêm thành viên",
+			"cancel": "Hủy",
+			"close": "Đóng",
+			"configure": "Cấu hình",
+			"confirm": "Xác nhận",
+			"create": "Tạo",
+			"delete": "Xóa",
+			"generateToken": "Tạo token",
+			"incidents": "Sự cố",
+			"inviteMember": "Mời thành viên",
+			"pause": "Tạm dừng",
+			"resume": "Tiếp tục",
+			"save": "Lưu",
+			"next": "Tiếp",
+			"back": "Quay lại",
+			"sendInvite": "Gửi lời mời",
+			"test": "Kiểm tra",
+			"testNotifications": "Kiểm tra thông báo",
+			"toggleTheme": "Chuyển sáng / tối",
+			"flushQueue": "Xóa hàng đợi",
+			"notFound": "Về bảng điều khiển chính",
+			"resetPassword": "Đặt lại mật khẩu",
+			"clear": "Xóa",
+			"addDemo": "Thêm trình giám sát mẫu",
+			"removeMonitors": "Xóa trình giám sát",
+			"sendTestEmail": "Gửi email kiểm tra",
+			"exportToJSON": "Xuất ra JSON",
+			"importFromJSON": "Nhập từ JSON",
+			"clearFilters": "Xóa bộ lọc",
+			"removeUser": "Xóa người dùng",
+			"removeItem": "Xóa {{item}}"
+		},
+		"charts": {
+			"labels": {
+				"averageResponseTime": "Thời gian phản hồi trung bình",
+				"checkCount": "Lượt kiểm tra",
+				"cpuUsage": "Sử dụng CPU",
+				"downtime": "Thời gian ngừng hoạt động",
+				"high": "Cao",
+				"low": "Thấp",
+				"memoryUsage": "Sử dụng bộ nhớ",
+				"responseTime": "Thời gian phản hồi",
+				"timingPhases": "Các giai đoạn thời gian",
+				"totalResponseTime": "Tổng thời gian phản hồi",
+				"uptime": "Thời gian hoạt động"
+			},
+			"histogram": {
+				"avg": "TB: {{value}}",
+				"max": "Tối đa: {{value}}",
+				"responseTime": "Thời gian phản hồi: {{value}}",
+				"total": "Tổng: {{value}}",
+				"avgCpuUsage": "Sử dụng CPU trung bình: {{value}}",
+				"avgMemoryUsage": "Sử dụng bộ nhớ trung bình: {{value}}"
+			},
+			"phases": {
+				"dns": "DNS",
+				"tcp": "TCP",
+				"tls": "TLS",
+				"request": "Yêu cầu",
+				"firstByte": "Byte đầu tiên",
+				"download": "Tải xuống"
+			}
+		},
+		"dialogs": {
+			"delete": {
+				"description": "Hành động này không thể hoàn tác.",
+				"title": "Bạn có chắc chắn muốn xóa không?"
+			}
+		},
+		"labels": {
+			"active": "Đang hoạt động",
+			"paused": "tạm dừng",
+			"na": "N/A",
+			"resolved": "Đã giải quyết",
+			"responseTime": "Thời gian phản hồi",
+			"state": "Trạng thái",
+			"uptime": "Thời gian hoạt động",
+			"health": "Sức khỏe",
+			"restarts": "Số lần khởi động lại",
+			"idle": "Không hoạt động",
+			"running": "Đang chạy"
+		},
+		"form": {
+			"autocomplete": {
+				"placeholder": "Nhập để tìm kiếm"
+			},
+			"role": {
+				"option": {
+					"role": {
+						"label": "Vai trò"
+					}
+				}
+			},
+			"name": {
+				"option": {
+					"firstName": {
+						"label": "Tên",
+						"placeholder": "Nhập tên của bạn"
+					},
+					"lastName": {
+						"label": "Họ",
+						"placeholder": "Nhập họ của bạn"
+					}
+				}
+			},
+			"email": {
+				"option": {
+					"email": {
+						"label": "Email",
+						"placeholder": "you@example.com"
+					}
+				}
+			}
+		},
+		"table": {
+			"empty": "Không có dữ liệu",
+			"headers": {
+				"actions": "Hành động",
+				"dateTime": "Ngày & giờ",
+				"message": "Tin nhắn",
+				"monitor": "Trình giám sát",
+				"monitorId": "ID trình giám sát",
+				"name": "Tên",
+				"status": "Trạng thái",
+				"type": "Loại",
+				"url": "Url",
+				"interval": "Khoảng thời gian",
+				"active": "Đang hoạt động",
+				"responseTime": "Thời gian phản hồi",
+				"tags": "Thẻ"
+			}
+		},
+		"statusCode": {
+			"down": "Ngừng hoạt động",
+			"networkError": {
+				"dns": "Không thể phân giải tên máy chủ (tra cứu DNS thất bại).",
+				"refused": "Máy chủ từ chối kết nối (cổng đã đóng hoặc dịch vụ không lắng nghe).",
+				"reset": "Kết nối đã được đặt lại trước khi nhận được phản hồi.",
+				"timeout": "Máy chủ không phản hồi kịp thời (yêu cầu hết thời gian chờ).",
+				"tls": "Bắt tay TLS hoặc SSL thất bại (vấn đề chứng chỉ hoặc mã hóa).",
+				"unknown": "Không nhận được phản hồi HTTP từ mục tiêu."
+			}
+		},
+		"copy": {
+			"copy": "Sao chép vào bộ nhớ tạm",
+			"copied": "Đã sao chép vào bộ nhớ tạm",
+			"copyFailed": "Không thể sao chép. Hãy chọn văn bản và sao chép thủ công."
+		},
+		"filters": {
+			"any": "Tất cả",
+			"state": "Trạng thái"
+		},
+		"fallback": {
+			"error": {
+				"title": "Đã xảy ra lỗi",
+				"description": "Vui lòng thử lại sau",
+				"action": "Tải lại"
+			}
+		},
+		"secret": {
+			"stored": "Đã lưu một giá trị.",
+			"replace": "Thay thế",
+			"remove": "Xóa",
+			"keep": "Giữ giá trị đã lưu",
+			"willBeRemoved": "Sẽ bị xóa khi bạn lưu.",
+			"undo": "Hoàn tác"
+		}
+	},
+	"components": {
+		"imageUpload": {
+			"clickToUpload": "Nhấn để tải lên",
+			"dragAndDrop": "hoặc kéo và thả",
+			"supportedFormats": "Định dạng hỗ trợ",
+			"maxSize": "Kích thước tối đa",
+			"orDragAndDrop": "hoặc kéo và thả",
+			"errors": {
+				"invalidFileSize": "Tệp quá lớn!",
+				"invalidFileFormat": "Định dạng tệp không được hỗ trợ!"
+			}
+		},
+		"multiSelect": {
+			"selectedCount_other": "Đã chọn {{count}}"
+		},
+		"headerStatusPageControls": {
+			"publicLink": "Liên kết công khai"
+		},
+		"headerTimeRange": {
+			"labels": {
+				"day": "Ngày",
+				"month": "Tháng",
+				"recent": "Gần đây",
+				"week": "Tuần",
+				"year": "Năm",
+				"all": "Tất cả"
+			},
+			"description": {
+				"recent": "Hiển thị thống kê trong 2 giờ qua.",
+				"day": "Hiển thị thống kê trong 24 giờ qua.",
+				"week": "Hiển thị thống kê trong 7 ngày qua.",
+				"month": "Hiển thị thống kê trong 30 ngày qua.",
+				"year": "Hiển thị thống kê trong 365 ngày qua.",
+				"all": "Hiển thị thống kê của toàn bộ thời gian."
+			},
+			"rangeExceedsRetention": "Lịch sử được lưu trong {{days}} ngày, vì vậy khoảng thời gian này hiển thị tối đa {{days}} ngày gần nhất.",
+			"retentionSettingsLink": "Thay đổi thời gian lưu"
+		},
+		"offlineBanner": {
+			"serverUnreachable": "Không thể kết nối đến máy chủ",
+			"retry": "Thử lại",
+			"retrying": "Đang thử lại...",
+			"reconnected": "Đã khôi phục kết nối"
+		},
+		"egressBanner": {
+			"degraded": "Checkmate không thể kết nối tới các mục tiêu kiểm tra độ tin cậy. Kết nối ra ngoài dường như bị gián đoạn từ {{time}}; lỗi của các monitor sẽ không được báo cáo thành sự cố cho đến khi kết nối được khôi phục.",
+			"degradedNoTime": "Checkmate không thể kết nối tới các mục tiêu kiểm tra độ tin cậy. Kết nối ra ngoài dường như bị gián đoạn; lỗi của các monitor sẽ không được báo cáo thành sự cố cho đến khi kết nối được khôi phục.",
+			"degradedWorkers": "{{degraded}}/{{total}} worker đã mất kết nối ra ngoài từ {{time}}. Lỗi monitor của chúng sẽ không được báo cáo thành sự cố cho đến khi kết nối được khôi phục.",
+			"degradedWorkersNoTime": "{{degraded}}/{{total}} worker đã mất kết nối ra ngoài. Lỗi monitor của chúng sẽ không được báo cáo thành sự cố cho đến khi kết nối được khôi phục."
+		},
+		"sidebar": {
+			"menu": {
+				"uptime": "Thời gian hoạt động",
+				"pagespeed": "Pagespeed",
+				"infrastructure": "Hạ tầng",
+				"docker": "Docker",
+				"notifications": "Thông báo",
+				"checks": "Kiểm tra",
+				"incidents": "Sự cố",
+				"statusPages": "Trang trạng thái",
+				"maintenance": "Bảo trì",
+				"logs": "Nhật ký",
+				"settings": "Cài đặt",
+				"groups": {
+					"monitoring": "Giám sát",
+					"alerting": "Cảnh báo",
+					"reporting": "Báo cáo",
+					"configuration": "Cấu hình"
+				},
+				"dashboard": "Bảng điều khiển"
+			},
+			"bottomMenu": {
+				"support": "Hỗ trợ",
+				"discussions": "Thảo luận",
+				"docs": "Tài liệu",
+				"changelog": "Nhật ký thay đổi"
+			},
+			"accountMenu": {
+				"profile": "Hồ sơ",
+				"password": "Mật khẩu",
+				"team": "Nhóm"
+			},
+			"starPrompt": {
+				"title": "Gắn sao Checkmate",
+				"description": "Xem các bản phát hành mới nhất và giúp phát triển cộng đồng trên GitHub"
+			},
+			"authFooter": {
+				"navControls": "Điều khiển",
+				"logOut": "Đăng xuất",
+				"roles": {
+					"superAdmin": "Quản trị viên cấp cao",
+					"admin": "Quản trị viên",
+					"user": "Người dùng",
+					"demoUser": "Người dùng demo"
+				}
+			},
+			"toggle": {
+				"collapse": "Thu gọn thanh bên",
+				"expand": "Mở rộng thanh bên"
+			},
+			"cards": {
+				"forExample": "Ví dụ",
+				"readDocs": "Đọc tài liệu",
+				"dashboard": {
+					"description": "Trang chủ của bạn. Các thẻ hiển thị trạng thái monitor, monitor nào đang ngừng hoạt động và thời gian hoạt động của các monitor.",
+					"examples": {
+						"first": "Mở trang này đầu tiên mỗi sáng để xem có gì đang ngừng hoạt động không.",
+						"second": "Kéo các thẻ theo thứ tự bạn muốn và ẩn những thẻ không cần."
+					}
+				},
+				"uptime": {
+					"description": "Các monitor kiểm tra theo lịch xem một dịch vụ có truy cập được không. Các loại gồm HTTP, ping, cổng, DNS, heartbeat, WebSocket, gRPC và máy chủ game.",
+					"examples": {
+						"first": "Một monitor HTTP kiểm tra trang web của bạn mỗi phút và cảnh báo khi nó ngừng phản hồi.",
+						"second": "Một monitor heartbeat mà tác vụ sao lưu ban đêm gửi ping khi hoàn tất, để bạn biết nếu tác vụ không chạy."
+					}
+				},
+				"docker": {
+					"description": "Mỗi máy chủ Docker một monitor. Checkmate theo dõi mọi container trên đó, mỗi container có biểu đồ tài nguyên và nhật ký riêng.",
+					"examples": {
+						"first": "Kết nối Docker daemon trên máy chủ tại nhà và mở bất kỳ container nào để xem CPU, bộ nhớ và nhật ký.",
+						"second": "Xem nhanh những container nào trên một máy chủ đã dừng."
+					}
+				},
+				"infrastructure": {
+					"description": "Chỉ số CPU, bộ nhớ, ổ đĩa và mạng của các máy chủ, do agent Capture mà bạn cài trên từng máy thu thập.",
+					"examples": {
+						"first": "Nhận cảnh báo khi ổ đĩa của máy chủ đầy hơn 90%.",
+						"second": "Xem biểu đồ nhiệt độ CPU của một máy chủ nhỏ tại nhà."
+					}
+				},
+				"pagespeed": {
+					"description": "Chạy Google Lighthouse trên một trang theo lịch và ghi lại điểm Hiệu suất, Hỗ trợ tiếp cận, Phương pháp hay nhất và SEO.",
+					"examples": {
+						"first": "Theo dõi điểm Hiệu suất của trang chủ để tìm bản phát hành đã làm nó chậm đi.",
+						"second": "Kiểm định trang đích dưới góc nhìn người dùng di động để xem điểm trên điện thoại."
+					}
+				},
+				"incidents": {
+					"description": "Những khoảng thời gian một monitor ngừng hoạt động. Sự cố mở khi monitor ngừng hoạt động và đóng khi nó phục hồi hoặc có người xử lý.",
+					"examples": {
+						"first": "Xem API của bạn ngừng hoạt động lúc nào đêm qua, kéo dài bao lâu và khi nào phục hồi.",
+						"second": "Xử lý một sự cố thủ công và để lại bình luận về cách đã khắc phục."
+					}
+				},
+				"notifications": {
+					"description": "Nơi nhận cảnh báo: email, Slack, Discord, Telegram, PagerDuty, webhook và nhiều hơn nữa. Thiết lập một kênh một lần và gắn nó cho bao nhiêu monitor tùy ý.",
+					"examples": {
+						"first": "Thiết lập một thông báo Slack và gắn nó cho mọi monitor production.",
+						"second": "Gửi tin nhắn thử để kiểm tra token bot Telegram trước khi gắn nó cho monitor."
+					}
+				},
+				"maintenance": {
+					"description": "Khoảng thời gian đã lên kế hoạch mà các monitor bạn chọn không được kiểm tra, nên việc ngừng hoạt động theo kế hoạch không tạo sự cố hay cảnh báo. Có thể chạy một lần hoặc lặp lại hằng ngày hay hằng tuần.",
+					"examples": {
+						"first": "Một khung hằng tuần vào 2 giờ sáng Chủ nhật trong lúc sao lưu cơ sở dữ liệu.",
+						"second": "Một khung hai giờ chạy một lần vào tối thứ Bảy để di chuyển máy chủ."
+					}
+				},
+				"status": {
+					"description": "Các trang công khai hiển thị trạng thái của những monitor bạn chọn. Monitor bạn không thêm vẫn được giữ riêng tư.",
+					"examples": {
+						"first": "Một trang khách hàng có thể xem khi có sự cố thay vì gửi email cho bộ phận hỗ trợ.",
+						"second": "Thêm logo và màu thương hiệu để trang trông như một phần của trang web của bạn."
+					}
+				},
+				"checks": {
+					"description": "Mọi kết quả monitor đã ghi lại: lần kiểm tra có đạt không, mất bao lâu và lỗi nếu có. Dữ liệu kiểm tra là cơ sở cho thời gian hoạt động, biểu đồ và sự cố.",
+					"examples": {
+						"first": "Lọc các lần kiểm tra của một monitor theo lỗi trong tuần qua để xem lỗi mà mỗi lần trả về.",
+						"second": "Thu hẹp danh sách về một monitor và ngày gần nhất để thấy chính xác lúc nó bắt đầu lỗi."
+					}
+				},
+				"logs": {
+					"description": "Tình trạng của chính Checkmate: nhật ký ứng dụng, hàng đợi công việc và chẩn đoán máy chủ. Chỉ dành cho quản trị viên.",
+					"examples": {
+						"first": "Khi monitor ngừng cập nhật, hãy xem hàng đợi công việc có còn xử lý các lần kiểm tra không.",
+						"second": "Lọc nhật ký ứng dụng theo lỗi để tìm hiểu vì sao có thứ bị lỗi."
+					}
+				},
+				"settings": {
+					"description": "Tùy chọn của riêng bạn cùng cấu hình cho toàn bộ hệ thống, như ngưỡng cảnh báo mặc định, thời gian lưu kiểm tra, email và tích hợp.",
+					"examples": {
+						"first": "Thay đổi thời gian lưu lịch sử kiểm tra, hoặc thêm khóa API Google PageSpeed để các lần kiểm định không bị giới hạn.",
+						"second": "Nhập máy chủ SMTP mà Checkmate dùng để gửi cảnh báo qua email."
+					}
+				}
+			}
+		},
+		"starPrompt": {
+			"title": "Gắn sao Checkmate",
+			"description": "Xem các bản phát hành mới nhất và giúp phát triển cộng đồng trên GitHub"
+		},
+		"pageHeader": {
+			"links": {
+				"support": "Hỗ trợ",
+				"discussions": "Thảo luận",
+				"docs": "Tài liệu",
+				"changelog": "Nhật ký thay đổi"
+			},
+			"update": {
+				"available": "Đã có {{version}}",
+				"tooltip": "Đã có phiên bản Checkmate mới hơn. Xem ghi chú phát hành."
+			}
+		},
+		"whatsNew": {
+			"eyebrow": "Có gì mới trong Checkmate {{version}}",
+			"stepCount": "{{current}} / {{total}}",
+			"goToStep": "Đến bước {{step}}",
+			"skip": "Bỏ qua",
+			"done": "Xong",
+			"connectTag": "Checkmate Connect",
+			"connectHint": "Quản trị viên cấp cao đăng ký máy chủ này trong {{settings}}.",
+			"connectAskSuperadmin": "Hãy nhờ quản trị viên cấp cao thiết lập trong {{settings}}.",
+			"connectCta": "Thiết lập Checkmate Connect",
+			"steps": {
+				"dashboard": {
+					"title": "Bảng điều khiển là trang chủ mới của bạn",
+					"description": "Checkmate mở ra bảng điều khiển hiển thị trạng thái giám sát, những giám sát đang ngừng hoạt động và thời gian hoạt động của từng giám sát. Quản trị viên còn thấy hàng đợi công việc và chẩn đoán của Checkmate. Dùng {{arrange}} để kéo thẻ theo thứ tự bất kỳ. Dùng {{editCards}} để ẩn những thẻ bạn không cần."
+				},
+				"heartbeat": {
+					"title": "Giám sát heartbeat cho các công việc theo lịch",
+					"description": "Công việc cron, bản sao lưu và tập lệnh gửi ping đến Checkmate mỗi lần chạy. Nếu không có ping nào đến trong khoảng thời gian cảnh báo, giám sát sẽ chuyển sang ngừng hoạt động và thông báo của bạn được gửi đi."
+				},
+				"remoteAccess": {
+					"title": "Mở Checkmate từ mọi nơi mà không cần mở cổng",
+					"description": "Với Checkmate Connect, máy chủ này giữ một đường hầm đi ra luôn mở. Bạn truy cập máy chủ qua địa chỉ Connect mà không cần mở cổng vào hay thiết lập VPN."
+				},
+				"backups": {
+					"title": "Lên lịch sao lưu mã hóa lên đám mây",
+					"description": "Sao lưu lên Checkmate Connect mỗi 1, 3 hoặc 7 ngày, toàn bộ cơ sở dữ liệu hoặc chỉ cấu hình. Máy chủ này mã hóa dữ liệu trước khi tải lên. Bạn có thể khôi phục bản sao lưu trong {{settings}}."
+				},
+				"intervals": {
+					"title": "Kiểm tra giám sát mỗi giờ hoặc mỗi ngày một lần",
+					"description": "Giờ đây một giám sát có thể chạy mỗi 1, 2, 6 hoặc 12 giờ, hoặc mỗi ngày một lần. Nếu khoảng thời gian bạn muốn không có trong danh sách, hãy nhập vào. Khoảng thời gian dài phù hợp với giám sát không cần kiểm tra mỗi phút, chẳng hạn PageSpeed."
+				}
+			},
+			"scene": {
+				"heartbeat": {
+					"monitorName": "Sao lưu ban đêm",
+					"subtitle": "{{type}} · khoảng thời gian cảnh báo {{window}}",
+					"downTitle": "{{name}} ngừng hoạt động",
+					"pingNotReceived": "Không nhận được ping"
+				},
+				"remote": {
+					"network": "Mạng của bạn",
+					"server": "Máy chủ Checkmate",
+					"tunnel": "Đường hầm đi ra",
+					"noInbound": "Không mở cổng vào nào",
+					"laptop": "Máy tính xách tay của bạn"
+				},
+				"backup": {
+					"encrypted": "Được mã hóa tại đây trước khi tải lên. Đám mây chỉ lưu bản mã.",
+					"database": "Cơ sở dữ liệu",
+					"connect": "Connect"
+				},
+				"interval": {
+					"createMonitor": "Tạo giám sát",
+					"checksInADay": "Số lần kiểm tra mỗi ngày",
+					"checksPerDay_other": "{{formatted}} lần kiểm tra mỗi ngày",
+					"nextCheck": "Lần kiểm tra tiếp theo sau {{interval}}"
+				}
+			}
+		},
+		"notifications": {
+			"title": "Thông báo",
+			"empty": "Bạn đã xem hết thông báo",
+			"showRecent": "Hiển thị tuần vừa qua",
+			"emptyRecent": "Không có sự cố nào trong tuần vừa qua",
+			"newIncidents": "Sự cố mới: {{count}}"
+		}
+	},
+	"pages": {
+		"proxies": {
+			"header": {
+				"title": "Proxy",
+				"description": "Quản lý các máy chủ proxy dùng để định tuyến lưu lượng giám sát HTTP."
+			},
+			"fallback": {
+				"title": "Chưa có proxy nào",
+				"description": "Định tuyến các lần kiểm tra của trình giám sát HTTP qua máy chủ proxy. Sau khi tạo proxy, bạn có thể chọn nó cho từng trình giám sát hoặc đặt nó làm mặc định toàn cục trong Cài đặt.",
+				"actionButton": "Tạo proxy"
+			},
+			"form": {
+				"name": {
+					"title": "Tên proxy",
+					"description": "Tên dễ nhớ để nhận biết proxy này",
+					"optionName": "Tên proxy",
+					"placeholder": "Proxy của tôi"
+				},
+				"server": {
+					"title": "Máy chủ proxy",
+					"description": "Địa chỉ có thể truy cập máy chủ proxy. Đặt giao thức mà Checkmate dùng để kết nối, tên máy chủ hoặc địa chỉ IP và cổng mà proxy lắng nghe.",
+					"option": {
+						"protocol": {
+							"label": "Giao thức"
+						},
+						"host": {
+							"label": "Tên máy chủ / Địa chỉ IP",
+							"placeholder": "proxy.example.com"
+						},
+						"port": {
+							"label": "Cổng"
+						}
+					}
+				},
+				"auth": {
+					"title": "Xác thực",
+					"description": "Không bắt buộc. Chỉ cần thiết nếu máy chủ proxy yêu cầu xác thực cơ bản.",
+					"option": {
+						"username": {
+							"label": "Tên người dùng",
+							"placeholder": "Tên người dùng proxy"
+						},
+						"password": {
+							"label": "Mật khẩu"
+						}
+					}
+				}
+			},
+			"table": {
+				"headers": {
+					"protocol": "Giao thức",
+					"host": "Máy chủ",
+					"port": "Cổng"
+				}
+			}
+		},
+		"notFound": {
+			"title": "Ôi không! Bạn đã làm rơi sushi!",
+			"subtitle": "Either the URL doesn’t exist, or you don’t have access to it."
+		},
+		"account": {
+			"tabs": {
+				"profile": "Hồ sơ",
+				"password": "Mật khẩu",
+				"team": "Nhóm"
+			},
+			"form": {
+				"name": {
+					"title": "Tên",
+					"description": "Cập nhật thông tin cá nhân của bạn"
+				},
+				"photo": {
+					"title": "Ảnh hồ sơ",
+					"description": "Tải lên ảnh hồ sơ"
+				},
+				"currentPassword": {
+					"title": "Mật khẩu hiện tại",
+					"description": "Nhập mật khẩu hiện tại để xác minh danh tính",
+					"option": {
+						"label": "Mật khẩu hiện tại",
+						"placeholder": "Nhập mật khẩu hiện tại"
+					}
+				},
+				"newPassword": {
+					"title": "Mật khẩu mới",
+					"description": "Chọn mật khẩu mạnh có ít nhất 8 ký tự",
+					"option": {
+						"newPassword": {
+							"label": "Mật khẩu mới",
+							"placeholder": "Nhập mật khẩu mới"
+						},
+						"confirm": {
+							"label": "Xác nhận mật khẩu",
+							"placeholder": "Xác nhận mật khẩu mới"
+						}
+					}
+				},
+				"deleteAccount": {
+					"title": "Xóa tài khoản",
+					"description": "Hành động này là vĩnh viễn và không thể hoàn tác"
+				}
+			},
+			"team": {
+				"filter": {
+					"placeholder": "Lọc theo vai trò",
+					"all": "Tất cả vai trò",
+					"admin": "Quản trị viên",
+					"member": "Thành viên"
+				},
+				"table": {
+					"headers": {
+						"email": "Email",
+						"role": "Vai trò",
+						"created": "Đã tạo"
+					}
+				},
+				"addMember": {
+					"title": "Đăng ký thành viên mới",
+					"description": "Tạo tài khoản người dùng mới. Chia sẻ thông tin đăng nhập một cách an toàn sau khi tạo."
+				},
+				"invite": {
+					"title": "Mời thành viên nhóm",
+					"description": "Gửi lời mời tham gia nhóm của bạn",
+					"email": {
+						"label": "Địa chỉ email",
+						"placeholder": "Nhập địa chỉ email"
+					},
+					"role": {
+						"label": "Vai trò",
+						"placeholder": "Chọn vai trò"
+					},
+					"linkLabel": "Liên kết mời"
+				},
+				"fallback": {
+					"title": "Chưa có thành viên nhóm",
+					"description": "Mời đồng đội qua email hoặc thêm họ trực tiếp. Khi họ tham gia, họ sẽ xuất hiện tại đây với vai trò của họ."
+				}
+			},
+			"header": {
+				"title": "Tài khoản",
+				"description": "Quản lý hồ sơ, mật khẩu, đội ngũ và tùy chọn không gian làm việc."
+			}
+		},
+		"auth": {
+			"brandPanel": {
+				"eyebrow": "Giám sát hạ tầng mã nguồn mở",
+				"tagline": "Theo dõi mọi chuyển động của các máy chủ của bạn.",
+				"description": "Theo dõi thời gian hoạt động, thời gian phản hồi và sự cố theo thời gian thực - tự lưu trữ và thuộc về bạn."
+			},
+			"common": {
+				"passwordRules": {
+					"length": {
+						"beginning": "Phải có ít nhất",
+						"highlighted": "8 ký tự"
+					},
+					"lowercase": {
+						"beginning": "Phải chứa ít nhất",
+						"highlighted": "một chữ thường"
+					},
+					"match": {
+						"beginning": "Mật khẩu",
+						"highlighted": "phải khớp"
+					},
+					"number": {
+						"beginning": "Phải chứa ít nhất",
+						"highlighted": "một chữ số"
+					},
+					"special": {
+						"beginning": "Phải chứa ít nhất",
+						"highlighted": "một ký tự đặc biệt (!?@#$%^&*()-_=+[]{}|;:'\",./\\~`)"
+					},
+					"uppercase": {
+						"beginning": "Phải chứa ít nhất",
+						"highlighted": "một chữ hoa"
+					}
+				},
+				"form": {
+					"option": {
+						"email": {
+							"label": "Email",
+							"placeholder": "me@example.com"
+						},
+						"password": {
+							"label": "Mật khẩu",
+							"placeholder": "********"
+						},
+						"confirmPassword": {
+							"label": "Xác nhận mật khẩu"
+						}
+					}
+				}
+			},
+			"login": {
+				"title": "Chào mừng bạn trở lại Checkmate!",
+				"subtitle": "Đăng nhập để tiếp tục",
+				"submit": "Đăng nhập",
+				"links": {
+					"forgotPassword": {
+						"text": "Quên mật khẩu?",
+						"linkText": "Đặt lại mật khẩu"
+					},
+					"register": {
+						"text": "Chưa có tài khoản?",
+						"linkText": "Đăng ký tại đây"
+					}
+				}
+			},
+			"register": {
+				"title": "Chào mừng bạn trở lại Checkmate!",
+				"subtitle": "Đăng ký để bắt đầu",
+				"submit": "Đăng ký",
+				"form": {
+					"option": {
+						"setupToken": {
+							"label": "Mã thiết lập",
+							"placeholder": "Giá trị SETUP_TOKEN được đặt trên máy chủ"
+						}
+					}
+				},
+				"setupNotice": "Trang này chỉ khả dụng trong quá trình thiết lập ban đầu. Sau khi siêu quản trị viên được đăng ký, có thể mời thêm người dùng từ cài đặt nhóm."
+			},
+			"forgotPassword": {
+				"title": "Quên mật khẩu?",
+				"subtitle": "Đừng lo, chúng tôi sẽ gửi hướng dẫn đặt lại mật khẩu cho bạn.",
+				"submit": "Yêu cầu khôi phục",
+				"links": {
+					"login": {
+						"text": "Quay lại",
+						"linkText": "đăng nhập"
+					}
+				}
+			},
+			"setNewPassword": {
+				"title": "Đặt lại mật khẩu",
+				"subtitle": "Mật khẩu mới phải khác với các mật khẩu đã sử dụng trước đó."
+			}
+		},
+		"checks": {
+			"selects": {
+				"monitor": {
+					"all": "Tất cả trình giám sát"
+				},
+				"status": {
+					"all": "Tất cả",
+					"down": "Ngừng hoạt động",
+					"up": "Hoạt động",
+					"degraded": "Kết nối ra ngoài suy giảm"
+				}
+			},
+			"table": {
+				"empty": "Không có kiểm tra lỗi trong khoảng thời gian này",
+				"egressDegraded": "Kết nối ra ngoài suy giảm",
+				"headers": {
+					"statusCode": "Mã trạng thái",
+					"location": "Vị trí"
+				}
+			},
+			"fallback": {
+				"title": "Chưa có kiểm tra nào",
+				"description": "Khi bạn tạo một trình giám sát, mỗi lần thăm dò trạng thái và thời gian phản hồi sẽ xuất hiện tại đây như một kiểm tra."
+			},
+			"header": {
+				"title": "Kiểm tra",
+				"description": "Mỗi lần thăm dò mà Checkmate chạy trên trình giám sát của bạn sẽ xuất hiện tại đây với mã trạng thái và thời gian phản hồi."
+			}
+		},
+		"common": {
+			"monitors": {
+				"actions": {
+					"configure": "Cấu hình",
+					"delete": "Xóa",
+					"generateToken": "Tạo token",
+					"details": "Chi tiết",
+					"incidents": "Sự cố",
+					"inviteMember": "Mời thành viên",
+					"openSite": "Mở trang web",
+					"pause": "Tạm dừng",
+					"resume": "Tiếp tục",
+					"addToGroup": "Thêm vào nhóm",
+					"moveToGroup": "Chuyển sang nhóm",
+					"removeFromGroup": "Xóa khỏi nhóm",
+					"selectAll": "Chọn tất cả màn hình",
+					"selectMonitor": "Chọn {{name}}",
+					"bulkSelected_one": "Đã chọn {{count}} màn hình",
+					"bulkSelected_other": "Đã chọn {{count}} màn hình"
+				},
+				"statBoxes": {
+					"activeFor": "Hoạt động từ",
+					"checkingEvery": "Kiểm tra mỗi {{interval}}",
+					"certificateExpiry": "Hạn chứng chỉ",
+					"domainExpiry": "Hạn tên miền",
+					"lastCheck": "Lần kiểm tra cuối",
+					"lastResponseTime": "Thời gian phản hồi cuối",
+					"serviceIsDown": "Dịch vụ đang ngừng hoạt động"
+				},
+				"status": {
+					"down": "ngừng hoạt động",
+					"breached": "vượt ngưỡng",
+					"initializing": "đang khởi tạo",
+					"maintenance": "bảo trì",
+					"paused": "tạm dừng",
+					"total": "tổng",
+					"up": "hoạt động",
+					"degraded": "kết nối ra ngoài suy giảm"
+				},
+				"monitorTypes": {
+					"optionDocker": "Docker",
+					"optionGame": "Trò chơi",
+					"optionHttp": "HTTP(S)",
+					"optionPing": "Ping",
+					"optionPort": "Cổng",
+					"optionPagespeed": "PageSpeed",
+					"optionHardware": "Hạ tầng",
+					"optionGrpc": "gRPC",
+					"optionWebSocket": "WebSocket",
+					"optionDns": "DNS",
+					"optionHeartbeat": "Heartbeat"
+				},
+				"bulkPause": {
+					"paused_one": "Đã tạm dừng {{count}} màn hình",
+					"paused_other": "Đã tạm dừng {{count}} màn hình",
+					"resumed_one": "Đã tiếp tục {{count}} màn hình",
+					"resumed_other": "Đã tiếp tục {{count}} màn hình",
+					"alreadyPaused_one": "Màn hình đã chọn đã được tạm dừng",
+					"alreadyPaused_other": "Tất cả các màn hình đã chọn đã được tạm dừng",
+					"alreadyRunning_one": "Màn hình đã chọn đã đang chạy",
+					"alreadyRunning_other": "Tất cả các màn hình đã chọn đã đang chạy",
+					"partialFailure": "Đã cập nhật {{successCount}} trình giám sát, nhưng {{failedCount}} trình giám sát không thể đồng bộ hóa với hàng đợi công việc"
+				},
+				"groups": {
+					"ungrouped": "Chưa có nhóm",
+					"monitorCount_one": "{{count}} monitor",
+					"monitorCount_other": "{{count}} monitor",
+					"headline": {
+						"allUp": "Tất cả đang hoạt động",
+						"down": "{{count}} ngừng hoạt động",
+						"breached": "{{count}} vượt ngưỡng",
+						"checking": "Đang kiểm tra",
+						"maintenance": "Đang bảo trì",
+						"paused": "Đã tạm dừng",
+						"partlyPaused": "Tạm dừng một phần"
+					},
+					"counts": {
+						"up": "hoạt động",
+						"down": "ngừng hoạt động",
+						"breached": "vượt ngưỡng",
+						"paused": "tạm dừng",
+						"initializing": "đang khởi tạo",
+						"maintenance": "đang bảo trì"
+					}
+				}
+			}
+		},
+		"createMonitor": {
+			"form": {
+				"advanced": {
+					"description": "Cài đặt tùy chọn cho các trường hợp sử dụng nâng cao",
+					"option": {
+						"method": {
+							"label": "Phương thức yêu cầu",
+							"description": {
+								"GET": "GET lấy toàn bộ phản hồi bao gồm cả nội dung. Hỗ trợ đầy đủ đối sánh nâng cao.",
+								"HEAD": "HEAD chỉ lấy tiêu đề phản hồi để giảm tải cho máy chủ đích. Hỗ trợ đối sánh mã trạng thái nhưng không hỗ trợ đối sánh nâng cao vì không có nội dung."
+							}
+						},
+						"advancedMatching": {
+							"label": "Sử dụng đối sánh nâng cao"
+						},
+						"expectedValue": {
+							"label": "Giá trị mong đợi"
+						},
+						"jsonPath": {
+							"description": "Biểu thức này sẽ được đánh giá với dữ liệu JSON phản hồi và kết quả sẽ được dùng để đối sánh với giá trị mong đợi. Xem <jmesLink>jmespath.org</jmesLink> để biết tài liệu ngôn ngữ truy vấn.",
+							"label": "Biểu thức JSONPath"
+						},
+						"matchMethod": {
+							"label": "Phương thức đối sánh",
+							"equal": "Bằng",
+							"include": "Bao gồm",
+							"regex": "Regex"
+						},
+						"customUpCodes": {
+							"label": "Mã trạng thái được chấp nhận",
+							"description": "Thêm các mã không phải 2xx cũng được coi là thành công."
+						}
+					},
+					"title": "Cài đặt nâng cao"
+				},
+				"frequency": {
+					"description": "Bạn muốn kiểm tra trạng thái trình giám sát này bao lâu một lần?",
+					"customHint": "Không có trong danh sách? Nhập số bất kỳ, rồi chọn giây, phút, giờ hoặc ngày.",
+					"option": {
+						"frequency": {
+							"label": "Tần suất kiểm tra",
+							"value": {
+								"fifteenMinutes": "15 phút",
+								"fifteenSeconds": "15 giây",
+								"fiveMinutes": "5 phút",
+								"fourMinutes": "4 phút",
+								"oneMinute": "1 phút",
+								"tenMinutes": "10 phút",
+								"thirtyMinutes": "30 phút",
+								"thirtySeconds": "30 giây",
+								"threeMinutes": "3 phút",
+								"twoMinutes": "2 phút"
+							}
+						}
+					},
+					"heartbeat": {
+						"title": "Khoảng thời gian cảnh báo",
+						"description": "Chờ ping trong bao lâu trước khi đánh dấu monitor này là ngừng hoạt động?",
+						"label": "Cảnh báo nếu không có ping trong",
+						"hint": "Chọn lịch chạy của tác vụ cộng thêm một khoảng dự phòng, ví dụ 65 phút cho tác vụ chạy mỗi giờ."
+					},
+					"title": "Tần suất kiểm tra"
+				},
+				"general": {
+					"url": {
+						"alert": "Các lần kiểm tra sau sẽ dùng URL mới. Dữ liệu lịch sử của trình giám sát này vẫn được giữ lại, nhưng được thu thập từ URL cũ."
+					},
+					"option": {
+						"host": {
+							"label": "Máy chủ",
+							"placeholder": "192.168.1.100 hoặc example.com"
+						},
+						"name": {
+							"label": "Tên hiển thị",
+							"placeholder": "vd: Website của tôi"
+						},
+						"secret": {
+							"label": "Khóa xác thực",
+							"placeholder": "Nhập khóa bí mật của bạn"
+						},
+						"url": {
+							"label": "URL",
+							"placeholder": "https://www.google.com"
+						},
+						"proxyMode": {
+							"label": "Proxy",
+							"value": {
+								"inheritDirect": "Mặc định (kết nối trực tiếp)",
+								"inheritGlobal": "Mặc định ({{name}})",
+								"none": "Không bao giờ dùng proxy",
+								"custom": "Proxy tùy chỉnh"
+							},
+							"description": {
+								"inheritDirect": "Chưa cấu hình proxy toàn cục, kết nối trực tiếp. Nếu sau này proxy toàn cục được cấu hình, trình giám sát này sẽ sử dụng nó.",
+								"inheritGlobal": "Sử dụng cài đặt proxy toàn cục",
+								"none": "Luôn kết nối trực tiếp ngay cả khi proxy toàn cục được bật sau này.",
+								"custom": "Định tuyến các lần kiểm tra của trình giám sát này qua một proxy cụ thể. Ghi đè proxy toàn cục"
+							}
+						},
+						"proxy": {
+							"label": "Máy chủ proxy"
+						},
+						"game": {
+							"label": "Chọn trò chơi",
+							"placeholder": "Chọn một trò chơi"
+						},
+						"port": {
+							"label": "Cổng cần giám sát",
+							"placeholder": "80"
+						},
+						"grpcServiceName": {
+							"label": "Tên dịch vụ",
+							"placeholder": "vd: my.service.v1 (để trống cho kiểm tra sức khỏe tổng thể)"
+						},
+						"wsUrl": {
+							"label": "URL WebSocket",
+							"placeholder": "wss://example.com/socket"
+						},
+						"captureUrl": {
+							"label": "Điểm cuối Capture",
+							"placeholder": "http://192.168.1.10:5001/api/v1/metrics"
+						},
+						"dnsRecordType": {
+							"label": "Loại bản ghi DNS",
+							"value": {
+								"A": "A",
+								"AAAA": "AAAA",
+								"CNAME": "CNAME",
+								"MX": "MX",
+								"NS": "NS",
+								"TXT": "TXT"
+							}
+						},
+						"dnsServer": {
+							"label": "Máy chủ DNS",
+							"placeholder": "8.8.8.8"
+						},
+						"strategy": {
+							"desktop": "Máy tính để bàn",
+							"label": "Chiến lược",
+							"mobile": "Di động"
+						},
+						"dockerHost": {
+							"label": "Máy chủ Docker",
+							"placeholder": "unix:///var/run/docker.sock"
+						}
+					},
+					"title": "Cài đặt chung",
+					"description": {
+						"http": "Nhập URL hoặc IP cần giám sát (vd: https://example.com/ hoặc 192.168.1.100) và thêm tên hiển thị rõ ràng trên bảng điều khiển.",
+						"ping": "Nhập địa chỉ IP hoặc tên máy chủ để ping (ví dụ: 192.168.1.100 hoặc example.com) và thêm tên hiển thị rõ ràng xuất hiện trên bảng điều khiển.",
+						"port": "Nhập URL hoặc IP của máy chủ, số cổng và tên hiển thị rõ ràng xuất hiện trên bảng điều khiển.",
+						"docker": "Nhập tên hoặc ID của container Docker. Bạn có thể sử dụng tên container (ví dụ: my-app) hoặc ID container (ID đầy đủ 64 ký tự hoặc ID ngắn).",
+						"game": "Nhập địa chỉ IP hoặc tên máy chủ và số cổng để ping (ví dụ: 192.168.1.100 hoặc example.com) và chọn loại trò chơi. Một số trò chơi yêu cầu bật truy vấn máy chủ trong tệp cấu hình của chúng — hãy xem tài liệu của máy chủ trò chơi. Xem <gamedigLink>danh sách các trò chơi được hỗ trợ</gamedigLink> để biết chi tiết giao thức.",
+						"pagespeed": "Theo dõi hiệu suất tải trang, Core Web Vitals và điểm tối ưu hóa cho trang web của bạn.",
+						"grpc": "Nhập tên máy chủ và cổng của máy chủ gRPC, tùy chọn chỉ định tên dịch vụ cho kiểm tra sức khỏe và thêm tên hiển thị.",
+						"websocket": "Nhập URL WebSocket cần giám sát (vd: wss://example.com/socket) và thêm tên hiển thị.",
+						"hardware": "Giám sát mức sử dụng CPU, bộ nhớ, ổ đĩa và nhiệt độ của hạ tầng. URL điểm cuối Capture phải bao gồm đường dẫn đầy đủ /api/v1/metrics (ví dụ: http://192.168.1.10:5001/api/v1/metrics). Đối với khóa xác thực, chỉ dán chuỗi token — không bao gồm 'Bearer'.",
+						"dns": "Giám sát xem một máy chủ DNS cụ thể có phản hồi hay không.",
+						"heartbeat": "Thêm tên hiển thị rõ ràng xuất hiện trên bảng điều khiển. URL ping sẽ hiển thị trên trang chi tiết của monitor sau khi lưu."
+					},
+					"heartbeatAutoCreate": "Tác vụ cũng có thể tự tạo trình giám sát heartbeat: thêm <code>?create=true</code> vào URL ping."
+				},
+				"headers": {
+					"title": "Tiêu đề yêu cầu",
+					"description": "Tiêu đề tùy chỉnh được gửi kèm mọi yêu cầu của trình giám sát này. Chúng sẽ bị loại bỏ nếu yêu cầu được chuyển hướng sang một nguồn gốc khác, vì vậy hãy dùng URL cuối cùng.",
+					"option": {
+						"name": {
+							"placeholder": "Tên tiêu đề"
+						},
+						"value": {
+							"placeholder": "Giá trị tiêu đề",
+							"stored": "Đã lưu, để trống để giữ nguyên"
+						},
+						"addButton": "Thêm tiêu đề",
+						"removeAriaLabel": "Xóa tiêu đề"
+					}
+				},
+				"ignoreTls": {
+					"description": "Cấu hình xác thực chứng chỉ TLS/SSL cho kết nối HTTPS.",
+					"option": {
+						"tls": {
+							"label": "Bỏ qua lỗi TLS/SSL"
+						}
+					},
+					"title": "Cài đặt TLS/SSL"
+				},
+				"incidents": {
+					"description": "Cửa sổ trượt được sử dụng để xác định khi nào trình giám sát ngừng hoạt động. Trạng thái của trình giám sát chỉ thay đổi khi tỷ lệ kiểm tra trong cửa sổ trượt đạt giá trị được chỉ định.",
+					"option": {
+						"checks": {
+							"label": "Số lần kiểm tra trong cửa sổ trượt"
+						},
+						"percentage": {
+							"label": "Bao nhiêu phần trăm kiểm tra trong cửa sổ trượt thất bại/thành công trước khi trạng thái trình giám sát thay đổi?"
+						}
+					},
+					"title": "Sự cố"
+				},
+				"notifications": {
+					"description": "Chọn các kênh thông báo bạn muốn sử dụng",
+					"title": "Thông báo"
+				},
+				"tags": {
+					"description": "Chọn các thẻ bạn muốn áp dụng cho trình giám sát này",
+					"title": "Thẻ"
+				},
+				"type": {
+					"description": "Chọn loại kiểm tra để thực hiện",
+					"optionDockerDescription": "Sử dụng Docker để giám sát xem container có đang chạy không.",
+					"optionGameDescription": "Giám sát xem máy chủ trò chơi cụ thể có trực tuyến không.",
+					"optionGrpcDescription": "Giám sát dịch vụ gRPC bằng Giao thức Kiểm tra Sức khỏe tiêu chuẩn.",
+					"optionWebSocketDescription": "Giám sát điểm cuối WebSocket về sức khỏe kết nối và thời gian phản hồi.",
+					"optionHttpDescription": "Sử dụng HTTP(S) để giám sát trang web hoặc điểm cuối API của bạn.",
+					"optionPingDescription": "Sử dụng ICMP Ping để giám sát xem máy chủ có trực tuyến không.",
+					"optionPortDescription": "Giám sát xem một cổng cụ thể trên máy chủ có mở không.",
+					"title": "Loại",
+					"optionDnsDescription": "Giám sát xem một máy chủ DNS cụ thể có phản hồi hay không.",
+					"optionHeartbeatDescription": "Nhận cảnh báo khi một cron job hoặc tác vụ đã lên lịch ngừng gửi tín hiệu."
+				},
+				"thresholds": {
+					"title": "Ngưỡng cảnh báo",
+					"description": "Xác định các ngưỡng kích hoạt cảnh báo cho trình giám sát phần cứng này.",
+					"option": {
+						"cpuThreshold": {
+							"label": "Ngưỡng cảnh báo CPU (%)"
+						},
+						"memoryThreshold": {
+							"label": "Ngưỡng cảnh báo bộ nhớ (%)"
+						},
+						"diskThreshold": {
+							"label": "Ngưỡng cảnh báo ổ đĩa (%)"
+						},
+						"tempThreshold": {
+							"label": "Ngưỡng cảnh báo nhiệt độ (°C)"
+						}
+					}
+				},
+				"geoChecks": {
+					"title": "Kiểm tra phân tán địa lý",
+					"description": "Chạy kiểm tra từ nhiều vị trí địa lý để giám sát tính khả dụng và hiệu suất toàn cầu.",
+					"option": {
+						"enabled": {
+							"label": "Bật kiểm tra phân tán địa lý"
+						},
+						"locations": {
+							"label": "Vị trí",
+							"placeholder": "Chọn vị trí",
+							"options": {
+								"EU": "Châu Âu",
+								"NA": "Bắc Mỹ",
+								"AS": "Châu Á",
+								"SA": "Nam Mỹ",
+								"AF": "Châu Phi",
+								"OC": "Châu Đại Dương"
+							}
+						},
+						"interval": {
+							"label": "Khoảng thời gian kiểm tra",
+							"value": {
+								"fiveMinutes": "5 phút",
+								"tenMinutes": "10 phút",
+								"fifteenMinutes": "15 phút",
+								"thirtyMinutes": "30 phút"
+							}
+						}
+					}
+				},
+				"stats": {
+					"title": "Lịch sử giám sát",
+					"description": "Xóa tất cả lịch sử giám sát và thống kê cho nhóm của bạn. Hành động này không thể hoàn tác.",
+					"buttonText": "Xóa tất cả thống kê",
+					"dialog": {
+						"title": "Xóa tất cả lịch sử giám sát?",
+						"description": "Điều này sẽ xóa vĩnh viễn tất cả lịch sử giám sát, thống kê và dữ liệu kiểm tra cho nhóm của bạn. Hành động này không thể hoàn tác.",
+						"confirm": "Có, xóa tất cả thống kê"
+					}
+				},
+				"dockerLogs": {
+					"title": "Nhật ký container",
+					"description": "Thu thập các dòng nhật ký mới nhất từ mọi container trên máy chủ này ở mỗi lần kiểm tra. Nhật ký được lưu 7 ngày. Hãy tắt tùy chọn này với những máy chủ có container ghi nhiều log để tiết kiệm dung lượng cơ sở dữ liệu.",
+					"option": {
+						"enabled": {
+							"label": "Thu thập nhật ký container"
+						}
+					}
+				},
+				"dockerAlerts": {
+					"title": "Cảnh báo container",
+					"description": "Đánh dấu máy chủ này là vi phạm khi có container nào trên đó bị dừng hoặc không đạt kiểm tra sức khỏe, và thông báo khi trạng thái thay đổi. Container kết thúc với mã 0 không bị tính là đã dừng. Capture không báo cáo mã kết thúc, nên trên máy chủ dùng Capture thì mọi container đã dừng đều được tính.",
+					"option": {
+						"onStopped": {
+							"label": "Cảnh báo khi một container bị dừng"
+						},
+						"onUnhealthy": {
+							"label": "Cảnh báo khi một container không khỏe"
+						}
+					}
+				},
+				"dockerTls": {
+					"title": "Thông tin đăng nhập TLS",
+					"description": "Kết nối tới một daemon Docker từ xa qua TLS hai chiều. Dán các tệp PEM mà bạn sẽ truyền cho docker --tlsverify. Khóa máy khách được mã hóa trước khi lưu và không bao giờ hiển thị lại.",
+					"option": {
+						"ca": {
+							"label": "Chứng chỉ CA",
+							"placeholder": "-----BEGIN CERTIFICATE-----"
+						},
+						"cert": {
+							"label": "Chứng chỉ máy khách",
+							"placeholder": "-----BEGIN CERTIFICATE-----"
+						},
+						"key": {
+							"label": "Khóa máy khách",
+							"placeholder": "-----BEGIN PRIVATE KEY-----"
+						},
+						"ignoreTls": {
+							"label": "Bỏ qua lỗi TLS/SSL",
+							"description": "Bỏ qua việc xác minh chứng chỉ của daemon, nên chứng chỉ CA trở thành không bắt buộc. Chứng chỉ và khóa máy khách vẫn bắt buộc vì daemon xác minh chúng."
+						},
+						"useTls": {
+							"label": "Dùng TLS",
+							"plainWarning": "Khi không dùng TLS, Checkmate kết nối qua TCP thường (cổng mặc định 2375). Kết nối không được mã hóa và không được xác thực, vì vậy chỉ dùng trong mạng tin cậy."
+						}
+					}
+				},
+				"heartbeatSlug": {
+					"label": "Slug",
+					"hint": "Xác định trình giám sát này trong URL ping. Chữ thường, số và dấu gạch ngang.",
+					"editAlert": "Thay đổi slug sẽ thay đổi URL ping. Các tác vụ dùng URL hiện tại sẽ ngừng hoạt động."
+				},
+				"group": {
+					"title": "Nhóm",
+					"description": "Đưa monitor này vào một nhóm để hiển thị trong phần riêng của danh sách monitor. Nhóm được tạo trong Cài đặt. Để trống nếu không thuộc nhóm nào.",
+					"option": {
+						"name": {
+							"label": "Nhóm",
+							"placeholder": "Chọn một nhóm"
+						}
+					}
+				}
+			}
+		},
+		"editUser": {
+			"form": {
+				"roles": {
+					"title": "Vai trò",
+					"description": "Gán vai trò cho người dùng. Có thể chọn nhiều vai trò."
+				}
+			},
+			"dialog": {
+				"removeUser": {
+					"title": "Xóa người dùng",
+					"content": "Bạn có chắc chắn muốn xóa {{name}} khỏi nhóm không? Hành động này không thể hoàn tác."
+				}
+			}
+		},
+		"incidents": {
+			"fallback": {
+				"title": "Không có sự cố — tất cả hệ thống đều khỏe mạnh",
+				"description": "Khi một trình giám sát ngừng hoạt động hoặc phục hồi, sự cố sẽ xuất hiện tại đây kèm thời gian, chi tiết trình giám sát và lịch sử giải quyết."
+			},
+			"dialog": {
+				"resolveIncident": {
+					"title": "Giải quyết sự cố",
+					"option": {
+						"comment": {
+							"label": "Nhận xét (tùy chọn)",
+							"placeholder": "Thêm nhận xét về cách giải quyết..."
+						}
+					}
+				},
+				"details": {
+					"analysis": "Phân tích sự cố",
+					"comment": "Nhận xét:",
+					"detailsLabel": "Chi tiết",
+					"downtime": "Thời gian ngừng:",
+					"message": "Tin nhắn:",
+					"monitor": "Trình giám sát:",
+					"overview": "Tổng quan",
+					"resolutionDetails": "Chi tiết giải quyết",
+					"resolutionType": "Loại:",
+					"resolutionTypes": {
+						"automatic": "Tự động",
+						"manual": "Thủ công"
+					},
+					"resolve": "Giải quyết sự cố",
+					"resolvedAt": "Đã giải quyết lúc:",
+					"resolvedBy": "Giải quyết bởi:",
+					"startedAt": "Bắt đầu lúc:",
+					"status": "Trạng thái:",
+					"statusCode": "Mã trạng thái:",
+					"timeline": "Dòng thời gian",
+					"title": "Chi tiết sự cố",
+					"url": "URL:"
+				}
+			},
+			"filters": {
+				"allMonitors": "Tất cả trình giám sát",
+				"monitor": "Trình giám sát",
+				"resolutionType": "Loại giải quyết",
+				"resolutionTypes": {
+					"manual": "Thủ công",
+					"automatic": "Tự động",
+					"all": "Tất cả"
+				}
+			},
+			"summaryCard": {
+				"activeIncidents": {
+					"title": "Sự cố đang xảy ra",
+					"active_zero": "Không có sự cố đang xảy ra",
+					"active_one": "{{count}} sự cố đang xảy ra",
+					"active_other": "{{count}} sự cố đang xảy ra"
+				},
+				"incidentStats": {
+					"avgResolutionTime": "Thời gian giải quyết TB",
+					"mostAffectedMonitor": "Trình giám sát bị ảnh hưởng nhiều nhất",
+					"title": "Thống kê sự cố",
+					"totalIncidents": "Tổng số sự cố"
+				},
+				"latestIncidents": {
+					"title": "Sự cố mới nhất"
+				}
+			},
+			"table": {
+				"actions": {
+					"details": "Chi tiết",
+					"goToMonitor": "Đi đến trình giám sát",
+					"resolveManually": "Giải quyết thủ công"
+				},
+				"activeIncidents": "Sự cố đang xảy ra",
+				"headers": {
+					"endTime": "Thời gian kết thúc",
+					"resolutionType": "Loại giải quyết",
+					"startTime": "Thời gian bắt đầu",
+					"statusCode": "Mã trạng thái"
+				},
+				"resolvedIncidents": "Sự cố đã giải quyết",
+				"status": {
+					"active": "Đang hoạt động",
+					"resolved": "Đã giải quyết"
+				}
+			},
+			"header": {
+				"title": "Sự cố",
+				"description": "Khi một trình giám sát ngừng hoạt động hoặc phục hồi, sự cố sẽ xuất hiện tại đây kèm thời gian, chi tiết trình giám sát và lịch sử giải quyết."
+			}
+		},
+		"infrastructure": {
+			"charts": {
+				"labels": {
+					"disk": "Sử dụng ổ đĩa",
+					"loopbackOnlyNotice": "Capture chỉ thấy các giao diện mạng của container và không giao diện nào có lưu lượng thực. Điều này là bình thường khi Capture chạy bên trong container chỉ có thể quan sát không gian tên mạng của chính nó — các giao diện có tên giống máy chủ (eth0, ens3) là giao diện ảo của container, không phải của máy chủ. Hãy chạy Capture trực tiếp trên máy chủ để xem hoạt động mạng thực.",
+					"temp": "Nhiệt độ",
+					"sensor": "Cảm biến {{number}}",
+					"available": "Khả dụng"
+				}
+			},
+			"disks": {
+				"inodeUsage": "Mức sử dụng inode",
+				"space": "Dung lượng",
+				"inodes": "Inode",
+				"throughput": "Tốc độ đọc và ghi",
+				"queueDepth": "Độ sâu hàng đợi I/O",
+				"read": "Đọc",
+				"write": "Ghi"
+			},
+			"network": {
+				"throughput": "Thông lượng",
+				"packets": "Gói tin mỗi giây",
+				"errors": "Lỗi và gói tin bị loại bỏ",
+				"sent": "Đã gửi",
+				"received": "Đã nhận",
+				"errIn": "Lỗi chiều vào",
+				"errOut": "Lỗi chiều ra",
+				"dropIn": "Loại bỏ chiều vào",
+				"dropOut": "Loại bỏ chiều ra",
+				"fifoIn": "Lỗi FIFO chiều vào",
+				"fifoOut": "Lỗi FIFO chiều ra"
+			},
+			"raid": {
+				"state": "Trạng thái",
+				"level": "Cấp",
+				"disks": "Ổ đĩa",
+				"degradedDisks": "Ổ đĩa suy giảm",
+				"syncAction": "Hành động đồng bộ",
+				"syncProgress": "Tiến trình đồng bộ",
+				"member": "Thành viên",
+				"time": "Thời gian"
+			},
+			"agentErrors": {
+				"title": "Các giá trị tác nhân không đọc được"
+			},
+			"gauges": {
+				"cpu": {
+					"lowerLabel": "Tần số tối đa",
+					"title": "Sử dụng CPU",
+					"upperLabel": "Tần số hiện tại"
+				},
+				"disk": {
+					"lowerLabel": "Còn trống",
+					"upperLabel": "Đã dùng"
+				},
+				"memory": {
+					"title": "Sử dụng bộ nhớ",
+					"upperLabel": "Đã dùng"
+				}
+			},
+			"statBoxes": {
+				"cpuFrequency": "Tần số CPU",
+				"cpuLogical": "CPU (logic)",
+				"cpuPhysical": "CPU (vật lý)",
+				"memory": "Bộ nhớ",
+				"os": "Hệ điều hành",
+				"host": "Máy chủ",
+				"kernel": "Nhân",
+				"agent": "Tác nhân",
+				"maxFrequency": "Tần số tối đa"
+			},
+			"table": {
+				"headers": {
+					"cpu": "CPU",
+					"disk": "Ổ đĩa",
+					"memory": "Bộ nhớ"
+				}
+			},
+			"tabs": {
+				"labels": {
+					"network": "Mạng",
+					"overview": "Tổng quan",
+					"disks": "Ổ đĩa",
+					"raid": "RAID"
+				}
+			},
+			"fallback": {
+				"actionButton": "Tạo trình giám sát!",
+				"title": "Chưa có trình giám sát hạ tầng",
+				"description": "Theo dõi hiệu suất máy chủ, xác định nút thắt cổ chai và đảm bảo độ tin cậy với giám sát hạ tầng theo thời gian thực."
+			},
+			"header": {
+				"title": "Trình giám sát hạ tầng",
+				"description": "Theo dõi hiệu suất máy chủ, xác định nút thắt cổ chai và đảm bảo độ tin cậy với giám sát hạ tầng theo thời gian thực."
+			}
+		},
+		"apiKeys": {
+			"fallback": {
+				"title": "Chưa có khóa API nào",
+				"description": "Tạo khóa API để công cụ khác, chẳng hạn Home Assistant, có thể đọc hoặc quản lý Checkmate này.",
+				"actionButton": "Tạo khóa API"
+			},
+			"table": {
+				"headers": {
+					"access": "Quyền truy cập",
+					"created": "Ngày tạo",
+					"lastUsed": "Dùng lần cuối",
+					"expires": "Hết hạn"
+				},
+				"never": "Không bao giờ"
+			},
+			"access": {
+				"read": {
+					"label": "Chỉ đọc",
+					"description": "Có thể xem và không thay đổi gì."
+				},
+				"readWrite": {
+					"label": "Đọc và ghi",
+					"description": "Còn có thể tạo, thay đổi và xóa."
+				}
+			},
+			"role": {
+				"user": {
+					"description": "Thấy những gì mọi thành viên trong nhóm thấy: monitor, lần kiểm tra, sự cố, khung bảo trì, kênh thông báo, trang trạng thái và thẻ."
+				},
+				"admin": {
+					"description": "Cũng thấy những gì chỉ quản trị viên thấy: chẩn đoán máy chủ, nhật ký container Docker và bản xuất monitor, trong đó có bí mật của monitor. Cần có để thay đổi bất cứ điều gì."
+				}
+			},
+			"form": {
+				"name": {
+					"title": "Tên",
+					"description": "Tên để nhận biết khóa này, chẳng hạn công cụ sử dụng nó.",
+					"optionName": "Tên",
+					"placeholder": "Home Assistant"
+				},
+				"access": {
+					"title": "Phạm vi",
+					"description": "Khóa này chỉ được đọc hay còn được thay đổi."
+				},
+				"role": {
+					"title": "Vai trò",
+					"description": "Khóa này có góc nhìn của ai."
+				}
+			},
+			"created": {
+				"title": "Khóa API mới của bạn",
+				"description": "Dùng khóa này làm bearer token trong các yêu cầu tới API của Checkmate.",
+				"keyLabel": "Khóa API",
+				"copyNow": "Hãy sao chép khóa này ngay. Khóa chỉ hiển thị một lần và không thể xem lại.",
+				"done": "Xong"
+			},
+			"mcp": {
+				"title": "Kết nối tác nhân AI",
+				"descriptionWithKey": "Bạn có thể kết nối tác nhân AI qua máy chủ MCP của chúng tôi. Sao chép cấu hình cho tác nhân của bạn; cấu hình đã bao gồm khóa này.",
+				"descriptionWithoutKey": "Bạn có thể kết nối tác nhân AI qua máy chủ MCP của chúng tôi. Sao chép cấu hình cho tác nhân của bạn. Nếu bạn chưa lưu khóa API, hãy tạo khóa mới.",
+				"urlLabel": "URL máy chủ MCP",
+				"claudeCodeLabel": "Claude Code: chạy lệnh này",
+				"codexLabel": "Codex: thêm nội dung này vào ~/.codex/config.toml",
+				"enable": {
+					"title": "Máy chủ MCP",
+					"description": "Cho phép các tác nhân AI như Claude đọc và quản lý các monitor của bạn. Mỗi tác nhân kết nối bằng một khóa API."
+				}
+			},
+			"delete": {
+				"description": "Mọi thứ đang dùng khóa này sẽ ngừng hoạt động ngay lập tức. Không thể hoàn tác thao tác này."
+			}
+		},
+		"tags": {
+			"header": {
+				"title": "Thẻ",
+				"description": "Sắp xếp các trình giám sát của bạn bằng thẻ"
+			},
+			"fallback": {
+				"title": "Chưa có thẻ nào",
+				"description": "Sắp xếp các trình giám sát của bạn bằng thẻ. Sau khi tạo thẻ và gán nó cho một trình giám sát, bạn có thể lọc theo thẻ đó trong toàn bộ ứng dụng và xem chi tiết thẻ tại đây.",
+				"actionButton": "Tạo thẻ"
+			},
+			"table": {
+				"headers": {
+					"color": "Màu",
+					"appearance": "Giao diện"
+				}
+			},
+			"form": {
+				"name": {
+					"title": "Tên thẻ",
+					"description": "Chọn tên cho thẻ của bạn",
+					"optionName": "Tên thẻ",
+					"placeholder": "VD: Nhóm 1"
+				},
+				"color": {
+					"title": "Màu thẻ",
+					"description": "Chọn màu cho thẻ của bạn",
+					"optionName": "Màu thẻ",
+					"placeholder": "VD: #13715B"
+				}
+			}
+		},
+		"groups": {
+			"fallback": {
+				"title": "Chưa có nhóm nào",
+				"description": "Nhóm hiển thị các monitor liên quan cùng nhau trong danh sách monitor, mỗi nhóm là một thẻ riêng. Tạo nhóm tại đây, sau đó chọn nhóm cho monitor.",
+				"actionButton": "Tạo nhóm"
+			},
+			"actions": {
+				"rename": "Đổi tên"
+			},
+			"form": {
+				"name": {
+					"title": "Tên nhóm",
+					"description": "Chọn tên cho nhóm. Mỗi monitor thuộc về một nhóm.",
+					"optionName": "Tên nhóm",
+					"placeholder": "vd. Trang web"
+				}
+			},
+			"delete": {
+				"title": "Xóa nhóm {{name}}?",
+				"description": "Các monitor của nhóm được giữ lại và không còn thuộc nhóm nào. Không thể hoàn tác thao tác này."
+			}
+		},
+		"logs": {
+			"fallback": {
+				"title": "Chưa có nhật ký",
+				"description": "Hoạt động máy chủ, cảnh báo và lỗi sẽ xuất hiện tại đây khi Checkmate đang chạy."
+			},
+			"tabs": {
+				"diagnostics": "Chẩn đoán",
+				"logs": "Nhật ký",
+				"queue": "Hàng đợi tác vụ"
+			},
+			"logLevelSelect": {
+				"label": "Mức nhật ký"
+			},
+			"workers": "Worker",
+			"workersExplainers": "Hiển thị các tiến trình worker. ID worker được rút gọn, di chuột để xem ID đầy đủ",
+			"jobQueue": "Hàng đợi công việc",
+			"jobQueueExplainer": "<highlight>Các hàng được làm nổi bật</highlight> là các công việc hiện đang được worker xử lý.",
+			"failedJobs": "Công việc thất bại",
+			"failedJobsExplainer": "Các lần thất bại gần đây theo trình giám sát — thời gian thất bại gần nhất, số lần thất bại và lý do.",
+			"noLogs": "Không tìm thấy nhật ký",
+			"metrics": {
+				"jobs": "Công việc",
+				"activeJobs": "Công việc đang chạy",
+				"failingJobs": "Công việc đang lỗi",
+				"totalRuns": "Tổng số lần chạy",
+				"totalFailures": "Tổng số lỗi"
+			},
+			"diagnostics": {
+				"stats": {
+					"eventLoopDelay": "Độ trễ vòng lặp sự kiện",
+					"uptime": "Thời gian hoạt động",
+					"usedHeapSize": "Kích thước heap đã dùng",
+					"totalHeapSize": "Tổng kích thước heap",
+					"osMemoryLimit": "Giới hạn bộ nhớ hệ điều hành"
+				},
+				"mongoDBStats": {
+					"readyState": "Trạng thái sẵn sàng",
+					"readsPerSecond": "Lượt đọc/giây",
+					"insertsPerSecond": "Lượt chèn/giây",
+					"updatesPerSecond": "Lượt cập nhật/giây",
+					"deletesPerSecond": "Lượt xóa/giây",
+					"writesPerSecond": "Tổng lượt ghi/giây",
+					"host": "Máy chủ",
+					"port": "Cổng",
+					"dbName": "Tên cơ sở dữ liệu",
+					"storageSize": "Dung lượng lưu trữ"
+				},
+				"mongoDBCollectionStats": {
+					"documents": "Tài liệu: {{count}}",
+					"bucketCount": "Số bucket: {{count}}",
+					"storageSize": "Dung lượng lưu trữ: {{size}}",
+					"indexSize": "Kích thước chỉ mục: {{size}}",
+					"totalSize": "Tổng kích thước: {{size}}",
+					"dbUsageTooltip": "{{percentage}}% dung lượng lưu trữ CSDL"
+				},
+				"gauges": {
+					"heapAllocation": "Cấp phát heap",
+					"heapUsage": "Sử dụng heap",
+					"heapUtilization": "Hiệu suất sử dụng heap",
+					"instantCpuUsage": "Sử dụng CPU",
+					"availableMemoryPercentage": "% bộ nhớ khả dụng",
+					"allocatedPercentage": "% đã cấp phát",
+					"usedSPercentage": "% của một lõi CPU",
+					"total": "Tổng",
+					"used": "Đã dùng"
+				},
+				"sections": {
+					"runtimeStats": {
+						"title": "Thống kê thời gian chạy",
+						"description": "Ảnh chụp nhanh tiến trình Node.js và máy chủ. Cập nhật mỗi 5 giây."
+					},
+					"memoryCpu": {
+						"title": "Bộ nhớ & CPU",
+						"description": "Cách tiến trình sử dụng bộ nhớ được cấp phát và CPU của máy chủ."
+					},
+					"mongoDBStats": {
+						"title": "Thống kê MongoDB",
+						"description": "Ảnh chụp nhanh các chỉ số MongoDB"
+					},
+					"mongoDBCollectionStats": {
+						"title": "Thống kê collection MongoDB",
+						"description": "Thống kê cho các collection MongoDB"
+					}
+				}
+			},
+			"table": {
+				"headers": {
+					"host": "Máy chủ",
+					"processId": "ID tiến trình",
+					"workerId": "ID worker",
+					"workerMode": "Chế độ worker",
+					"lastSeenAt": "Thấy lần cuối lúc",
+					"timestamp": "Thời gian",
+					"level": "Mức",
+					"service": "Dịch vụ",
+					"monitorId": "ID trình giám sát",
+					"runCount": "Số lần chạy",
+					"failCount": "Số lần lỗi",
+					"nextScheduledAt": "Lần chạy tiếp theo",
+					"lockedBy": "Bị khóa bởi",
+					"lastFinishedAt": "Hoàn thành lần cuối lúc",
+					"lastFailedAt": "Lỗi lần cuối lúc",
+					"failReason": "Lý do lỗi",
+					"state": "Trạng thái"
+				}
+			},
+			"queueFallback": {
+				"title": "Hàng đợi không có công việc",
+				"description": "Các kiểm tra trình giám sát đã lên lịch hoặc đang chạy sẽ xuất hiện tại đây. Một hàng đợi trống có nghĩa là mọi thứ đều cập nhật."
+			},
+			"header": {
+				"title": "Nhật ký & hàng đợi",
+				"description": "Kiểm tra nhật ký máy chủ, hàng đợi công việc giám sát và chẩn đoán runtime tại một nơi."
+			},
+			"details": {
+				"fields": "Trường",
+				"stack": "Dấu vết ngăn xếp"
+			}
+		},
+		"maintenanceWindow": {
+			"fallback": {
+				"actionButton": "Tạo cửa sổ bảo trì!",
+				"title": "Chưa có cửa sổ bảo trì nào được lên lịch",
+				"description": "Lên lịch thời gian chết để các cảnh báo được tạm dừng và đội ngũ cũng như người dùng biết điều cần mong đợi."
+			},
+			"table": {
+				"headers": {
+					"nextWindow": "Cửa sổ tiếp theo",
+					"repeat": "Lặp lại"
+				}
+			},
+			"form": {
+				"general": {
+					"title": "Cài đặt chung",
+					"description": "Đặt tên và tùy chọn lặp lại cho cửa sổ bảo trì.",
+					"option": {
+						"name": {
+							"label": "Tên",
+							"placeholder": "vd: Bảo trì hàng tuần"
+						},
+						"repeat": {
+							"label": "Lặp lại"
+						}
+					}
+				},
+				"startDate": {
+					"title": "Ngày bắt đầu",
+					"description": "Chọn ngày bắt đầu cho cửa sổ bảo trì.",
+					"option": {
+						"startDate": {
+							"label": "Ngày bắt đầu"
+						}
+					}
+				},
+				"startTime": {
+					"title": "Thời gian bắt đầu",
+					"description": "Đặt thời gian bắt đầu và thời lượng cho cửa sổ bảo trì. Tất cả giá trị theo UTC",
+					"option": {
+						"duration": {
+							"label": "Thời lượng"
+						},
+						"startTime": {
+							"label": "Thời gian bắt đầu"
+						}
+					},
+					"monitors": {
+						"title": "Trình giám sát",
+						"description": "Trình giám sát mà cửa sổ bảo trì áp dụng",
+						"option": {
+							"addMonitors": {
+								"label": "Thêm trình giám sát"
+							}
+						}
+					}
+				}
+			},
+			"header": {
+				"title": "Cửa sổ bảo trì",
+				"description": "Lên lịch thời gian chết để các cảnh báo được tạm dừng và đội ngũ cũng như người dùng biết điều cần mong đợi."
+			}
+		},
+		"notifications": {
+			"fallback": {
+				"actionButton": "Tạo kênh",
+				"title": "Chưa có kênh thông báo",
+				"description": "Kết nối Slack, Discord, email, webhook và nhiều hơn để đúng người nhận được thông báo ngay khi có sự cố."
+			},
+			"form": {
+				"accessToken": {
+					"optionAccessToken": "Token truy cập",
+					"placeholder": "syt_YWxleF9ob2xsaWRheQ_VmtScmV0U2VjcmV0S2V5_abc123"
+				},
+				"address": {
+					"description": "Địa chỉ nơi thông báo sẽ được gửi đến.",
+					"optionAddress": "Địa chỉ",
+					"placeholderEmail": "example@example.com",
+					"placeholderWebhook": "https://your-server.com/webhook",
+					"title": "Địa chỉ"
+				},
+				"homeServer": {
+					"optionHomeServer": "Máy chủ chính",
+					"placeholder": "example.com"
+				},
+				"matrix": {
+					"description": "Cấu hình kết nối máy chủ Matrix cho thông báo.",
+					"title": "Cấu hình Matrix"
+				},
+				"notificationName": {
+					"description": "Tên mô tả cho kênh thông báo",
+					"optionName": "Tên kênh",
+					"placeholder": "vd: Cảnh báo sản xuất",
+					"title": "Tên kênh"
+				},
+				"pagerDuty": {
+					"description": "Khóa tích hợp PagerDuty để nhận cảnh báo.",
+					"optionIntegrationKey": "Khóa tích hợp",
+					"placeholder": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6",
+					"title": "Khóa tích hợp"
+				},
+				"roomId": {
+					"optionRoomId": "ID phòng",
+					"placeholder": "!abcdefg:matrix.org"
+				},
+				"type": {
+					"description": "Chọn loại kênh thông báo để tạo.",
+					"optionType": "Loại",
+					"title": "Loại kênh",
+					"value": {
+						"email": "Email",
+						"slack": "Slack",
+						"discord": "Discord",
+						"webhook": "Webhook",
+						"rocket_chat": "Rocket.Chat",
+						"mattermost": "Mattermost",
+						"pager_duty": "PagerDuty",
+						"matrix": "Matrix",
+						"teams": "Teams",
+						"telegram": "Telegram",
+						"pushover": "Pushover",
+						"signalgrid": "Signalgrid",
+						"twilio": "Twilio",
+						"ntfy": "ntfy"
+					}
+				},
+				"telegram": {
+					"title": "Cấu hình Telegram",
+					"description": "Cấu hình bot Telegram của bạn để gửi thông báo.",
+					"optionBotToken": "Token bot",
+					"placeholderBotToken": "123456789:ABCdefGhIJKlmNoPQRsTUVwxyZ",
+					"optionChatId": "ID cuộc trò chuyện",
+					"placeholderChatId": "-1001234567890",
+					"optionThreadId": "ID chủ đề (tùy chọn)",
+					"placeholderThreadId": "42"
+				},
+				"pushover": {
+					"title": "Cấu hình Pushover",
+					"description": "Nhập mã thông báo ứng dụng và khóa người dùng Pushover của bạn.",
+					"optionAppToken": "Mã thông báo ứng dụng",
+					"placeholderAppToken": "Nhập mã thông báo ứng dụng",
+					"optionUserKey": "Khóa người dùng",
+					"placeholderUserKey": "Nhập khóa người dùng"
+				},
+				"signalgrid": {
+					"title": "Cấu hình Signalgrid",
+					"description": "Cấu hình Signalgrid để nhận thông báo đẩy trên thiết bị của bạn.",
+					"optionClientKey": "Khóa client",
+					"placeholderClientKey": "Khóa client Signalgrid của bạn",
+					"optionChannel": "Kênh",
+					"placeholderChannel": "Kênh Signalgrid của bạn"
+				},
+				"twilio": {
+					"title": "Cấu hình Twilio",
+					"description": "Nhập thông tin xác thực tài khoản Twilio để gửi SMS.",
+					"optionAccountSid": "SID tài khoản",
+					"placeholderAccountSid": "Nhập SID tài khoản",
+					"optionAuthToken": "Mã thông báo xác thực",
+					"placeholderAuthToken": "Nhập mã thông báo xác thực",
+					"optionFromNumber": "Số gửi",
+					"placeholderFromNumber": "+1234567890",
+					"optionToNumber": "Số nhận",
+					"placeholderToNumber": "+1234567890"
+				},
+				"ntfy": {
+					"title": "Cấu hình ntfy",
+					"description": "Cấu hình máy chủ và chủ đề ntfy cho thông báo đẩy.",
+					"optionServerUrl": "URL máy chủ",
+					"placeholderServerUrl": "https://ntfy.sh",
+					"optionTopic": "Chủ đề",
+					"placeholderTopic": "checkmate-alerts"
+				}
+			},
+			"table": {
+				"headers": {
+					"destination": "Đích đến"
+				}
+			},
+			"header": {
+				"title": "Thông báo",
+				"description": "Kết nối Slack, Discord, email, webhook và nhiều hơn để đúng người nhận được thông báo ngay khi có sự cố."
+			}
+		},
+		"pageSpeed": {
+			"charts": {
+				"common": {
+					"cls": "Cumulative Layout Shift (CLS)",
+					"fcp": "First Contentful Paint (FCP)",
+					"lcp": "Largest Contentful Paint (LCP)",
+					"si": "Speed Index (SI)",
+					"tbt": "Total Blocking Time (TBT)"
+				},
+				"legend": {
+					"title": "Báo cáo PageSpeed",
+					"weight": "Trọng số"
+				},
+				"pie": {
+					"title": "Báo cáo hiệu suất"
+				}
+			},
+			"table": {
+				"headers": {
+					"pageSpeedScore": "Điểm PageSpeed"
+				}
+			},
+			"fallback": {
+				"actionButton": "Tạo trình giám sát!",
+				"title": "Chưa có trình giám sát PageSpeed",
+				"description": "Theo dõi Core Web Vitals và điểm Lighthouse theo thời gian để phát hiện sự suy giảm trước khi người dùng nhận ra."
+			},
+			"header": {
+				"title": "Trình giám sát PageSpeed",
+				"description": "Theo dõi Core Web Vitals và điểm Lighthouse theo thời gian để phát hiện sự suy giảm trước khi người dùng nhận ra."
+			},
+			"strategy": {
+				"desktop": "Máy tính để bàn",
+				"mobile": "Di động"
+			}
+		},
+		"settings": {
+			"tabs": {
+				"general": "Chung",
+				"monitoring": "Giám sát",
+				"email": "Email",
+				"integrations": "Tích hợp",
+				"tags": "Thẻ",
+				"groups": "Nhóm",
+				"proxies": "Proxy",
+				"apiKeys": "Khóa API",
+				"data": "Dữ liệu",
+				"connect": "Checkmate Connect"
+			},
+			"form": {
+				"timezone": {
+					"title": "Ngày và giờ",
+					"description": "Chọn múi giờ và định dạng đồng hồ dùng để hiển thị ngày giờ trong toàn bộ ứng dụng.",
+					"option": {
+						"timezone": {
+							"label": "Múi giờ hiển thị",
+							"browserDefault": "Mặc định của trình duyệt ({{timezone}})"
+						},
+						"timeFormat": {
+							"label": "Định dạng giờ",
+							"24h": "24 giờ",
+							"12h": "12 giờ"
+						}
+					}
+				},
+				"ui": {
+					"title": "Giao diện",
+					"description": "Chuyển đổi giữa chế độ sáng và tối, thay đổi ngôn ngữ hoặc tùy chỉnh kiểu hiển thị biểu đồ.",
+					"option": {
+						"theme": {
+							"label": "Chế độ giao diện",
+							"light": "Sáng",
+							"dark": "Tối"
+						},
+						"language": {
+							"label": "Ngôn ngữ"
+						},
+						"chartType": {
+							"label": "Loại biểu đồ",
+							"histogram": "Biểu đồ cột",
+							"heatmap": "Bản đồ nhiệt"
+						}
+					}
+				},
+				"globalProxy": {
+					"title": "Proxy toàn cục",
+					"description": "Mặc định định tuyến các lần kiểm tra giám sát qua proxy. Áp dụng cho tất cả trình giám sát HTTP có cài đặt proxy là \"Mặc định\"; các trình giám sát được đặt thành \"Không bao giờ dùng proxy\" hoặc proxy tùy chỉnh không bị ảnh hưởng.",
+					"option": {
+						"enabled": {
+							"label": "Sử dụng proxy toàn cục"
+						},
+						"proxy": {
+							"label": "Chọn proxy toàn cục"
+						},
+						"empty": {
+							"text": "Chưa cấu hình proxy nào.",
+							"link": "Hãy tạo một proxy trước"
+						}
+					}
+				},
+				"pagespeed": {
+					"title": "Khóa API Google PageSpeed",
+					"description": "Nhập khóa API Google PageSpeed để bật giám sát PageSpeed.",
+					"option": {
+						"apiKey": {
+							"label": "Khóa API PageSpeed",
+							"placeholder": "Nhập khóa API Google PageSpeed của bạn"
+						}
+					}
+				},
+				"url": {
+					"title": "Giám sát IP/URL trên trang trạng thái",
+					"description": "Hiển thị địa chỉ IP hoặc URL của trình giám sát trên trang trạng thái công khai. Nếu tắt, chỉ tên trình giám sát được hiển thị để bảo vệ thông tin nhạy cảm.",
+					"option": {
+						"showURL": {
+							"label": "Hiển thị IP/URL trên trang trạng thái"
+						}
+					}
+				},
+				"stats": {
+					"title": "Lịch sử giám sát",
+					"description": "Xóa tất cả lịch sử giám sát và thống kê cho nhóm của bạn. Hành động này không thể hoàn tác.",
+					"option": {
+						"clear": {
+							"label": "Xóa tất cả thống kê. Hành động này không thể hoàn tác."
+						}
+					},
+					"dialog": {
+						"title": "Xóa tất cả lịch sử giám sát?",
+						"description": "Không thể hoàn tác"
+					}
+				},
+				"retention": {
+					"title": "Lưu giữ dữ liệu",
+					"description": "Thời gian lưu kiểm tra là khoảng thời gian lưu từng lần kiểm tra, dùng cho các biểu đồ gần đây, danh sách kiểm tra và trang trạng thái. Lịch sử dài hạn là khoảng thời gian lưu giá trị trung bình hằng ngày, dùng cho biểu đồ tuần, tháng, năm và toàn bộ thời gian.",
+					"option": {
+						"days": {
+							"label": "Thời gian lưu kiểm tra (ngày)",
+							"unlimited": "Không giới hạn"
+						},
+						"summaryDays": {
+							"label": "Lịch sử dài hạn (ngày)",
+							"validation": {
+								"belowChecks": "Lịch sử dài hạn không được ngắn hơn thời gian lưu kiểm tra"
+							}
+						}
+					}
+				},
+				"thresholds": {
+					"title": "Ngưỡng toàn cục",
+					"description": "Đặt ngưỡng CPU, Bộ nhớ, Ổ đĩa và Nhiệt độ toàn cục cho giám sát hạ tầng. Áp dụng cho tất cả trình giám sát phần cứng trừ khi bị ghi đè.",
+					"option": {
+						"cpu": {
+							"label": "Ngưỡng CPU (%)",
+							"placeholder": "1 - 100"
+						},
+						"memory": {
+							"label": "Ngưỡng bộ nhớ (%)",
+							"placeholder": "1 - 100"
+						},
+						"disk": {
+							"label": "Ngưỡng ổ đĩa (%)",
+							"placeholder": "1 - 100"
+						},
+						"temperature": {
+							"label": "Ngưỡng nhiệt độ (°C)",
+							"placeholder": "1 - 150"
+						}
+					}
+				},
+				"email": {
+					"title": "Cài đặt email",
+					"description": "Cấu hình cài đặt email cho hệ thống. Được sử dụng để gửi thông báo và cảnh báo.",
+					"descriptionTransport": "Điều này xây dựng một SMTP transport cho NodeMailer",
+					"descriptionTransportLink": "Xem thông số kỹ thuật tại đây",
+					"option": {
+						"host": {
+							"label": "Máy chủ email - Tên máy chủ hoặc địa chỉ IP để kết nối",
+							"placeholder": "smtp.gmail.com"
+						},
+						"port": {
+							"label": "Cổng email - Cổng để kết nối",
+							"placeholder": "587"
+						},
+						"address": {
+							"label": "Địa chỉ email - Dùng để xác thực",
+							"placeholder": "you@example.com"
+						},
+						"user": {
+							"label": "Người dùng email - Tên đăng nhập để xác thực, ghi đè địa chỉ email nếu được chỉ định",
+							"placeholder": "Để trống nếu không cần"
+						},
+						"password": {
+							"label": "Mật khẩu email - Mật khẩu để xác thực",
+							"placeholder": "Nhập mật khẩu của bạn"
+						},
+						"tlsServername": {
+							"label": "Tên máy chủ TLS - Tên máy chủ tùy chọn để xác thực TLS khi host là IP",
+							"placeholder": "example.com"
+						},
+						"connectionHost": {
+							"label": "Máy chủ kết nối email - Tên máy chủ dùng trong lời chào HELO/EHLO",
+							"placeholder": "localhost"
+						},
+						"secure": {
+							"label": "Sử dụng SSL (khuyến nghị): Mã hóa kết nối bằng SSL/TLS"
+						},
+						"pool": {
+							"label": "Bật gộp kết nối: Tái sử dụng kết nối hiện có để cải thiện hiệu suất"
+						},
+						"ignoreTLS": {
+							"label": "Tắt STARTTLS: Không sử dụng TLS ngay cả khi máy chủ hỗ trợ"
+						},
+						"requireTLS": {
+							"label": "Bắt buộc STARTTLS: Yêu cầu nâng cấp TLS, thất bại nếu không hỗ trợ"
+						},
+						"rejectUnauthorized": {
+							"label": "Từ chối chứng chỉ không hợp lệ: Từ chối kết nối với chứng chỉ tự ký hoặc không đáng tin cậy"
+						},
+						"displayName": {
+							"label": "Tên người gửi (tùy chọn) - Tên thân thiện hiển thị trong trường Từ",
+							"placeholder": "Thông báo Checkmate"
+						}
+					}
+				},
+				"egress": {
+					"title": "Tự kiểm tra kết nối ra ngoài",
+					"description": "Định kỳ kiểm tra một tập mục tiêu độ tin cậy từ phiên bản này. Khi không thể kết nối tới mục tiêu nào, kết nối ra ngoài được coi là gián đoạn và lỗi của các monitor không được ghi nhận thành sự cố.",
+					"option": {
+						"enabled": {
+							"label": "Bật tự kiểm tra kết nối ra ngoài"
+						},
+						"targets": {
+							"label": "Mục tiêu độ tin cậy",
+							"placeholder": "https://example.com\ndns.google:53\n1.1.1.1",
+							"helper": "Mỗi dòng một mục, tối đa {{max}}. Để trống để dùng giá trị mặc định (https://www.google.com/generate_204, https://www.cloudflare.com/cdn-cgi/trace). Host hoặc IP đơn thuần sẽ được ping (ICMP), host:port mở một kết nối TCP, còn URL http:// hoặc https:// được yêu cầu qua HTTP.",
+							"validation": {
+								"max": "Tối đa {{max}} mục tiêu",
+								"length": "Mỗi mục tiêu tối đa {{max}} ký tự",
+								"invalid": "\"{{target}}\" không phải là tên máy chủ hoặc địa chỉ IP, host:port hay URL http(s)"
+							}
+						}
+					}
+				},
+				"demoMonitors": {
+					"title": "Trình giám sát mẫu",
+					"description": "Thêm trình giám sát mẫu cho mục đích trình diễn."
+				},
+				"removeMonitors": {
+					"title": "Đặt lại hệ thống",
+					"description": "Xóa tất cả các monitor khỏi hệ thống của bạn.",
+					"dialog": {
+						"title": "Xóa tất cả trình giám sát?",
+						"description": "Hành động này không thể hoàn tác.",
+						"paragraph": "Toàn bộ lịch sử kiểm tra, sự cố, cửa sổ bảo trì đã lên lịch và các trang trạng thái sử dụng những trình giám sát này cũng sẽ bị xóa. Hãy xuất trình giám sát trước nếu bạn muốn giữ một bản sao lưu dữ liệu."
+					}
+				},
+				"exportMonitors": {
+					"title": "Xuất trình giám sát"
+				},
+				"importExportMonitors": {
+					"title": "Nhập / Xuất trình giám sát",
+					"description": "Nhập hoặc xuất dữ liệu trình giám sát dưới dạng tệp JSON để sao lưu hoặc chuyển giao.",
+					"backupNotice": "Tệp JSON này chỉ chứa các trình giám sát của bạn nên không phải là bản sao lưu đầy đủ. Để sao lưu hoặc khôi phục dữ liệu Checkmate, hãy dùng Checkmate Connect.",
+					"connectTabLink": "Mở thẻ Checkmate Connect",
+					"connectSiteLink": "Truy cập trang web Checkmate Connect"
+				},
+				"connect": {
+					"superadminOnly": "Chỉ quản trị viên cấp cao mới có thể đăng ký máy chủ này, thay đổi truy cập từ xa, chạy hoặc khôi phục bản sao lưu, hay gỡ đăng ký. Hãy đăng xuất rồi đăng nhập lại nếu vai trò của bạn vừa thay đổi.",
+					"clickToConfirm": "Nhấn lần nữa để xác nhận",
+					"status": {
+						"title": "Trạng thái",
+						"description": "Trạng thái kết nối của bản cài đặt này.",
+						"enrolled": "Đã đăng ký",
+						"notEnrolled": "Chưa đăng ký",
+						"connected": "Đường hầm đã kết nối",
+						"disconnected": "Đường hầm đã ngắt",
+						"connecting": "Đường hầm đang kết nối",
+						"remoteAccessOff": "Truy cập từ xa đã tắt",
+						"agentId": "ID tác tử",
+						"lastConnected": "Kết nối lần cuối",
+						"siteLink": "Mở {{site}}"
+					},
+					"getStarted": {
+						"title": "Bắt đầu",
+						"description": "Checkmate Connect cho phép bạn truy cập bản cài đặt này từ bất cứ đâu và lưu các bản sao lưu được mã hóa trên đám mây.",
+						"steps": {
+							"account": {
+								"title": "Tạo tài khoản Connect",
+								"body": "Đăng ký tại {{site}} bằng địa chỉ email và mật khẩu."
+							},
+							"server": {
+								"title": "Thêm máy chủ",
+								"body": "Đặt tên cho máy chủ trên bảng điều khiển Connect để nhận khối thông tin xác thực. Khối này chỉ hiển thị một lần, hãy sao chép ngay."
+							},
+							"paste": {
+								"title": "Dán vào đây",
+								"body": "Dán khối thông tin xác thực vào ô bên dưới rồi nhấn Đăng ký."
+							},
+							"remoteAccess": {
+								"title": "Bật truy cập từ xa",
+								"body": "Địa chỉ Connect của bạn sẽ hoạt động khi đường hầm được kết nối."
+							}
+						},
+						"button": "Đến {{site}}"
+					},
+					"enroll": {
+						"title": "Đăng ký bản cài đặt",
+						"description": "Dán khối thông tin xác thực từ bảng điều khiển Checkmate Connect của bạn. Thông tin xác thực được mã hóa và lưu trong cơ sở dữ liệu của bản cài đặt này, chỉ được gửi đi khi xác thực với Checkmate Connect.",
+						"button": "Đăng ký"
+					},
+					"remoteAccess": {
+						"title": "Truy cập từ xa",
+						"description": "Giữ một đường hầm đi ra luôn mở để bạn có thể truy cập bản cài đặt này từ địa chỉ Connect của mình. Không mở cổng đi vào nào."
+					},
+					"tooltips": {
+						"enroll": "Kết nối máy chủ này với tài khoản của bạn",
+						"unenroll": "Ngắt kết nối máy chủ này khỏi Connect",
+						"generateKey": "Tạo khóa để mở các bản sao lưu",
+						"lostKey": "Bắt đầu lại với khóa mới",
+						"runFull": "Sao lưu toàn bộ cơ sở dữ liệu ngay",
+						"runConfig": "Sao lưu mọi thứ trừ lịch sử kiểm tra",
+						"importKey": "Dùng khóa từ máy chủ ban đầu",
+						"useKey": "Kiểm tra khóa này với các bản sao lưu",
+						"replaceKey": "Chuyển sang khóa khôi phục khác",
+						"restore": "Thay dữ liệu của máy chủ này bằng bản sao lưu này"
+					},
+					"backup": {
+						"title": "Sao lưu đám mây",
+						"description": "Các bản sao lưu được mã hóa của cơ sở dữ liệu bản cài đặt này, tải lên Checkmate Connect. Dữ liệu được mã hóa tại đây trước khi tải lên; đám mây chỉ lưu bản mã.",
+						"needsKey": "Thiết lập khóa khôi phục bên dưới để bắt đầu sao lưu.",
+						"generateKey": "Tạo khóa khôi phục",
+						"existingBackups": "Tài khoản này đã có bản sao lưu đám mây. Nhập khóa khôi phục từ máy chủ ban đầu để khôi phục chúng.",
+						"lostKey": "Tôi bị mất khóa",
+						"lostKeyWarning": "Không thể khôi phục các bản sao lưu đám mây hiện có nếu thiếu khóa ban đầu. Chúng được giữ 30 ngày kể từ bản sao lưu đầu tiên với khóa mới, nên bạn có thể chuyển lại nếu tìm thấy khóa cũ.",
+						"importKey": "Tôi đã có khóa khôi phục",
+						"importKeyHelp": "Dán khóa 64 ký tự từ máy chủ ban đầu. Checkmate giải mã một bản sao lưu đám mây để kiểm tra khóa trước khi lưu.",
+						"replaceKey": "Dùng khóa khôi phục khác",
+						"replaceKeyHelp": "Dán khóa 64 ký tự bạn muốn dùng thay thế. Checkmate giải mã các bản sao lưu đám mây để kiểm tra khóa, và giữ khóa hiện tại nếu không mở được bản nào.",
+						"replaceKeyWarning": "Sau khi chuyển, các bản sao lưu tạo bằng khóa hiện tại sẽ không thể khôi phục.",
+						"importKeyConfirm": "Dùng khóa này",
+						"verifyOutcome": {
+							"ok": "Đã lưu khóa khôi phục",
+							"wrong-key": "Khóa này không giải mã được các bản sao lưu đám mây của bạn",
+							"no-backups": "Không có bản sao lưu đám mây nào để kiểm tra khóa này",
+							"failed": "Không thể kiểm tra khóa: {{error}}"
+						},
+						"keyTitle": "Khóa khôi phục",
+						"keyWarning": "Hãy cất khóa này ở nơi an toàn, tách biệt khỏi máy chủ này. Khóa chỉ hiển thị một lần. Nếu làm mất, bạn sẽ không thể khôi phục các bản sao lưu đám mây và không ai có thể lấy lại khóa giúp bạn.",
+						"keyCopy": "Sao chép khóa",
+						"keyLabel": "Khóa khôi phục của bạn",
+						"keyContinue": "Tôi đã lưu",
+						"keyDone": "Tôi đã cất giữ khóa",
+						"keyShowAgain": "Hiển thị lại khóa",
+						"keyVerifyHelp": "Mở nơi bạn đã lưu khóa và dán vào đây để xác nhận bạn có một bản sao dùng được.",
+						"keyPlaceholder": "Khóa khôi phục",
+						"keyAcknowledge": "Tôi hiểu rằng nếu làm mất khóa này, tôi sẽ không thể khôi phục các bản sao lưu đám mây.",
+						"keyMismatch": "Không khớp với khóa khôi phục của bạn. Hãy hiển thị lại khóa và lưu một bản sao mới.",
+						"keyAckRequired": "Đánh dấu vào ô để xác nhận bạn đã hiểu.",
+						"toolsMissing": "Sao lưu đám mây cần mongodump và mongorestore, nhưng không tìm thấy chúng trên máy chủ này.",
+						"toolsMac": "Trên macOS, chạy: brew install mongodb/brew/mongodb-database-tools",
+						"toolsLink": "Tải MongoDB Database Tools cho Linux",
+						"toolsPath": "Nếu chúng được cài ở nơi khác, hãy đặt CONNECT_MONGODUMP_BIN và CONNECT_MONGORESTORE_BIN. Thông báo này sẽ biến mất trong vòng một phút sau khi tìm thấy công cụ.",
+						"runFull": "Sao lưu ngay",
+						"runConfig": "Chỉ sao lưu cấu hình",
+						"kind": {
+							"full": "Toàn bộ cơ sở dữ liệu",
+							"config": "Chỉ cấu hình"
+						},
+						"progress": {
+							"idle": "Không hoạt động",
+							"finished": {
+								"backup": {
+									"ok": "Sao lưu hoàn tất",
+									"failed": "Sao lưu thất bại"
+								},
+								"restore": {
+									"ok": "Khôi phục hoàn tất",
+									"failed": "Khôi phục thất bại"
+								},
+								"verify": {
+									"ok": "Đã lưu khóa khôi phục",
+									"failed": "Kiểm tra khóa thất bại"
+								}
+							},
+							"queued": {
+								"backup": "Đã đưa tác vụ sao lưu vào hàng đợi",
+								"restore": "Đã đưa tác vụ khôi phục vào hàng đợi"
+							},
+							"checking": "Đang kiểm tra khóa của bạn…",
+							"restore": {
+								"downloading": "Bước 1/3: đang tải bản sao lưu",
+								"decrypting": "Bước 2/3: đang giải mã bản sao lưu",
+								"restoring": "Bước 3/3: đang khôi phục cơ sở dữ liệu"
+							},
+							"verify": {
+								"downloading": "Đang kiểm tra khóa: đang tải bản sao lưu {{attempt}}/{{attempts}}",
+								"decrypting": "Đang kiểm tra khóa: đang giải mã bản sao lưu {{attempt}}/{{attempts}}"
+							},
+							"backup": {
+								"dumping": "Bước 1/3: đang đọc và mã hóa cơ sở dữ liệu",
+								"uploading": "Bước 2/3: đang tải lên bản sao lưu đã mã hóa",
+								"saving": "Bước 3/3: đang lưu bản sao lưu vào tài khoản của bạn"
+							}
+						},
+						"progressWithPercent": "{{step}} ({{percent}}%)",
+						"progressWithSize": "{{step}} ({{size}})",
+						"lastBackupSucceeded": "Lần sao lưu gần nhất ({{date}}): thành công",
+						"lastBackupSucceededSize": "Lần sao lưu gần nhất ({{date}}): thành công · {{size}}",
+						"lastBackupFailed": "Lần sao lưu gần nhất ({{date}}): thất bại — {{error}}",
+						"lastRestoreSucceeded": "Lần khôi phục gần nhất ({{date}}): thành công",
+						"lastRestoreFailed": "Lần khôi phục gần nhất ({{date}}): thất bại — {{error}}",
+						"restore": {
+							"title": "Khôi phục bản sao lưu",
+							"description": "Tải bản sao lưu đã chọn, xác minh và giải mã trên máy chủ này, rồi thay thế cơ sở dữ liệu hiện tại.",
+							"empty": "Chưa có bản sao lưu đám mây nào đã được xác minh.",
+							"button": "Khôi phục",
+							"confirmTitle": "Khôi phục bản sao lưu từ {{date}} ({{kind}})?",
+							"confirmBody": "Thao tác này thay thế cơ sở dữ liệu hiện tại và không thể hoàn tác. Tài khoản người dùng cũng bị thay thế, vì vậy sau đó hãy đăng nhập bằng một tài khoản có trong bản sao lưu.",
+							"differentKey": "Khóa khác",
+							"expires": "Bị xóa sau {{date}}"
+						}
+					},
+					"schedule": {
+						"title": "Sao lưu theo lịch",
+						"description": "Tự động chạy sao lưu đám mây được mã hóa. Bản đầu tiên bắt đầu ngay khi bạn bật tính năng này; nếu đến lịch mà đang có sao lưu hoặc khôi phục khác chạy, lần đó sẽ bị bỏ qua cho đến chu kỳ tiếp theo.",
+						"interval": "Sao lưu mỗi",
+						"kind": "Loại sao lưu"
+					},
+					"recoveryKey": {
+						"title": "Khóa khôi phục",
+						"description": "Mã hóa các bản sao lưu đám mây trên máy chủ này. Khóa không bao giờ rời khỏi máy chủ này, và nếu thiếu nó thì không thể khôi phục các bản sao lưu.",
+						"set": "Máy chủ này đã có khóa khôi phục."
+					},
+					"unenroll": {
+						"title": "Gỡ đăng ký",
+						"description": "Ngắt kết nối bản cài đặt này khỏi Checkmate Connect và xóa thông tin xác thực cục bộ. Việc giám sát cục bộ không bị ảnh hưởng.",
+						"button": "Gỡ đăng ký"
+					}
+				},
+				"about": {
+					"title": "Giới thiệu",
+					"developedBy": "Phát triển bởi Bluewave Labs"
+				},
+				"validation": {
+					"errorMessage": "Vui lòng sửa các lỗi xác thực sau:"
+				},
+				"heartbeatKey": {
+					"title": "Khóa ping heartbeat",
+					"description": "Khóa dùng để ping các trình giám sát heartbeat.",
+					"noKey": "Chưa có khóa. Hãy tạo một khóa để bắt đầu gửi ping heartbeat.",
+					"keySet": "Đã đặt khóa. Xoay vòng khóa để nhận khóa mới mà bạn có thể sao chép.",
+					"generate": "Tạo khóa",
+					"rotate": "Xoay vòng khóa",
+					"rotateConfirmTitle": "Xoay vòng khóa ping heartbeat?",
+					"rotateConfirmBody": "Khóa hiện tại sẽ ngừng hoạt động ngay lập tức. Mọi tác vụ ping tới trình giám sát heartbeat trong nhóm này đều phải được cập nhật.",
+					"keyLabel": "Khóa ping",
+					"copyNow": "Hãy sao chép khóa này ngay. Khóa sẽ không hiển thị lại."
+				}
+			},
+			"header": {
+				"title": "Cài đặt",
+				"description": "Cấu hình SMTP, tích hợp, lưu trữ và hành vi ứng dụng toàn cục."
+			}
+		},
+		"statusPages": {
+			"deleteSuccess": "Đã xóa trang trạng thái thành công",
+			"rangeSelectorAria": "Khoảng thời gian lịch sử",
+			"range": {
+				"latest": "Mới nhất",
+				"30d": "30 ngày",
+				"60d": "60 ngày",
+				"90d": "90 ngày"
+			},
+			"fallback": {
+				"title": "Chưa có trang trạng thái",
+				"actionButton": "Tạo trang trạng thái!",
+				"description": "Công bố một trang công khai cho khách hàng và các bên liên quan thấy thời gian hoạt động theo thời gian thực và lịch sử sự cố."
+			},
+			"monitorsList": {
+				"chartTypeHeatmap": "Bản đồ nhiệt",
+				"chartTypeHistogram": "Biểu đồ cột",
+				"noData": "Không có dữ liệu",
+				"infrastructure": {
+					"title": "Hạ tầng",
+					"cpu": "CPU",
+					"memory": "RAM",
+					"memoryText": "Bộ nhớ",
+					"disk": "Ổ đĩa",
+					"usage": "Sử dụng",
+					"used": "Đã dùng",
+					"total": "Tổng"
+				},
+				"uptime": {
+					"title": "Thời gian hoạt động",
+					"responseTime": "Thời gian phản hồi"
+				},
+				"chart": {
+					"avg": "TB {{value}}",
+					"downTooltip": "Ngừng hoạt động",
+					"heatmapAria": "Bản đồ nhiệt thời gian phản hồi",
+					"dayAria": "{{date}}, thời gian hoạt động {{uptime}}",
+					"dayUptime": "Thời gian hoạt động: {{uptime}} ({{upChecks}}/{{totalChecks}} lần kiểm tra)",
+					"dayAvgResponse": "Phản hồi TB: {{value}}",
+					"max": "tối đa {{value}}"
+				},
+				"status": {
+					"breached": "Vượt ngưỡng",
+					"down": "Ngừng hoạt động",
+					"initializing": "Đang khởi tạo",
+					"maintenance": "Bảo trì",
+					"paused": "Tạm dừng",
+					"up": "Hoạt động"
+				},
+				"incidents": {
+					"modalTitle": "Sự cố ngày {{date}}",
+					"loading": "Đang tải...",
+					"noIncidents": "Không có sự cố nào được báo cáo trong ngày này.",
+					"ongoing": "Đang diễn ra",
+					"errorLoading": "Không thể tải sự cố."
+				}
+			},
+			"statusBar": {
+				"allDown": "Tất cả hệ thống đều ngừng hoạt động",
+				"allUp": "Tất cả hệ thống đang hoạt động",
+				"degraded": "Một số hệ thống đang gặp sự cố",
+				"unknown": "Không thể xác định trạng thái hệ thống",
+				"allBreached": "Tất cả hệ thống đã vượt ngưỡng",
+				"allMaintenance": "Tất cả hệ thống đang bảo trì",
+				"allPaused": "Tất cả hệ thống đã tạm dừng",
+				"allInitializing": "Tất cả hệ thống đang khởi tạo",
+				"breachedAndDown": "Một số hệ thống đã vượt ngưỡng và đang ngừng hoạt động",
+				"breached": "Một số hệ thống đã vượt ngưỡng",
+				"maintenanceAndDown": "Một số hệ thống ngừng hoạt động trong quá trình bảo trì",
+				"maintenance": "Một số hệ thống đang bảo trì",
+				"partiallyPaused": "Một số hệ thống đã tạm dừng",
+				"initializing": "Một số hệ thống đang khởi tạo",
+				"noMonitors": "Chưa cấu hình màn hình giám sát nào",
+				"monitoringSummary": "Đang giám sát {{count}} dịch vụ · Cập nhật mỗi 10 giây",
+				"monitoringSummary_other": "Đang giám sát {{count}} dịch vụ · Cập nhật mỗi 10 giây"
+			},
+			"table": {
+				"headers": {
+					"name": "Tên trang trạng thái",
+					"url": "URL công khai"
+				},
+				"published": "Đã xuất bản",
+				"unpublished": "Chưa xuất bản"
+			},
+			"title": "Trang trạng thái",
+			"details": {
+				"empty": {
+					"title": "Chưa có gì ở đây",
+					"addMonitor": "Thêm trình giám sát để bắt đầu"
+				},
+				"notFound": {
+					"title": "Không tìm thấy trang trạng thái",
+					"description": "Trang này không tồn tại hoặc chưa được xuất bản."
+				}
+			},
+			"form": {
+				"access": {
+					"title": "Truy cập",
+					"description": "Nếu trang trạng thái đã sẵn sàng, bạn có thể đánh dấu là đã xuất bản.",
+					"option": {
+						"published": {
+							"name": "Đã xuất bản và hiển thị công khai"
+						}
+					}
+				},
+				"basicInfo": {
+					"title": "Thông tin cơ bản",
+					"description": "Xác định tên công ty và tên miền phụ mà trang trạng thái trỏ đến.",
+					"option": {
+						"name": {
+							"label": "Tên công ty",
+							"placeholder": "Acme Inc."
+						},
+						"url": {
+							"label": "Địa chỉ trang trạng thái",
+							"placeholder": "my-status-page"
+						},
+						"customDomain": {
+							"label": "Tên miền tùy chỉnh",
+							"placeholder": "status.example.com",
+							"helper": "Không bắt buộc. Trỏ bản ghi DNS về phiên bản Checkmate này để phục vụ trang trạng thái tại tên miền của riêng bạn."
+						}
+					}
+				},
+				"monitors": {
+					"title": "Trình giám sát",
+					"description": "Chọn trình giám sát hiển thị trên trang trạng thái.",
+					"noMonitors": "Chưa chọn trình giám sát",
+					"option": {
+						"monitors": {
+							"label": "Chọn trình giám sát",
+							"placeholder": "Tìm kiếm và chọn trình giám sát..."
+						}
+					}
+				},
+				"timezone": {
+					"title": "Múi giờ",
+					"description": "Chọn múi giờ hiển thị cho trang trạng thái.",
+					"option": {
+						"timezone": {
+							"label": "Múi giờ",
+							"placeholder": "Chọn múi giờ..."
+						}
+					}
+				},
+				"appearance": {
+					"title": "Giao diện",
+					"description": "Xác định giao diện mặc định cho trang trạng thái công khai.",
+					"option": {
+						"logo": {
+							"label": "Logo"
+						},
+						"color": {
+							"label": "Màu thương hiệu"
+						}
+					}
+				},
+				"features": {
+					"title": "Tính năng",
+					"description": "Cấu hình thông tin hiển thị trên trang trạng thái.",
+					"option": {
+						"showCharts": {
+							"label": "Hiển thị biểu đồ thời gian phản hồi"
+						},
+						"showUptimePercentage": {
+							"label": "Hiển thị phần trăm thời gian hoạt động"
+						},
+						"showAdminLoginLink": {
+							"label": "Hiển thị liên kết đăng nhập quản trị"
+						},
+						"showInfrastructure": {
+							"label": "Hiển thị số liệu hạ tầng"
+						}
+					}
+				},
+				"theme": {
+					"description": "Chọn kiểu hiển thị cho trang trạng thái công khai của bạn.",
+					"label": "Chủ đề",
+					"options": {
+						"bold": {
+							"description": "Kiểu chữ lớn và khoảng cách tự tin. Tuyệt vời cho các trang tập trung vào thương hiệu.",
+							"name": "Đậm"
+						},
+						"editorial": {
+							"description": "Tiêu đề serif và dải phân cách mỏng. Đặc biệt và tĩnh lặng.",
+							"name": "Biên tập"
+						},
+						"minimal": {
+							"name": "Tối giản",
+							"description": "Phẳng, tập trung và gọn gàng, chỉ với những gì thiết yếu."
+						},
+						"modern": {
+							"description": "Chất lượng SaaS với chấm trạng thái nhấp nháy và thẻ mờ dần nhẹ nhàng.",
+							"name": "Hiện đại"
+						},
+						"refined": {
+							"description": "Sạch sẽ, chuyên nghiệp, gần với giao diện Checkmate cổ điển.",
+							"name": "Tinh tế"
+						}
+					},
+					"title": "Chủ đề trang"
+				},
+				"themeMode": {
+					"auto": "Tự động (theo thiết bị của khách)",
+					"dark": "Chỉ tối",
+					"label": "Chế độ chủ đề",
+					"light": "Chỉ sáng"
+				},
+				"customCSS": {
+					"title": "CSS tùy chỉnh",
+					"description": "Thêm CSS tùy chỉnh để tinh chỉnh giao diện trang trạng thái công khai của bạn.",
+					"option": {
+						"customCSS": {
+							"label": "CSS tùy chỉnh",
+							"placeholder": "footer { display: none; }"
+						}
+					}
+				}
+			},
+			"header": {
+				"title": "Trang trạng thái",
+				"description": "Công bố các trang công khai cho khách hàng và các bên liên quan thấy thời gian hoạt động theo thời gian thực và lịch sử sự cố."
+			},
+			"preview": {
+				"title": "Xem trước trang trạng thái"
+			},
+			"editorial": {
+				"allUp": "Tất cả các hệ thống đang hoạt động bình thường.",
+				"reportTitle": "Báo cáo dịch vụ"
+			},
+			"footer": {
+				"poweredBy": "Được cung cấp bởi"
+			}
+		},
+		"uptime": {
+			"filters": {
+				"search": {
+					"placeholder": "Tìm kiếm trình giám sát..."
+				},
+				"activeTags": "Thẻ đang chọn"
+			},
+			"table": {
+				"headers": {
+					"responseTime": "Thời gian phản hồi",
+					"uptime": "Thời gian hoạt động %"
+				}
+			},
+			"fallback": {
+				"actionButton": "Tạo trình giám sát!",
+				"title": "Chưa có trình giám sát uptime",
+				"description": "Theo dõi các endpoint HTTP, ping, container và cổng — nhận cảnh báo ngay khi có sự cố."
+			},
+			"header": {
+				"title": "Trình giám sát uptime",
+				"description": "Theo dõi các endpoint HTTP, ping, container và cổng — nhận cảnh báo ngay khi có sự cố."
+			},
+			"details": {
+				"heartbeat": {
+					"title": "URL heartbeat",
+					"description": "Cho tác vụ của bạn gọi URL này mỗi lần chạy. Nếu không có yêu cầu nào trong khoảng thời gian cảnh báo, monitor sẽ chuyển sang ngừng hoạt động.",
+					"pingUrl": "URL ping",
+					"examplesTitle": "Các cách gửi ping",
+					"examplesDescription": "Chọn cách phù hợp với tác vụ của bạn. Mỗi ví dụ là một lệnh hoàn chỉnh, nên bạn chỉ cần một.",
+					"examples": {
+						"post": "Ping khi thành công",
+						"cron": "Ping sau khi cron job chạy thành công",
+						"exitCode": "Báo mã thoát của tác vụ (0 là hoạt động, giá trị khác là ngừng hoạt động)",
+						"fail": "Báo lỗi",
+						"duration": "Báo cáo mã thoát và thời gian chạy của tác vụ"
+					},
+					"options": {
+						"title": "Tạo URL ping",
+						"description": "Thêm bất kỳ phần nào sau đây vào cuối URL ping:",
+						"fail": "ghi nhận một lỗi",
+						"exitCode": "ghi nhận mã thoát: 0 là hoạt động, giá trị khác là ngừng hoạt động",
+						"duration": "ghi nhận thời gian chạy của tác vụ, tính bằng mili giây",
+						"msg": "đính kèm một thông điệp vào lần kiểm tra",
+						"combine": "Dùng /fail hoặc mã thoát, không dùng cả hai. Tham số truy vấn dùng được với mọi URL và có thể nối bằng &, ví dụ /1?duration=5000&msg=disk%20full."
+					},
+					"keyHint": "Thay <pingKey> bằng khóa ping của nhóm bạn.",
+					"keyLink": "Quản lý tại Cài đặt → Giám sát"
+				}
+			}
+		},
+		"docker": {
+			"table": {
+				"headers": {
+					"host": "Máy chủ",
+					"containers": "Container"
+				},
+				"containersRunning": "{{running}} trên {{total}} đang chạy"
+			},
+			"header": {
+				"title": "Trình giám sát Docker",
+				"description": "Giám sát các máy chủ Docker của bạn và mọi container đang chạy trên đó."
+			},
+			"fallback": {
+				"title": "Chưa có trình giám sát Docker nào",
+				"description": "Thêm một máy chủ Docker để giám sát các container của nó.",
+				"actionButton": "Tạo trình giám sát"
+			},
+			"container": {
+				"header": {
+					"title": "Chi tiết container",
+					"description": "Trạng thái, mức sử dụng tài nguyên và nhật ký của container này."
+				},
+				"tabs": {
+					"overview": "Tổng quan",
+					"logs": "Nhật ký"
+				},
+				"logs": {
+					"recentLines": "{{count}} dòng gần đây",
+					"loading": "Đang tải...",
+					"updatedSecondsAgo": "Cập nhật {{count}} giây trước",
+					"updatedMinutesAgo": "Cập nhật {{count}} phút trước",
+					"skipped": "Một số mục nhật ký đã bị bỏ qua",
+					"loadOlder": "Tải nhật ký cũ hơn",
+					"loadingOlder": "Đang tải...",
+					"noOlder": "Điểm bắt đầu của nhật ký được lưu",
+					"loadError": "Không thể tải nhật ký",
+					"loadOlderError": "Không thể tải nhật ký cũ hơn",
+					"empty": {
+						"title": "Chưa thu thập được nhật ký nào",
+						"description": "Các dòng sẽ xuất hiện ở đây sau lần kiểm tra tiếp theo. Chỉ đầu ra được ghi kể từ khi bật thu thập mới được lưu."
+					},
+					"disabled": {
+						"title": "Việc thu thập nhật ký đang tắt cho máy chủ này",
+						"description": "Bật nhật ký container trong cài đặt trình giám sát để bắt đầu thu thập.",
+						"action": "Cấu hình trình giám sát"
+					},
+					"forbidden": {
+						"title": "Bạn không có quyền truy cập nhật ký container",
+						"description": "Chỉ quản trị viên mới xem được nhật ký. Hãy hỏi quản trị viên để được cấp quyền nếu bạn cần xem."
+					}
+				}
+			},
+			"host": {
+				"statBoxes": {
+					"containers": "Container",
+					"running": "Đang chạy",
+					"stopped": "Đã dừng",
+					"unhealthy": "Không khỏe"
+				},
+				"table": {
+					"headers": {
+						"container": "Container",
+						"cpu": "CPU",
+						"memory": "Bộ nhớ"
+					}
+				}
+			}
+		},
+		"dashboard": {
+			"noData": "Hiện không có dữ liệu.",
+			"monitorStatus": {
+				"ofUp": "trên {{total}} đang hoạt động"
+			},
+			"cards": {
+				"monitorStatus": "Trạng thái trình giám sát",
+				"currentlyDown": "Hiện đang ngừng hoạt động",
+				"uptime": "Thời gian hoạt động",
+				"monitorsByType": "Trình giám sát theo loại",
+				"diagnostic": "Chẩn đoán Checkmate",
+				"queue": "Hàng đợi"
+			},
+			"uptimeCard": {
+				"toggleSortOrder": "Đổi thứ tự sắp xếp"
+			},
+			"currentlyDown": {
+				"empty": "Hiện không có trình giám sát nào ngừng hoạt động."
+			},
+			"diagnostic": {
+				"version": "Phiên bản",
+				"updateAvailable": "Đã có {{version}}",
+				"heapUsage": "Mức dùng heap",
+				"cpuUsage": "Mức dùng CPU",
+				"eventLoopDelay": "Độ trễ vòng lặp sự kiện",
+				"dbSize": "Kích thước cơ sở dữ liệu",
+				"dbOperations": "Thao tác cơ sở dữ liệu",
+				"dbOperationsSummary": "{{reads}} lượt đọc/giây · {{writes}} lượt ghi/giây"
+			},
+			"queue": {
+				"jobs": "Tác vụ",
+				"activeJobs": "Tác vụ đang chạy",
+				"failingJobs": "Tác vụ lỗi",
+				"workers": "Worker",
+				"overdueChecks": "Kiểm tra quá hạn"
+			},
+			"header": {
+				"title": "Bảng điều khiển",
+				"description": "Xem mọi loại trình giám sát ở cùng một nơi và phát hiện điều cần chú ý."
+			},
+			"editCards": "Chỉnh sửa thẻ",
+			"editCardsModal": {
+				"title": "Thẻ bảng điều khiển",
+				"description": "Chọn các thẻ sẽ hiển thị trên bảng điều khiển của bạn.",
+				"groups": {
+					"uptime": "Thời gian hoạt động"
+				},
+				"done": "Xong"
+			},
+			"arrange": {
+				"start": "Sắp xếp",
+				"done": "Xong",
+				"reset": "Đặt lại thứ tự",
+				"handle": "Kéo để di chuyển {{card}}"
+			}
+		}
+	}
+}

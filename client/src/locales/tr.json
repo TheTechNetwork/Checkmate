@@ -1,516 +1,2660 @@
 {
-  "dontHaveAccount": "Hesabınız yok mu",
-  "doNotHaveAccount": "Hesabınız yok mu?",
-  "registerHere": "Buradan kayıt olun",
-  "email": "E-posta",
-  "forgotPassword": "Parolamı unuttum",
-  "password": "Parola",
-  "signUp": "Kayıt Ol",
-  "submit": "Gönder",
-  "title": "Başlık",
-  "continue": "Devam Et",
-  "enterEmail": "E-posta adresinizi girin",
-  "authLoginTitle": "Giriş Yap",
-  "authLoginEnterPassword": "Parolanızı girin",
-  "commonPassword": "Parola",
-  "commonBack": "Geri",
-  "authForgotPasswordTitle": "Parolanızı mı unuttunuz?",
-  "authForgotPasswordResetPassword": "Parola sıfırla",
-  "authForgotPasswordInstructions": "Endişelenmeyin, size sıfırlama talimatlarını göndereceğiz.",
-  "createPassword": "Parolanızı oluşturun",
-  "createAPassword": "Parola",
-  "authRegisterAlreadyHaveAccount": "Zaten hesabınız var mı?",
-  "authRegisterLoginLink": "Giriş Yap",
-  "commonAppName": "Checkmate",
-  "welcomeBack": "Tekrar hoş geldiniz! Başarıyla giriş yaptınız.",
-  "authLoginEnterEmail": "E-posta adresinizi girin",
-  "authRegisterTitle": "Hesap oluştur",
-  "authRegisterStepOneTitle": "Hesabınızı oluşturun",
-  "authRegisterStepOneDescription": "Başlamak için bilgilerinizi girin",
-  "authRegisterStepTwoTitle": "Profilinizi ayarlayın",
-  "authRegisterStepTwoDescription": "Kendiniz hakkında daha fazla bilgi verin",
-  "authRegisterStepThreeTitle": "Neredeyse bitti!",
-  "authRegisterStepThreeDescription": "Bilgilerinizi gözden geçirin",
-  "authForgotPasswordDescription": "Endişelenmeyin, size sıfırlama talimatlarını göndereceğiz.",
-  "authForgotPasswordSendInstructions": "Talimatları gönder",
-  "authForgotPasswordBackTo": "Geri dön",
-  "authCheckEmailTitle": "E-postanızı kontrol edin",
-  "authCheckEmailDescription": "{{email}} adresine şifre sıfırlama bağlantısı gönderdik",
-  "authCheckEmailResendEmail": "E-postayı yeniden gönder",
-  "authCheckEmailBackTo": "Geri dön",
-  "goBackTo": "Geri dön",
-  "authCheckEmailDidntReceiveEmail": "E-posta almadınız mı?",
-  "authCheckEmailClickToResend": "Yeniden göndermek için tıklayın",
-  "authSetNewPasswordTitle": "Yeni şifre belirle",
-  "authSetNewPasswordDescription": "Yeni şifreniz daha önce kullanılan şifrelerden farklı olmalıdır.",
-  "authSetNewPasswordNewPassword": "Yeni şifre",
-  "authSetNewPasswordConfirmPassword": "Parolayı onayla",
-  "confirmPassword": "Onaylamak için parolayı tekrar girin",
-  "confirmNewPasswordPlaceholder": "Yeni parolanızı onaylayın",
-  "authSetNewPasswordResetPassword": "Parola sıfırla",
-  "authSetNewPasswordBackTo": "Geri dön",
-  "authPasswordMustBeAtLeast": "En az",
-  "authPasswordCharactersLong": "8 karakter uzunluğunda olmalı",
-  "authPasswordMustContainAtLeast": "En az içermeli",
-  "authPasswordSpecialCharacter": "bir özel karakter",
-  "authPasswordOneNumber": "bir rakam",
-  "authPasswordUpperCharacter": "bir büyük harf",
-  "authPasswordLowerCharacter": "bir küçük harf",
-  "authPasswordConfirmAndPassword": "Onay şifresi ve şifre",
-  "authPasswordMustMatch": "Parolalar eşleşmelidir",
-  "authRegisterCreateAccount": "Hesap oluşturmak için devam et",
-  "authRegisterCreateSuperAdminAccount": "Super admin hesabınızı oluşturmak için devam edin",
-  "authRegisterSignUpWithEmail": "E-posta ile kayıt ol",
-  "authRegisterBySigningUp": "Kayıt olarak, aşağıdaki şartları kabul ediyorsunuz:",
-  "distributedStatusHeaderText": "Gerçek zamanlı, Gerçek cihazlar kapsamı",
-  "distributedStatusSubHeaderText": "Dünya çapında milyonlarca cihaz tarafından desteklenen sistem performansını küresel bölgeye, ülkeye veya şehre göre görüntüleyin",
-  "settingsGeneralSettings": "Genel ayarlar",
-  "settingsDisplayTimezone": "Görüntüleme saat dilimi",
-  "settingsDisplayTimezoneDescription": "Uygulama genelinde tarih ve saatlerin görüntülenmesi için kullanılacak saat dilimini seçin.",
-  "settingsAppearance": "Görünüm",
-  "settingsAppearanceDescription": "Açık ve koyu mod arasında geçiş yapın veya kullanıcı arayüzü dilini değiştirin",
-  "settingsThemeMode": "Tema",
-  "settingsThemeModeLight": "Açık",
-  "settingsThemeModeDark": "Koyu",
-  "settingsLanguage": "Dil",
-  "settingsDistributedUptime": "Dağıtılmış çalışma süresi",
-  "settingsDistributedUptimeDescription": "Dağıtılmış çalışma süresi izlemeyi etkinleştirin/devre dışı bırakın.",
-  "settingsEnabled": "Etkin",
-  "settingsDisabled": "Devre dışı",
-  "settingsHistoryAndMonitoring": "İzleme geçmişi",
-  "settingsHistoryAndMonitoringDescription": "Geçmiş verileri ne kadar süre saklamak istediğinizi tanımlayın. Ayrıca mevcut tüm verileri temizleyebilirsiniz.",
-  "settingsTTLLabel": "İzleme geçmişini saklamak istediğiniz gün sayısı.",
-  "settingsTTLOptionalLabel": "Sınırsız için 0",
-  "settingsClearAllStats": "Tüm istatistikleri temizle. Bu geri alınamaz.",
-  "settingsClearAllStatsButton": "Tüm istatistikleri temizle",
-  "settingsClearAllStatsDialogTitle": "Tüm istatistikleri temizlemek istiyor musunuz?",
-  "settingsClearAllStatsDialogDescription": "Kaldırıldıktan sonra, izleme geçmişi ve istatistikleri geri alınamaz.",
-  "settingsClearAllStatsDialogConfirm": "Evet, tüm istatistikleri temizle",
-  "settingsClearAllStatsDialogCancel": "İptal",
-  "settingsDemoMonitors": "Demo monitörler",
-  "settingsDemoMonitorsDescription": "Gösterim amaçlı örnek monitörler ekleyin.",
-  "settingsAddDemoMonitors": "Demo monitörler ekleniyor",
-  "settingsAddDemoMonitorsButton": "Demo monitörler ekle",
-  "settingsSystemReset": "Sistem sıfırlama",
-  "settingsSystemResetDescription": "Sisteminizden tüm monitörleri kaldırın.",
-  "settingsRemoveAllMonitors": "Tüm monitörler kaldırılıyor",
-  "settingsRemoveAllMonitorsButton": "Tüm monitörleri kaldır",
-  "settingsRemoveAllMonitorsDialogTitle": "Tüm monitörleri kaldırmak istiyor musunuz?",
-  "settingsRemoveAllMonitorsDialogConfirm": "Evet, tüm monitörleri kaldır",
-  "settingsWallet": "Cüzdan",
-  "settingsWalletDescription": "Cüzdanınızı buradan bağlayın. Bu, Dağıtılmış Çalışma Süresi monitörünün küresel olarak birden çok düğüme bağlanması için gereklidir.",
-  "settingsAbout": "Hakkında",
-  "settingsDevelopedBy": "Bluewave Labs tarafından geliştirilmiştir.",
-  "settingsSave": "Kaydet",
-  "settingsSuccessSaved": "Ayarlar başarıyla kaydedildi",
-  "settingsFailedToSave": "Ayarlar kaydedilemedi",
-  "settingsStatsCleared": "İstatistikler başarıyla temizlendi",
-  "settingsFailedToClearStats": "İstatistikler temizlenemedi",
-  "settingsDemoMonitorsAdded": "Demo monitörler başarıyla eklendi",
-  "settingsFailedToAddDemoMonitors": "Demo monitörler eklenemedi",
-  "settingsMonitorsDeleted": "Tüm monitörler başarıyla silindi",
-  "settingsFailedToDeleteMonitors": "Monitörler silinemedi",
-  "backendUnreachable": "Sunucu Bağlantı Hatası",
-  "backendUnreachableMessage": "Sunucuya bağlanamıyoruz. Lütfen internet bağlantınızı kontrol edin veya sorun devam ederse dağıtım yapılandırmanızı doğrulayın.",
-  "backendUnreachableError": "Sunucuya bağlanılamıyor. Lütfen daha sonra tekrar deneyin.",
-  "retryConnection": "Bağlantıyı Yeniden Dene",
-  "retryingConnection": "Bağlanıyor...",
-  "backendReconnected": "Sunucuya başarıyla yeniden bağlandı.",
-  "backendStillUnreachable": "Sunucu hala erişilemez durumda. Lütfen daha sonra tekrar deneyin.",
-  "backendConnectionError": "Sunucuya bağlanırken hata oluştu. Lütfen ağ bağlantınızı kontrol edin.",
-  "starPromptTitle": "Checkmate yıldızla değerlendirin",
-  "starPromptDescription": "En son sürümleri görün ve GitHub'daki topluluğun büyümesine yardımcı olun",
-  "https": "HTTPS",
-  "http": "HTTP",
-  "monitor": "monitör",
-  "aboutus": "Hakkımızda",
-
-  "now": "Şimdi",
-  "delete": "Sil",
-  "configure": "Yapılandır",
-  "networkError": "Ağ hatası",
-  "responseTime": "Yanıt süresi",
-  "ms": "ms",
-  "bar": "Çubuk",
-  "area": "Alan",
-  "country": "ÜLKE",
-  "city": "ŞEHİR",
-  "response": "YANIT",
-  "checkConnection": "Lütfen bağlantınızı kontrol edin",
-  "passwordreset": "Parola Sıfırlama",
-  "authRegisterStepOnePersonalDetails": "Kişisel bilgilerinizi girin",
-  "authCheckEmailOpenEmailButton": "Eposta uygulamasını aç",
-  "authNewPasswordConfirmed": "Parolanız başarıyla sıfırlandı. Otomatik olarak giriş yapmak için aşağıya tıklayın.",
-  "monitorStatusUp": "Monitör {name} ({url}) ayakta ve yanıt veriyor",
-  "monitorStatusDown": "Monitör {name} ({url}) yanıt vermiyor",
-  "webhookSendSuccess": "Web kanca bildirimi başarıyla gönderildi",
-  "webhookSendError": "Web kanca bildirimi bu platforma gönderilemedi: {platform}",
-  "webhookUnsupportedPlatform": "Desteklenmeyen platform: {platform}",
-  "distributedRightCategoryTitle": "Monitör",
-  "distributedStatusServerMonitors": "Sunucu monitörleri",
-  "distributedStatusServerMonitorsDescription": "İlgili sunucuların monitör durumları",
-  "distributedUptimeCreateSelectURL": "Burada sunucu adresini (URL) ve monitör türünü girebilirsiniz.",
-  "distributedUptimeCreateChecks": "Yapılacak kontroller",
-  "distributedUptimeCreateChecksDescription": "Adresi girdikten sonra kontrol ekleyebilir ya da çıkartabilirsiniz.",
-  "distributedUptimeCreateIncidentNotification": "Olay bildirimleri",
-  "distributedUptimeCreateIncidentDescription": "Bir olay olduğunda kullanıcıları bilgilendir.",
-  "distributedUptimeCreateAdvancedSettings": "Gelişmiş ayarlar",
-  "distributedUptimeDetailsNoMonitorHistory": "Bu monitör için henüz bir denetim günlüğü oluşturulmadı.",
-  "distributedUptimeDetailsFooterHeading": "UpRock & Bluewave Labs tarafından geliştirildi",
-  "distributedUptimeDetailsFooterBuilt": "Altyapı",
-  "distributedUptimeDetailsFooterSolana": "Solana",
-  "distributedUptimeDetailsMonitorHeader": "Depin Destekli Dağıtık Kesintisizlik İzleme",
-  "distributedUptimeDetailsStatusHeaderUptime": "Erişilebilirlik",
-  "distributedUptimeDetailsStatusHeaderLastUpdate": "Son güncelleme",
-  "notifications": {
-    "enableNotifications": "{{platform}} bildirimlerini etkinleştir",
-    "testNotification": "Bildirimi test et",
-    "addOrEditNotifications": "Bildirimleri ekle ya da düzenle",
-    "slack": {
-      "label": "Slack",
-      "description": "Slack bildirimlerini etkinleştirmek için bir Slack uygulaması oluşturun ve gelen web kancalarını etkinleştirin. Daha sonra, webhook URL’sini buraya girmeniz yeterlidir.\n\n\n\n\n\n",
-      "webhookLabel": "Web kanca URL:",
-      "webhookPlaceholder": "https://hooks.slack.com/services/...",
-      "webhookRequired": ""
-    },
-    "discord": {
-      "label": "Discord",
-      "description": "Checkmate’ten Discord bildirimleri aracılığıyla bir Discord kanalına veri göndermek için Discord’un gelen web kancaları özelliğini kullanabilirsiniz.\n\n\n\n\n\n\n\n",
-      "webhookLabel": "Discord web kanca URL",
-      "webhookPlaceholder": "https://discord.com/api/webhooks/...",
-      "webhookRequired": ""
-    },
-    "telegram": {
-      "label": "Telegram",
-      "description": "Telegram bildirimlerini etkinleştirmek için, Telegram botlarını oluşturup yönetmek için kullanılan resmi bot BotFather ile bir Telegram botu oluşturun. Daha sonra, API jetonunu (token) ve sohbet kimliğini (chat ID) alın ve buraya yazın.",
-      "tokenLabel": "Bot jetonu (token)",
-      "tokenPlaceholder": "123456:ABC-DEF1234ghIkl-zyx57W2v1u123ew11",
-      "chatIdLabel": "Sohbet ID",
-      "chatIdPlaceholder": "-1001234567890",
-      "fieldsRequired": ""
-    },
-    "webhook": {
-      "label": "Web kancaları",
-      "description": "Olaylar meydana geldiğinde bildirim almak için özel bir web kancası ayarlayabilirsiniz.",
-      "urlLabel": "Web kanca URL:",
-      "urlPlaceholder": "https://sunucu-adresiniz.com/webhook",
-      "urlRequired": ""
-    },
-    "testNotificationDevelop": "Test bildirimi 2",
-    "integrationButton": "Bildirim Entegrasyonu",
-    "testSuccess": "",
-    "testFailed": "",
-    "unsupportedType": "",
-    "networkError": ""
-  },
-  "testLocale": "TEST13 UPLOAD",
-  "add": "Ekle",
-  "monitors": "Monitörler",
-  "distributedUptimeStatusCreateStatusPage": "durum sayfası",
-  "distributedUptimeStatusCreateStatusPageAccess": "Erişim",
-  "distributedUptimeStatusCreateStatusPageReady": "Durum sayfanız hazırsa yayınlayabilirsiniz.",
-  "distributedUptimeStatusBasicInfoHeader": "Temel bilgiler",
-  "distributedUptimeStatusBasicInfoDescription": "",
-  "distributedUptimeStatusLogoHeader": "Logo",
-  "distributedUptimeStatusLogoDescription": "Durum sayfanız için bir logo yükleyin",
-  "distributedUptimeStatusLogoUploadButton": "Logo yükle",
-  "distributedUptimeStatusStandardMonitorsHeader": "Standart monitörler",
-  "distributedUptimeStatusStandardMonitorsDescription": "Durum sayfanıza standart monitörleri ekleyin.",
-  "distributedUptimeStatusCreateYour": "",
-  "distributedUptimeStatusEditYour": "",
-  "distributedUptimeStatusPublishedLabel": "Yayında ve herkes tarafından görülebilir",
-  "distributedUptimeStatusCompanyNameLabel": "Şirket adı",
-  "distributedUptimeStatusPageAddressLabel": "Durum sayfası adresi",
-  "distributedUptimeStatus30Days": "30 gün",
-  "distributedUptimeStatus60Days": "60 gün",
-  "distributedUptimeStatus90Days": "90 gün",
-  "distributedUptimeStatusPageNotSetUp": "Henüz bir durum sayfası oluşturulmadı.",
-  "distributedUptimeStatusContactAdmin": "Lütfen yöneticiniz ile görüşün",
-  "distributedUptimeStatusPageNotPublic": "Bu durum sayfası herkese açık değil",
-  "distributedUptimeStatusPageDeleteDialog": "Bu durum sayfasını silmek istiyor musunuz? ",
-  "distributedUptimeStatusPageDeleteConfirm": "Evet, durum sayfasını sil",
-  "distributedUptimeStatusPageDeleteDescription": "Silindiği zaman durum sayfalarını geri getiremezsiniz.",
-  "distributedUptimeStatusDevices": "Cihazlar",
-  "distributedUptimeStatusUpt": "UPT",
-  "distributedUptimeStatusUptBurned": "Yakılan UPT",
-  "distributedUptimeStatusUptLogo": "Upt Logo",
-  "incidentsTableNoIncidents": "Hiç olay kaydedilmedi",
-  "incidentsTablePaginationLabel": "olaylar",
-  "incidentsTableMonitorName": "Monitör adı",
-  "incidentsTableStatus": "Durum",
-  "incidentsTableDateTime": "Tarih ve saat",
-  "incidentsTableStatusCode": "Durum kodu",
-  "incidentsTableMessage": "Mesaj",
-  "incidentsOptionsHeader": "Servisler:",
-  "incidentsOptionsHeaderFilterBy": "Filtrele:",
-  "incidentsOptionsHeaderFilterAll": "Tümü",
-  "incidentsOptionsHeaderFilterDown": "Erişilemiyor",
-  "incidentsOptionsHeaderFilterCannotResolve": "Çözümlenemiyor",
-  "incidentsOptionsHeaderShow": "Göster:",
-  "incidentsOptionsHeaderLastHour": "Son saat",
-  "incidentsOptionsHeaderLastDay": "Son gün",
-  "incidentsOptionsHeaderLastWeek": "Son hafta",
-  "incidentsOptionsPlaceholderAllServers": "Tüm sunucular",
-  "infrastructureCreateYour": "",
-  "infrastructureCreateGeneralSettingsDescription": "",
-  "infrastructureServerRequirement": "",
-  "infrastructureCustomizeAlerts": "Alarmları özelleştir",
-  "infrastructureAlertNotificationDescription": "",
-  "infrastructureCreateMonitor": "Altyapı Monitörü oluştur",
-  "infrastructureProtocol": "Protokol",
-  "infrastructureServerUrlLabel": "Sunucu adresi",
-  "infrastructureDisplayNameLabel": "Görünen adı",
-  "infrastructureAuthorizationSecretLabel": "Kimlik denetimi parolası",
-  "gb": "GB",
-  "mb": "MB",
-  "mem": "Bellek",
-  "memoryUsage": "Bellek kullanımı",
-  "cpu": "CPU",
-  "cpuUsage": "CPU kullanımı",
-  "cpuTemperature": "CPU sıcaklığı",
-  "diskUsage": "Disk kullanımı",
-  "used": "Kullanılan",
-  "total": "Toplam",
-  "cores": "Çekirdek",
-  "frequency": "Frekans",
-  "status": "Durum",
-  "cpuPhysical": "CPU (fiziksel)",
-  "cpuLogical": "CPU (Mantıksal)",
-  "cpuFrequency": "CPU Frekansı",
-  "avgCpuTemperature": "Ortalama CPU Isısı",
-  "memory": "Bellek",
-  "disk": "Disk",
-  "uptime": "",
-  "os": "İşletim sistemi",
-  "host": "Makine",
-  "actions": "İşlemler",
-  "integrations": "Entegrasyonlar",
-  "integrationsPrism": "Prism'i favori servisinize bağlayın.",
-  "integrationsSlack": "Slack",
-  "integrationsSlackInfo": "",
-  "integrationsDiscord": "Discord",
-  "integrationsDiscordInfo": "",
-  "integrationsZapier": "Zapier",
-  "integrationsZapierInfo": "",
-  "commonSave": "Kaydet",
-  "commonSaving": "Kaydediliyor...",
-  "createYour": "",
-  "createMonitor": "Monitör oluştur",
-  "pause": "Beklet",
-  "resume": "Yeniden başlat",
-  "editing": "Düzenleniyor...",
-  "url": "URL",
-  "access": "Erişim",
-  "timezone": "Zaman dilimi",
-  "features": "Özellikler",
-  "administrator": "Yönetici misin?",
-  "loginHere": "Buradan giriş yap",
-  "displayName": "Görüntülenecek isim",
-  "urlMonitor": "Monitör edilecek URL",
-  "portToMonitor": "Monitör edilecek port",
-  "websiteMonitoring": "Web sitesi monitörü",
-  "websiteMonitoringDescription": "",
-  "pingMonitoring": "Ping monitörü",
-  "pingMonitoringDescription": "Sitenizin ayakta olup olmadığını denetleyin.",
-  "dockerContainerMonitoring": "Docker konteyner monitörü",
-  "dockerContainerMonitoringDescription": "Docker konteynerinizin ayakta olup olmadığını denetleyin.",
-  "portMonitoring": "Port monitörü",
-  "portMonitoringDescription": "Portunuzun açık olup olmadığını denetleyin.",
-  "createMaintenanceWindow": "Bakım aralığı oluşturun",
-  "createMaintenance": "Bakım oluştur",
-  "editMaintenance": "Bakımı düzenle",
-  "maintenanceWindowName": "Bakım aralığı adı",
-  "friendlyNameInput": "Görünen ad",
-  "friendlyNamePlaceholder": "__:__ saatinde __ dakika boyunca bakım var",
-  "maintenanceRepeat": "Bakım Tekrarı",
-  "maintenance": "bakım",
-  "duration": "Süre",
-  "addMonitors": "Monitör ekle",
-  "window": "pencere",
-  "cancel": "İptal",
-  "message": "Mesaj",
-  "low": "düşük",
-  "high": "yüksek",
-  "statusCode": "Durum kodu",
-  "date&Time": "",
-  "type": "",
-  "statusPageName": "",
-  "publicURL": "",
-  "repeat": "",
-  "edit": "",
-  "createA": "",
-  "remove": "",
-  "maintenanceWindowDescription": "",
-  "startTime": "Başlangıç saati",
-  "timeZoneInfo": "",
-  "monitorsToApply": "",
-  "nextWindow": "Sonraki pencere",
-  "notFoundButton": "",
-  "pageSpeedConfigureSettingsDescription": "",
-  "monitorDisplayName": "",
-  "whenNewIncident": "Yeni bir olay oluştuğunda,",
-  "notifySMS": "",
-  "notifyEmails": "",
-  "seperateEmails": "",
-  "checkFrequency": "Frekansı denetle",
-  "matchMethod": "",
-  "expectedValue": "Beklenen değer",
-  "deleteDialogTitle": "Gerçekten bu monitörü silmek istiyor musunuz?",
-  "deleteDialogDescription": "Bir kez silindiği zaman tekrar getiremezsiniz.",
-  "pageSpeedMonitor": "Sayfa Hızı Monitörü",
-  "shown": "",
-  "ago": "",
-  "companyName": "Firma adı",
-  "pageSpeedDetailsPerformanceReport": "",
-  "pageSpeedDetailsPerformanceReportCalculator": "Hesap makinesini gör",
-  "checkingEvery": "Denetleme sıklığı",
-  "statusPageCreateSettings": "Eğer durum sayfanız hazırsa, herkese açık yayınlayabilirsiniz",
-  "basicInformation": "Temel Bilgiler",
-  "statusPageCreateBasicInfoDescription": "",
-  "statusPageCreateSelectTimeZoneDescription": "",
-  "statusPageCreateAppearanceDescription": "",
-  "statusPageCreateSettingsCheckboxLabel": "Yayınlandı ve herkese açık",
-  "statusPageCreateBasicInfoStatusPageAddress": "Durum sayfası adresiniz",
-  "statusPageCreateTabsContent": "Durum sayfası sunucuları",
-  "statusPageCreateTabsContentDescription": "",
-  "statusPageCreateTabsContentFeaturesDescription": "Durum sayfasında daha fazla bilgi göster",
-  "showCharts": "Çizelgeleri göster",
-  "showUptimePercentage": "",
-  "removeLogo": "Logoyu sil",
-  "statusPageStatus": "Herkese açık bir durum sayfası henüz oluşturulmadı.",
-  "statusPageStatusContactAdmin": "Lütfen yöneticinizle iletişime geçin.",
-  "statusPageStatusNotPublic": "Durum sayfası herkese açık değil.",
-  "statusPageStatusNoPage": "Burada bir durum sayfası bulunmuyor.",
-  "statusPageStatusServiceStatus": "Servis durumu",
-  "deleteStatusPage": "Gerçekten bu durum sayfasını silmek istiyor musunuz?",
-  "deleteStatusPageConfirm": "Evet, durum sayfasını sil",
-  "deleteStatusPageDescription": "Silindikten sonra durum sayfasını geri getiremezsiniz.",
-  "uptimeCreate": "",
-  "uptimeCreateJsonPath": "",
-  "uptimeCreateJsonPathQuery": "",
-  "maintenanceTableActionMenuDialogTitle": "Gerçekten bu bakım aralığını silmek istiyor musunuz?",
-  "infrastructureEditYour": "",
-  "infrastructureEditMonitor": "",
-  "infrastructureMonitorCreated": "",
-  "infrastructureMonitorUpdated": "",
-  "errorInvalidTypeId": "",
-  "pageSpeedWarning": "Uyarı: Google PageSpeed API anahtarı eklemediniz. Bu olmadan, PageSpeed monitörü çalışmayacaktır.",
-  "pageSpeedLearnMoreLink": "Daha fazla bilgi için tıklayın",
-  "pageSpeedAddApiKey": "API anahtarınızı nasıl ekleyeceğinizi öğrenin.",
-  "pageSpeedApiKeyFieldDescription": "Sayfa hızı izlemeyi etkinleştirmek için Google PageSpeed API anahtarınızı girin. Anahtarı güncellemek için Sıfırla'ya tıklayın.",
-  "pageSpeedApiKeyFieldResetLabel": "API anahtarı ayarlandı. Değiştirmek için Sıfırla'ya tıklayın.",
-  "reset": "Sıfırla",
-  "invalidFileFormat": "",
-  "invalidFileSize": "",
-  "ClickUpload": "",
-  "DragandDrop": "",
-  "MaxSize": "",
-  "SupportedFormats": "",
-  "FirstName": "Ad",
-  "LastName": "Soyad",
-  "EmailDescriptionText": "Mevcut e-postanız—değiştirilemez.",
-  "YourPhoto": "Profil fotoğrafı",
-  "PhotoDescriptionText": "Bu fotoğraf profil sayfanızda görüntülenecektir.",
-  "save": "",
-  "DeleteAccountTitle": "Hesabı kaldır",
-  "DeleteAccountButton": "Hesabı kaldır",
-  "DeleteDescriptionText": "Bu, hesabı ve tüm ilişkili verileri sunucudan kaldıracaktır. Bu geri alınamaz.",
-  "DeleteAccountWarning": "Hesabınızı kaldırmak, tekrar oturum açamayacağınız ve tüm verilerinizin kaldırılacağı anlamına gelir. Bu geri alınamaz.",
-  "DeleteWarningTitle": "Bu hesabı gerçekten kaldırmak istiyor musunuz?",
-  "authRegisterFirstName": "Ad",
-  "authRegisterLastName": "Soyad",
-  "authRegisterEmail": "E-posta",
-  "authRegisterEmailRequired": "Devam etmek için lütfen e-posta adresinizi girin",
-  "authRegisterEmailInvalid": "Lütfen geçerli bir e-posta adresi girin",
-  "bulkImport": {
-    "title": "Toplu İçe Aktar",
-    "selectFileTips": "Yüklemek için CSV dosyası seçin",
-    "selectFileDescription": "<template>Şablonumuzu</template> veya <sample>örneğimizi</sample> indirebilirsiniz",
-    "selectFile": "Dosya Seç",
-    "parsingFailed": "Ayrıştırma başarısız oldu",
-    "uploadSuccess": "Monitörler başarıyla oluşturuldu!",
-    "validationFailed": "Doğrulama başarısız oldu",
-    "noFileSelected": "Dosya seçilmedi",
-    "fallbackPage": "Sunucuların listesini toplu olarak yüklemek için bir dosya içe aktarın"
-  },
-  "createNew": "Yeni oluştur",
-  "greeting": {
-    "prepend": "Merhaba",
-    "append": "Öğleden sonra senin oyun alanın—hadi onu muhteşem yapalım!",
-    "overview": "İşte {{type}} monitörlerinizin genel görünümü."
-  },
-  "monitorStatus": {
-    "up": "aktif",
-    "down": "devre dışı",
-    "paused": "duraklatıldı"
-  },
-  "roles": {
-    "superAdmin": "Süper yönetici",
-    "admin": "Yönetici",
-    "teamMember": "Takım üyesi",
-    "demoUser": "Demo kullanıcı"
-  },
-  "teamPanel": {
-    "teamMembers": "Takım üyeleri",
-    "filter": {
-      "all": "Tümü",
-      "member": "Üye"
-    },
-    "inviteTeamMember": "Takım üyesi davet et",
-    "inviteNewTeamMember": "Yeni takım üyesi davet et",
-    "inviteDescription": "Yeni bir takım üyesi eklediğinizde, tüm monitörlere erişim hakkı alacaktır.",
-    "email": "E-posta",
-    "selectRole": "Rol seçin",
-    "inviteLink": "Davet bağlantısı",
-    "cancel": "İptal",
-    "noMembers": "Bu role sahip takım üyesi bulunmamaktadır",
-    "getToken": "Token al",
-    "emailToken": "Token e-posta ile gönder",
-    "table": {
-      "name": "Ad",
-      "email": "E-posta",
-      "role": "Rol",
-      "created": "Oluşturuldu"
-    }
-  },
-  "monitorState": {
-    "paused": "duraklatıldı",
-    "resumed": "devam ettirildi",
-    "active": "aktif"
-  },
-  "menu": {
-    "uptime": "Çalışma Süresi",
-    "pagespeed": "Sayfa Hızı",
-    "infrastructure": "Altyapı",
-    "distributedUptime": "Dağıtılmış Çalışma Süresi",
-    "incidents": "Olaylar",
-    "statusPages": "Durum Sayfaları",
-    "maintenance": "Bakım",
-    "integrations": "Entegrasyonlar",
-    "settings": "Ayarlar",
-    "support": "Destek",
-    "discussions": "Tartışmalar",
-    "docs": "Belgeler",
-    "changelog": "Değişiklik Günlüğü",
-    "profile": "Profil",
-    "password": "Şifre",
-    "team": "Takım",
-    "logOut": "Çıkış"
-  },
-  "navControls": "Kontroller",
-  "statusBreadCrumbsStatusPages": "Durum Sayfaları",
-  "statusBreadCrumbsDetails": "Detaylar",
-  "incidentsPageTitle": "Olaylar",
-  "passwordPanel": {
-    "passwordChangedSuccess": "Şifreniz başarıyla değiştirildi.",
-    "passwordInputIncorrect": "Şifre girişiniz yanlış.",
-    "currentPassword": "Mevcut şifre",
-    "enterCurrentPassword": "Mevcut şifrenizi girin",
-    "newPassword": "Yeni şifre",
-    "enterNewPassword": "Yeni şifrenizi girin",
-    "confirmNewPassword": "Yeni şifreyi onaylayın",
-    "passwordRequirements": "Yeni şifre en az 8 karakter içermeli ve en az bir büyük harf, bir küçük harf, bir rakam ve bir özel karakter içermelidir.",
-    "saving": "Kaydediliyor..."
-  },
-  "uptimeCreateSelectURL": "İzlenecek URL veya IP adresini girin (örn. https://example.com/ veya 192.168.1.100) ve kontrol panelinde görünecek net bir görüntü adı ekleyin."
+	"common": {
+		"auth": {
+			"roles": {
+				"admin": "Yönetici",
+				"demo": "Demo",
+				"superadmin": "Süper yönetici",
+				"user": "Kullanıcı"
+			}
+		},
+		"alerts": {
+			"pageSpeedApiKey": {
+				"content": "Uyarı: Henüz bir Google PageSpeed API anahtarı eklemediniz. Eklemek için <settingsLink>Ayarlar</settingsLink> sayfasını ziyaret edin. Bu anahtar olmadan PageSpeed monitörü çalışmayacaktır."
+			}
+		},
+		"appName": "Checkmate",
+		"breadcrumbs": {
+			"details": "Detaylar",
+			"home": "Ana sayfa"
+		},
+		"buttons": {
+			"addMember": "Üye ekle",
+			"cancel": "İptal",
+			"close": "Kapat",
+			"configure": "Yapılandır",
+			"confirm": "Onayla",
+			"create": "Oluştur",
+			"delete": "Sil",
+			"generateToken": "Token oluştur",
+			"incidents": "Olaylar",
+			"inviteMember": "Üye davet et",
+			"pause": "Duraklat",
+			"resume": "Devam et",
+			"save": "Kaydet",
+			"next": "İleri",
+			"back": "Geri",
+			"sendInvite": "Davet gönder",
+			"test": "Test",
+			"testNotifications": "Bildirimleri test et",
+			"toggleTheme": "Açık / koyu temayı değiştir",
+			"flushQueue": "Kuyruğu temizle",
+			"notFound": "Ana panele git",
+			"resetPassword": "Parolayı sıfırla",
+			"clear": "Temizle",
+			"addDemo": "Demo monitörler ekle",
+			"removeMonitors": "Monitörleri kaldır",
+			"sendTestEmail": "Test e-postası gönder",
+			"exportToJSON": "JSON olarak dışa aktar",
+			"importFromJSON": "JSON dosyasından içe aktar",
+			"clearFilters": "Filtreleri temizle",
+			"removeUser": "Kullanıcıyı kaldır",
+			"removeItem": "{{item}} öğesini kaldır"
+		},
+		"charts": {
+			"labels": {
+				"averageResponseTime": "Ortalama yanıt süresi",
+				"checkCount": "Kontroller",
+				"cpuUsage": "CPU kullanımı",
+				"downtime": "Kesinti süresi",
+				"high": "yüksek",
+				"low": "düşük",
+				"memoryUsage": "Bellek kullanımı",
+				"responseTime": "Yanıt süresi",
+				"timingPhases": "İstek aşamaları",
+				"totalResponseTime": "Toplam yanıt süresi",
+				"uptime": "Çalışma süresi"
+			},
+			"histogram": {
+				"avg": "Ort: {{value}}",
+				"max": "Maks: {{value}}",
+				"responseTime": "Yanıt süresi: {{value}}",
+				"total": "Toplam: {{value}}",
+				"avgCpuUsage": "Ortalama CPU kullanımı: {{value}}",
+				"avgMemoryUsage": "Ortalama bellek kullanımı: {{value}}"
+			},
+			"phases": {
+				"dns": "DNS",
+				"tcp": "TCP",
+				"tls": "TLS",
+				"request": "İstek",
+				"firstByte": "İlk bayt",
+				"download": "İndirme"
+			}
+		},
+		"dialogs": {
+			"delete": {
+				"description": "Bu işlem geri alınamaz.",
+				"title": "Bunu silmek istediğinizden emin misiniz?"
+			}
+		},
+		"labels": {
+			"active": "Aktif",
+			"paused": "duraklatıldı",
+			"na": "N/A",
+			"resolved": "Çözüldü",
+			"responseTime": "Yanıt süresi",
+			"state": "Durum",
+			"uptime": "Çalışma süresi",
+			"health": "Sağlık",
+			"restarts": "Yeniden başlatmalar",
+			"idle": "Boşta",
+			"running": "Çalışıyor"
+		},
+		"form": {
+			"autocomplete": {
+				"placeholder": "Aramak için yazın"
+			},
+			"role": {
+				"option": {
+					"role": {
+						"label": "Roller"
+					}
+				}
+			},
+			"name": {
+				"option": {
+					"firstName": {
+						"label": "Ad",
+						"placeholder": "Jordan"
+					},
+					"lastName": {
+						"label": "Soyadı",
+						"placeholder": "Ellis"
+					}
+				}
+			},
+			"email": {
+				"option": {
+					"email": {
+						"label": "E-posta",
+						"placeholder": "you@example.com"
+					}
+				}
+			}
+		},
+		"table": {
+			"empty": "Burada hiçbir şey yok",
+			"headers": {
+				"actions": "İşlemler",
+				"dateTime": "Tarih ve saat",
+				"message": "Mesaj",
+				"monitor": "Monitör",
+				"monitorId": "Monitör ID",
+				"name": "Ad",
+				"status": "Durum",
+				"type": "Tür",
+				"url": "URL",
+				"interval": "Aralık",
+				"active": "Aktif",
+				"responseTime": "Yanıt süresi",
+				"tags": "Etiketler"
+			}
+		},
+		"statusCode": {
+			"down": "Çalışmıyor",
+			"networkError": {
+				"dns": "Ana bilgisayar adı çözümlenemedi (DNS araması başarısız oldu).",
+				"refused": "Sunucu bağlantıyı reddetti (bağlantı noktası kapalı veya hizmet dinlemiyor).",
+				"reset": "Yanıt alınmadan bağlantı sıfırlandı.",
+				"timeout": "Sunucu zamanında yanıt vermedi (istek zaman aşımına uğradı).",
+				"tls": "TLS veya SSL el sıkışması başarısız (sertifika veya şifreleme sorunu).",
+				"unknown": "Hedeften HTTP yanıtı alınamadı."
+			}
+		},
+		"copy": {
+			"copy": "Panoya kopyala",
+			"copied": "Panoya kopyalandı",
+			"copyFailed": "Kopyalanamadı. Metni seçip elle kopyalayın."
+		},
+		"filters": {
+			"any": "Tümü",
+			"state": "Durum"
+		},
+		"fallback": {
+			"error": {
+				"title": "Bir şeyler ters gitti",
+				"description": "Lütfen daha sonra tekrar deneyin",
+				"action": "Yeniden yükle"
+			}
+		},
+		"secret": {
+			"stored": "Bir değer kayıtlı.",
+			"replace": "Değiştir",
+			"remove": "Kaldır",
+			"keep": "Kayıtlı değeri koru",
+			"willBeRemoved": "Kaydettiğinizde kaldırılacak.",
+			"undo": "Geri al"
+		}
+	},
+	"components": {
+		"imageUpload": {
+			"clickToUpload": "Yüklemek için tıklayın",
+			"dragAndDrop": "sürükle ve bırak",
+			"supportedFormats": "Desteklenen formatlar",
+			"maxSize": "Azami Boyut",
+			"orDragAndDrop": "veya sürükle bırak",
+			"errors": {
+				"invalidFileSize": "Dosya boyutu çok büyük!",
+				"invalidFileFormat": "Desteklenmeyen dosya biçimi!"
+			}
+		},
+		"multiSelect": {
+			"selectedCount_one": "{{count}} seçildi",
+			"selectedCount_other": "{{count}} seçildi"
+		},
+		"headerStatusPageControls": {
+			"publicLink": "Herkese açık bağlantı"
+		},
+		"headerTimeRange": {
+			"labels": {
+				"day": "Gün",
+				"month": "Ay",
+				"recent": "Son",
+				"week": "Hafta",
+				"year": "Yıl",
+				"all": "Tümü"
+			},
+			"description": {
+				"recent": "Son 2 saatin istatistikleri gösteriliyor.",
+				"day": "Son 24 saatin istatistikleri gösteriliyor.",
+				"week": "Son 7 günün istatistikleri gösteriliyor.",
+				"month": "Son 30 günün istatistikleri gösteriliyor.",
+				"year": "Son 365 günün istatistikleri gösteriliyor.",
+				"all": "Tüm zamanların istatistikleri gösteriliyor."
+			},
+			"rangeExceedsRetention": "Geçmiş {{days}} gün saklanır, bu nedenle bu aralık en fazla son {{days}} günü gösterir.",
+			"retentionSettingsLink": "Saklama süresini değiştir"
+		},
+		"offlineBanner": {
+			"serverUnreachable": "Sunucuya ulaşılamıyor",
+			"retry": "Tekrar dene",
+			"retrying": "Yeniden deneniyor...",
+			"reconnected": "Bağlantı yeniden kuruldu"
+		},
+		"egressBanner": {
+			"degraded": "Checkmate güvenilirlik hedeflerine ulaşamıyor. Giden bağlantı {{time}} itibarıyla kesik görünüyor; düzelene kadar monitör hataları olay olarak bildirilmiyor.",
+			"degradedNoTime": "Checkmate güvenilirlik hedeflerine ulaşamıyor. Giden bağlantı kesik görünüyor; düzelene kadar monitör hataları olay olarak bildirilmiyor.",
+			"degradedWorkers": "{{total}} worker'dan {{degraded}} tanesi {{time}} itibarıyla giden bağlantısını kaybetti. Düzelene kadar bunların monitör hataları olay olarak bildirilmiyor.",
+			"degradedWorkersNoTime": "{{total}} worker'dan {{degraded}} tanesi giden bağlantısını kaybetti. Düzelene kadar bunların monitör hataları olay olarak bildirilmiyor."
+		},
+		"sidebar": {
+			"menu": {
+				"uptime": "Çalışma süresi",
+				"pagespeed": "Sayfa hızı",
+				"infrastructure": "Altyapı",
+				"docker": "Docker",
+				"notifications": "Bildirimler",
+				"checks": "Kontroller",
+				"incidents": "Olaylar",
+				"statusPages": "Durum sayfaları",
+				"maintenance": "Bakım",
+				"logs": "Günlükler",
+				"settings": "Ayarlar",
+				"groups": {
+					"monitoring": "İzleme",
+					"alerting": "Uyarılar",
+					"reporting": "Raporlama",
+					"configuration": "Yapılandırma"
+				},
+				"dashboard": "Panel"
+			},
+			"bottomMenu": {
+				"support": "Destek",
+				"discussions": "Soru-cevap",
+				"docs": "Dokümanlar",
+				"changelog": "Değişiklik günlüğü"
+			},
+			"accountMenu": {
+				"profile": "Profil",
+				"password": "Parola",
+				"team": "Ekip"
+			},
+			"starPrompt": {
+				"title": "Checkmate'e yıldız verin",
+				"description": "En son sürümleri görün ve GitHub'da topluluğun büyümesine katkıda bulunun"
+			},
+			"authFooter": {
+				"navControls": "Kontroller",
+				"logOut": "Çıkış yap",
+				"roles": {
+					"superAdmin": "Süper yönetici",
+					"admin": "Yönetici",
+					"user": "Kullanıcı",
+					"demoUser": "Demo kullanıcısı"
+				}
+			},
+			"toggle": {
+				"collapse": "Kenar çubuğunu daralt",
+				"expand": "Kenar çubuğunu genişlet"
+			},
+			"cards": {
+				"forExample": "Örneğin",
+				"readDocs": "Belgeleri okuyun",
+				"dashboard": {
+					"description": "Ana sayfanız. Kartlar monitör durumunu, şu anda hangi monitörlerin çalışmadığını ve monitörlerinizin çalışma süresini gösterir.",
+					"examples": {
+						"first": "Sabah ilk iş açın ve çalışmayan bir şey olup olmadığını görün.",
+						"second": "Kartları istediğiniz sıraya sürükleyin ve ihtiyacınız olmayanları gizleyin."
+					}
+				},
+				"uptime": {
+					"description": "Bir hizmetin erişilebilir olup olmadığını belirli aralıklarla kontrol eden monitörler. Türler arasında HTTP, ping, port, DNS, heartbeat, WebSocket, gRPC ve oyun sunucuları bulunur.",
+					"examples": {
+						"first": "Web sitenizi her dakika kontrol eden ve yanıt vermeyi bıraktığında sizi uyaran bir HTTP monitörü.",
+						"second": "Gece yedekleme işinizin bitince ping attığı bir heartbeat monitörü; iş çalışmazsa haberiniz olur."
+					}
+				},
+				"docker": {
+					"description": "Her Docker ana makinesi için bir monitör. Checkmate üzerindeki her konteyneri, kendi kaynak grafikleri ve günlükleriyle izler.",
+					"examples": {
+						"first": "Ev sunucunuzun Docker daemon'unu bağlayın ve herhangi bir konteynerin CPU, bellek ve günlüklerini görmek için açın.",
+						"second": "Bir ana makinedeki hangi konteynerlerin durduğunu tek bakışta görün."
+					}
+				},
+				"infrastructure": {
+					"description": "Sunucularınızın CPU, bellek, disk ve ağ metrikleri; her birine kurduğunuz Capture ajanı tarafından toplanır.",
+					"examples": {
+						"first": "Bir sunucunun diski %90'dan fazla dolduğunda uyarı alın.",
+						"second": "Küçük bir ev sunucusunun CPU sıcaklığını grafikte izleyin."
+					}
+				},
+				"pagespeed": {
+					"description": "Bir sayfada belirli aralıklarla Google Lighthouse çalıştırır ve Performans, Erişilebilirlik, En iyi uygulamalar ve SEO puanlarını kaydeder.",
+					"examples": {
+						"first": "Ana sayfanızın Performans puanını takip ederek onu yavaşlatan sürümü bulun.",
+						"second": "Açılış sayfanızı mobil ziyaretçi olarak denetleyin ve telefonlarda nasıl puan aldığını görün."
+					}
+				},
+				"incidents": {
+					"description": "Bir monitörün çalışmadığı dönemler. Olay, monitör çöktüğünde açılır ve monitör düzeldiğinde ya da biri çözdüğünde kapanır.",
+					"examples": {
+						"first": "API'nizin dün gece ne zaman çöktüğünü, ne kadar sürdüğünü ve ne zaman düzeldiğini görün.",
+						"second": "Bir olayı elle çözün ve sorunu neyin giderdiğine dair yorum bırakın."
+					}
+				},
+				"notifications": {
+					"description": "Uyarıların gittiği yerler: e-posta, Slack, Discord, Telegram, PagerDuty, webhook'lar ve daha fazlası. Bir kanalı bir kez kurun ve istediğiniz kadar monitöre bağlayın.",
+					"examples": {
+						"first": "Bir Slack bildirimi kurun ve her üretim monitörüne bağlayın.",
+						"second": "Bir Telegram bot token'ını bir monitöre bağlamadan önce test mesajı göndererek kontrol edin."
+					}
+				},
+				"maintenance": {
+					"description": "Seçtiğiniz monitörlerin kontrol edilmediği planlı zaman; böylece planlı kesintiler olay veya uyarı oluşturmaz. Pencereler bir kez çalışır ya da her gün veya her hafta tekrarlanır.",
+					"examples": {
+						"first": "Veritabanınız yedeklenirken her pazar saat 02:00'de çalışan haftalık bir pencere.",
+						"second": "Sunucu taşıma için cumartesi gecesi tek seferlik iki saatlik bir pencere."
+					}
+				},
+				"status": {
+					"description": "Seçtiğiniz monitörlerin durumunu gösteren herkese açık sayfalar. Eklemediğiniz monitörler gizli kalır.",
+					"examples": {
+						"first": "Müşterilerinizin bir kesinti sırasında desteğe yazmak yerine bakabileceği bir sayfa.",
+						"second": "Sayfanın sitenizin bir parçası gibi görünmesi için logonuzu ve marka renginizi ekleyin."
+					}
+				},
+				"checks": {
+					"description": "Monitörlerinizin kaydettiği her sonuç: kontrolün başarılı olup olmadığı, ne kadar sürdüğü ve varsa hata. Kontroller çalışma süresi rakamlarını, grafikleri ve olayları besler.",
+					"examples": {
+						"first": "Bir monitörün kontrollerini geçen haftaki başarısız olanlara göre filtreleyin ve her birinin döndürdüğü hatayı görün.",
+						"second": "Listeyi tek bir monitöre ve son güne daraltarak hataların tam olarak ne zaman başladığını görün."
+					}
+				},
+				"logs": {
+					"description": "Checkmate'in kendi durumu: uygulama günlükleri, iş kuyruğu ve sunucu tanılamaları. Yalnızca yöneticiler için.",
+					"examples": {
+						"first": "Monitörler güncellenmeyi bıraktığında iş kuyruğunun hâlâ kontrolleri işleyip işlemediğine bakın.",
+						"second": "Bir şeyin neden başarısız olduğunu bulmak için uygulama günlüklerini hatalara göre filtreleyin."
+					}
+				},
+				"settings": {
+					"description": "Kendi tercihleriniz ve tüm örneği etkileyen yapılandırma; örneğin varsayılan uyarı eşikleri, kontrol saklama süresi, e-posta ve entegrasyonlar.",
+					"examples": {
+						"first": "Kontrol geçmişinin ne kadar süre saklanacağını değiştirin ya da denetimlerin sınırlanmaması için bir Google PageSpeed API anahtarı ekleyin.",
+						"second": "Checkmate'in e-posta uyarıları göndermek için kullandığı SMTP sunucusunu girin."
+					}
+				}
+			}
+		},
+		"starPrompt": {
+			"title": "Checkmate'e yıldız verin",
+			"description": "En son sürümleri görün ve GitHub'da topluluğun büyümesine katkıda bulunun"
+		},
+		"pageHeader": {
+			"links": {
+				"support": "Destek",
+				"discussions": "Tartışmalar",
+				"docs": "Dokümantasyon",
+				"changelog": "Değişiklik günlüğü"
+			},
+			"update": {
+				"available": "{{version}} kullanılabilir",
+				"tooltip": "Checkmate'in daha yeni bir sürümü mevcut. Sürüm notlarını görüntüleyin."
+			}
+		},
+		"whatsNew": {
+			"eyebrow": "Checkmate {{version}} sürümünde yeni",
+			"stepCount": "{{current}} / {{total}}",
+			"goToStep": "{{step}}. adıma git",
+			"skip": "Atla",
+			"done": "Bitti",
+			"connectTag": "Checkmate Connect",
+			"connectHint": "Bu sunucuyu bir süper yönetici {{settings}} bölümünden kaydeder.",
+			"connectAskSuperadmin": "Bir süper yöneticiden bunu {{settings}} bölümünde kurmasını isteyin.",
+			"connectCta": "Checkmate Connect'i kurun",
+			"steps": {
+				"dashboard": {
+					"title": "Gösterge paneli yeni ana sayfanız",
+					"description": "Checkmate, monitör durumunu, hangi monitörlerin çalışmadığını ve her birinin erişilebilirliğini gösteren bir gösterge paneliyle açılır. Yöneticiler iş kuyruğunu ve Checkmate tanılamasını da görür. Kartları {{arrange}} ile istediğiniz sıraya koyun. İhtiyacınız olmayanları {{editCards}} ile gizleyin."
+				},
+				"heartbeat": {
+					"title": "Zamanlanmış işler için heartbeat monitörleri",
+					"description": "Cron işleri, yedeklemeler ve betikler her çalıştıklarında Checkmate'e ping gönderir. Uyarı aralığı içinde ping gelmezse monitör çalışmıyor olarak işaretlenir ve bildirimleriniz gönderilir."
+				},
+				"remoteAccess": {
+					"title": "Port açmadan Checkmate'e her yerden erişin",
+					"description": "Checkmate Connect ile bu sunucu giden bir tüneli açık tutar. Gelen port açmadan ya da VPN kurmadan sunucuya Connect adresinden ulaşırsınız."
+				},
+				"backups": {
+					"title": "Şifreli bulut yedeklerini zamanlayın",
+					"description": "Checkmate Connect'e 1, 3 veya 7 günde bir, tüm veritabanını ya da yalnızca yapılandırmayı yedekleyin. Bu sunucu verileri yüklemeden önce şifreler. Bir yedeği {{settings}} bölümünden geri yükleyebilirsiniz."
+				},
+				"intervals": {
+					"title": "Monitörleri saatte bir veya günde bir kontrol edin",
+					"description": "Bir monitör artık 1, 2, 6 veya 12 saatte bir ya da günde bir çalışabilir. İstediğiniz aralık listede yoksa yazın. Uzun aralıklar, PageSpeed gibi her dakika kontrol gerektirmeyen monitörlere uygundur."
+				}
+			},
+			"scene": {
+				"heartbeat": {
+					"monitorName": "Gece yedeği",
+					"subtitle": "{{type}} · uyarı aralığı {{window}}",
+					"downTitle": "{{name}} çalışmıyor",
+					"pingNotReceived": "Ping alınmadı"
+				},
+				"remote": {
+					"network": "Ağınız",
+					"server": "Checkmate sunucusu",
+					"tunnel": "Giden tünel",
+					"noInbound": "Açık gelen port yok",
+					"laptop": "Dizüstü bilgisayarınız"
+				},
+				"backup": {
+					"encrypted": "Yüklemeden önce burada şifrelenir. Bulut yalnızca şifreli metin saklar.",
+					"database": "Veritabanı",
+					"connect": "Connect"
+				},
+				"interval": {
+					"createMonitor": "Monitör oluştur",
+					"checksInADay": "Günlük kontroller",
+					"checksPerDay_one": "Günde {{formatted}} kontrol",
+					"checksPerDay_other": "Günde {{formatted}} kontrol",
+					"nextCheck": "Sonraki kontrol {{interval}} sonra"
+				}
+			}
+		},
+		"notifications": {
+			"title": "Bildirimler",
+			"empty": "Yeni bildirim yok",
+			"showRecent": "Son haftayı göster",
+			"emptyRecent": "Son hafta içinde olay yok",
+			"newIncidents": "Yeni olaylar: {{count}}"
+		}
+	},
+	"pages": {
+		"proxies": {
+			"header": {
+				"title": "Proxy'ler",
+				"description": "HTTP izleme trafiğini yönlendirmek için proxy sunucularınızı yönetin."
+			},
+			"fallback": {
+				"title": "Henüz proxy yok",
+				"description": "HTTP monitör kontrollerini bir proxy sunucusu üzerinden yönlendirin. Bir proxy oluşturduktan sonra onu tek tek monitörlerde seçebilir veya Ayarlar'da genel varsayılan olarak belirleyebilirsiniz.",
+				"actionButton": "Proxy oluştur"
+			},
+			"form": {
+				"name": {
+					"title": "Proxy adı",
+					"description": "Bu proxy'yi tanımlamak için kolay bir ad",
+					"optionName": "Proxy adı",
+					"placeholder": "Proxy'm"
+				},
+				"server": {
+					"title": "Proxy sunucusu",
+					"description": "Proxy sunucusuna nereden erişilebildiği. Checkmate'in ona bağlanmak için kullandığı protokolü, ana bilgisayar adını veya IP adresini ve dinlediği portu belirleyin.",
+					"option": {
+						"protocol": {
+							"label": "Protokol"
+						},
+						"host": {
+							"label": "Ana bilgisayar adı / IP adresi",
+							"placeholder": "proxy.example.com"
+						},
+						"port": {
+							"label": "Port"
+						}
+					}
+				},
+				"auth": {
+					"title": "Kimlik doğrulama",
+					"description": "İsteğe bağlı. Yalnızca proxy sunucusu temel kimlik doğrulama gerektiriyorsa gereklidir.",
+					"option": {
+						"username": {
+							"label": "Kullanıcı adı",
+							"placeholder": "Proxy kullanıcı adı"
+						},
+						"password": {
+							"label": "Parola"
+						}
+					}
+				}
+			},
+			"table": {
+				"headers": {
+					"protocol": "Protokol",
+					"host": "Ana bilgisayar",
+					"port": "Port"
+				}
+			}
+		},
+		"notFound": {
+			"title": "Eyvah! Sushini düşürdün!",
+			"subtitle": "URL mevcut değil veya erişim yetkiniz yok."
+		},
+		"account": {
+			"tabs": {
+				"profile": "Profil",
+				"password": "Parola",
+				"team": "Ekip"
+			},
+			"form": {
+				"name": {
+					"title": "Ad",
+					"description": "Kişisel bilgilerinizi güncelleyin"
+				},
+				"photo": {
+					"title": "Profil fotoğrafı",
+					"description": "Bir profil fotoğrafı yükleyin"
+				},
+				"currentPassword": {
+					"title": "Mevcut parola",
+					"description": "Kimliğinizi doğrulamak için mevcut parolanızı girin",
+					"option": {
+						"label": "Mevcut parola",
+						"placeholder": "Mevcut parolanızı girin"
+					}
+				},
+				"newPassword": {
+					"title": "Yeni parola",
+					"description": "En az 8 karakter içeren güçlü bir parola seçin",
+					"option": {
+						"newPassword": {
+							"label": "Yeni parola",
+							"placeholder": "Yeni parolanızı girin"
+						},
+						"confirm": {
+							"label": "Parolayı onaylayın",
+							"placeholder": "Yeni parolanızı onaylayın"
+						}
+					}
+				},
+				"deleteAccount": {
+					"title": "Hesabı sil",
+					"description": "Bu işlem kalıcıdır ve geri alınamaz"
+				}
+			},
+			"team": {
+				"filter": {
+					"placeholder": "Role göre filtrele",
+					"all": "Tümü",
+					"admin": "Yönetici",
+					"member": "Eleman"
+				},
+				"table": {
+					"headers": {
+						"email": "E-posta",
+						"role": "Rol",
+						"created": "Oluşturulma"
+					}
+				},
+				"addMember": {
+					"title": "Yeni ekip üyesi kaydet",
+					"description": "Yeni bir kullanıcı hesabı oluşturun. Kimlik bilgilerini oluşturduktan sonra güvenli bir şekilde paylaşın."
+				},
+				"invite": {
+					"title": "Ekip üyesi davet et",
+					"description": "Ekibinize katılmak için bir davet gönderin",
+					"email": {
+						"label": "E-posta adresi",
+						"placeholder": "E-posta adresini girin"
+					},
+					"role": {
+						"label": "Rol",
+						"placeholder": "Bir rol seçin"
+					},
+					"linkLabel": "Davet bağlantısı"
+				},
+				"fallback": {
+					"title": "Henüz takım üyesi yok",
+					"description": "Ekip arkadaşlarınızı e-posta ile davet edin veya doğrudan ekleyin. Katıldıklarında, rolleriyle birlikte burada görünecekler."
+				}
+			},
+			"header": {
+				"title": "Hesap",
+				"description": "Profilinizi, parolanızı, ekibinizi ve çalışma alanı tercihlerinizi yönetin."
+			}
+		},
+		"auth": {
+			"brandPanel": {
+				"eyebrow": "Açık kaynaklı altyapı izleme",
+				"tagline": "Sunucularınızın her hareketini izleyin.",
+				"description": "Sistemlerinizin çalışma süresini, yanıt hızını ve yaşanan kesintileri tek bir panelden anlık takip edin. Kendi sunucunuzda çalışır, verileriniz sizde kalır."
+			},
+			"common": {
+				"passwordRules": {
+					"length": {
+						"beginning": "En az",
+						"highlighted": "8 karakter uzunluğunda"
+					},
+					"lowercase": {
+						"beginning": "En az içermelidir: ",
+						"highlighted": "Bir küçük harf"
+					},
+					"match": {
+						"beginning": "Parolalar",
+						"highlighted": "eşleşmelidir"
+					},
+					"number": {
+						"beginning": "En az içermelidir: ",
+						"highlighted": "bir sayı"
+					},
+					"special": {
+						"beginning": "En az içermelidir: ",
+						"highlighted": "bir özel karakter"
+					},
+					"uppercase": {
+						"beginning": "En az içermelidir: ",
+						"highlighted": "Bir büyük harf"
+					}
+				},
+				"form": {
+					"option": {
+						"email": {
+							"label": "E-posta",
+							"placeholder": "me@example.com"
+						},
+						"password": {
+							"label": "Parola",
+							"placeholder": "********"
+						},
+						"confirmPassword": {
+							"label": "Parolayı onaylayın"
+						}
+					}
+				}
+			},
+			"login": {
+				"title": "Checkmate'e tekrar hoş geldiniz!",
+				"subtitle": "Devam etmek için giriş yapın",
+				"submit": "Giriş yap",
+				"links": {
+					"forgotPassword": {
+						"text": "Parolanızı mı unuttunuz?",
+						"linkText": "Parolayı sıfırla"
+					},
+					"register": {
+						"text": "Hesabınız yok mu?",
+						"linkText": "Buradan kaydolun"
+					}
+				}
+			},
+			"register": {
+				"title": "Checkmate'e tekrar hoş geldiniz!",
+				"subtitle": "Başlamak için kaydolun",
+				"submit": "Kaydol",
+				"form": {
+					"option": {
+						"setupToken": {
+							"label": "Kurulum belirteci",
+							"placeholder": "Sunucuda ayarlanan SETUP_TOKEN değeri"
+						}
+					}
+				},
+				"setupNotice": "Bu sayfa yalnızca ilk kurulum sırasında kullanılabilir. Süper yönetici kaydedildikten sonra, ek kullanıcılar takım ayarlarından davet edilebilir."
+			},
+			"forgotPassword": {
+				"title": "Parolanızı mı unuttunuz?",
+				"subtitle": "Endişelenmeyin, size sıfırlama talimatları göndereceğiz.",
+				"submit": "Kurtarma talebi gönder",
+				"links": {
+					"login": {
+						"text": "Geri dön:",
+						"linkText": "giriş"
+					}
+				}
+			},
+			"setNewPassword": {
+				"title": "Parolanızı sıfırlayın",
+				"subtitle": "Yeni parolanız daha önce kullandığınız parolalardan farklı olmalıdır."
+			}
+		},
+		"checks": {
+			"selects": {
+				"monitor": {
+					"all": "Tüm monitörler"
+				},
+				"status": {
+					"all": "Tümü",
+					"down": "Çevrimdışı",
+					"up": "Çevrimiçi",
+					"degraded": "Giden bağlantı bozuk"
+				}
+			},
+			"table": {
+				"empty": "Bu zaman aralığında çevrimdışı kontrol yok",
+				"egressDegraded": "Giden bağlantı bozuk",
+				"headers": {
+					"statusCode": "Durum kodu",
+					"location": "Konum"
+				}
+			},
+			"fallback": {
+				"title": "Henüz kontrol yok",
+				"description": "Bir izleyici oluşturduğunuzda, her durum kontrolü ve yanıt süresi burada bir kontrol olarak görünecek."
+			},
+			"header": {
+				"title": "Kontroller",
+				"description": "Checkmate'in izleyicilerinize karşı çalıştırdığı her sondaj, durum kodu ve yanıt süresiyle birlikte burada görünür."
+			}
+		},
+		"common": {
+			"monitors": {
+				"actions": {
+					"configure": "Yapılandır",
+					"delete": "Sil",
+					"generateToken": "Token oluştur",
+					"details": "Detaylar",
+					"incidents": "Olaylar",
+					"inviteMember": "Üye davet et",
+					"openSite": "Siteyi aç",
+					"pause": "Duraklat",
+					"resume": "Devam et",
+					"addToGroup": "Gruba ekle",
+					"moveToGroup": "Gruba taşı",
+					"removeFromGroup": "Gruptan çıkar",
+					"selectAll": "Tüm monitörleri seç",
+					"selectMonitor": "{{name}}'i seç",
+					"bulkSelected_one": "{{count}} monitör seçildi",
+					"bulkSelected_other": "{{count}} monitör seçildi"
+				},
+				"statBoxes": {
+					"activeFor": "Aktif süresi",
+					"checkingEvery": "Kontrol aralığı: {{interval}}",
+					"certificateExpiry": "Sertifika bitiş tarihi",
+					"domainExpiry": "Alan adı bitiş tarihi",
+					"lastCheck": "Son kontrol",
+					"lastResponseTime": "Son yanıt süresi",
+					"serviceIsDown": "Servis çalışmıyor"
+				},
+				"status": {
+					"down": "çevrimdışı",
+					"breached": "eşik aşıldı",
+					"initializing": "başlatılıyor",
+					"maintenance": "bakım",
+					"paused": "duraklatıldı",
+					"total": "toplam",
+					"up": "çevrimiçi",
+					"degraded": "giden bağlantı bozuk"
+				},
+				"monitorTypes": {
+					"optionDocker": "Docker",
+					"optionGame": "Oyun",
+					"optionHttp": "HTTP(S)",
+					"optionPing": "Ping",
+					"optionPort": "Port",
+					"optionPagespeed": "PageSpeed",
+					"optionHardware": "Altyapı",
+					"optionGrpc": "gRPC",
+					"optionWebSocket": "WebSocket",
+					"optionDns": "DNS",
+					"optionHeartbeat": "Heartbeat"
+				},
+				"bulkPause": {
+					"paused_one": "{{count}} monitör duraklatıldı",
+					"paused_other": "{{count}} monitör duraklatıldı",
+					"resumed_one": "{{count}} monitör sürdürüldü",
+					"resumed_other": "{{count}} monitör sürdürüldü",
+					"alreadyPaused_one": "Seçili monitör zaten duraklatıldı",
+					"alreadyPaused_other": "Seçili tüm monitörler zaten duraklatıldı",
+					"alreadyRunning_one": "Seçili monitör zaten çalışıyor",
+					"alreadyRunning_other": "Seçili tüm monitörler zaten çalışıyor",
+					"partialFailure": "{{successCount}} monitör güncellendi, ancak {{failedCount}} tanesi iş kuyruğuyla senkronize edilemedi"
+				},
+				"groups": {
+					"ungrouped": "Grupsuz",
+					"monitorCount_one": "{{count}} monitör",
+					"monitorCount_other": "{{count}} monitör",
+					"headline": {
+						"allUp": "Tümü çalışıyor",
+						"down": "{{count}} çalışmıyor",
+						"breached": "{{count}} eşik aşıldı",
+						"checking": "Kontrol ediliyor",
+						"maintenance": "Bakımda",
+						"paused": "Duraklatıldı",
+						"partlyPaused": "Kısmen duraklatıldı"
+					},
+					"counts": {
+						"up": "çalışıyor",
+						"down": "çalışmıyor",
+						"breached": "eşik aşıldı",
+						"paused": "duraklatıldı",
+						"initializing": "başlatılıyor",
+						"maintenance": "bakımda"
+					}
+				}
+			}
+		},
+		"createMonitor": {
+			"form": {
+				"advanced": {
+					"description": "Gelişmiş kullanım senaryoları için isteğe bağlı ayarlar",
+					"option": {
+						"method": {
+							"label": "İstek yöntemi",
+							"description": {
+								"GET": "GET, gövde dahil yanıtın tamamını alır. Gelişmiş eşleştirme tam olarak desteklenir",
+								"HEAD": "HEAD, hedefteki yükü azaltmak için yalnızca yanıt başlıklarını alır. Durum kodu eşleştirmeyi destekler, ancak gövde olmadığından gelişmiş eşleştirmeyi desteklemez."
+							}
+						},
+						"advancedMatching": {
+							"label": "Gelişmiş eşleştirme kullan"
+						},
+						"expectedValue": {
+							"label": "Beklenen değer"
+						},
+						"jsonPath": {
+							"description": "Bu ifade, yanıt JSON verisi üzerinde değerlendirilecek ve sonuç beklenen değerle eşleştirilecektir. Sorgu dili belgeleri için <jmesLink>jmespath.org</jmesLink> sayfasına bakın.",
+							"label": "JSONPath ifadesi"
+						},
+						"matchMethod": {
+							"label": "Eşleştirme yöntemi",
+							"equal": "Eşit",
+							"include": "İçerir",
+							"regex": "Regex"
+						},
+						"customUpCodes": {
+							"label": "Kabul edilen durum kodları",
+							"description": "Başarılı sayılması gereken 2xx dışındaki kodları ekleyin."
+						}
+					},
+					"title": "Gelişmiş ayarlar"
+				},
+				"frequency": {
+					"description": "Bu monitörün durumunu ne sıklıkla kontrol etmek istiyorsunuz?",
+					"customHint": "Listede yok mu? Herhangi bir sayı yazın, ardından saniye, dakika, saat veya gün seçin.",
+					"option": {
+						"frequency": {
+							"label": "Kontrol sıklığı",
+							"value": {
+								"fifteenMinutes": "15 dakika",
+								"fifteenSeconds": "15 saniye",
+								"fiveMinutes": "5 dakika",
+								"fourMinutes": "4 dakika",
+								"oneMinute": "1 dakika",
+								"tenMinutes": "10 dakika",
+								"thirtyMinutes": "30 dakika",
+								"thirtySeconds": "30 saniye",
+								"threeMinutes": "3 dakika",
+								"twoMinutes": "2 dakika"
+							}
+						}
+					},
+					"heartbeat": {
+						"title": "Uyarı aralığı",
+						"description": "Bu monitörü kapalı olarak işaretlemeden önce ping için ne kadar beklensin?",
+						"label": "Şu süre boyunca ping gelmezse uyar",
+						"hint": "İşinizin zamanlamasını biraz pay bırakarak seçin; örneğin saatlik bir iş için 65 dakika."
+					},
+					"title": "Kontrol sıklığı"
+				},
+				"general": {
+					"url": {
+						"alert": "Gelecekteki kontroller yeni URL'yi kullanacak. Bu monitörün geçmiş verileri korunur, ancak bu veriler eski URL'den toplanmıştır."
+					},
+					"option": {
+						"host": {
+							"label": "Ana bilgisayar",
+							"placeholder": "192.168.1.100 veya example.com"
+						},
+						"name": {
+							"label": "Görünen ad",
+							"placeholder": "örn. Web Sitem"
+						},
+						"secret": {
+							"label": "Yetkilendirme anahtarı",
+							"placeholder": "Gizli anahtarınızı girin"
+						},
+						"url": {
+							"label": "URL",
+							"placeholder": "https://www.google.com"
+						},
+						"proxyMode": {
+							"label": "Proxy",
+							"value": {
+								"inheritDirect": "Varsayılan (doğrudan bağlantı)",
+								"inheritGlobal": "Varsayılan ({{name}})",
+								"none": "Asla proxy kullanma",
+								"custom": "Özel proxy"
+							},
+							"description": {
+								"inheritDirect": "Genel proxy yapılandırılmamış, doğrudan bağlanılır. Daha sonra bir genel proxy yapılandırılırsa bu monitör onu kullanır.",
+								"inheritGlobal": "Genel proxy ayarını kullan",
+								"none": "Daha sonra genel proxy etkinleştirilse bile her zaman doğrudan bağlanır.",
+								"custom": "Bu monitörün kontrollerini belirli bir proxy üzerinden yönlendirin. Genel proxy'yi geçersiz kılar"
+							}
+						},
+						"proxy": {
+							"label": "Proxy sunucusu"
+						},
+						"game": {
+							"label": "Oyun seç",
+							"placeholder": "Bir oyun seçin"
+						},
+						"port": {
+							"label": "İzlenecek port",
+							"placeholder": "80"
+						},
+						"grpcServiceName": {
+							"label": "Servis adı",
+							"placeholder": "örn. my.service.v1 (genel sağlık için boş bırakın)"
+						},
+						"wsUrl": {
+							"label": "WebSocket URL",
+							"placeholder": "wss://example.com/socket"
+						},
+						"captureUrl": {
+							"label": "Capture uç noktası",
+							"placeholder": "http://192.168.1.10:5001/api/v1/metrics"
+						},
+						"dnsRecordType": {
+							"label": "DNS kayıt türü",
+							"value": {
+								"A": "A",
+								"AAAA": "AAAA",
+								"CNAME": "CNAME",
+								"MX": "MX",
+								"NS": "NS",
+								"TXT": "TXT"
+							}
+						},
+						"dnsServer": {
+							"label": "DNS sunucusu",
+							"placeholder": "8.8.8.8"
+						},
+						"strategy": {
+							"desktop": "Masaüstü",
+							"label": "Strateji",
+							"mobile": "Mobil"
+						},
+						"dockerHost": {
+							"label": "Docker ana makinesi",
+							"placeholder": "unix:///var/run/docker.sock"
+						}
+					},
+					"title": "Genel ayarlar",
+					"description": {
+						"http": "İzlenecek URL veya IP adresini girin (örn. https://example.com/ veya 192.168.1.100) ve panoda görünecek açık bir ad ekleyin.",
+						"ping": "Ping atılacak IP adresini veya ana bilgisayar adını girin (ör. 192.168.1.100 veya example.com) ve panoda görünen net bir görünen ad ekleyin.",
+						"port": "Sunucunun URL veya IP adresini, port numarasını ve panoda görünen net bir görünen ad girin.",
+						"docker": "Docker kapsayıcı adını veya kimliğini girin. Kapsayıcı adını (ör. my-app) veya kapsayıcı kimliğini (tam 64 karakterli kimlik veya kısa kimlik) kullanabilirsiniz.",
+						"game": "Ping atılacak IP adresini veya ana bilgisayar adını ve port numarasını girin (ör. 192.168.1.100 veya example.com) ve oyun türünü seçin. Bazı oyunlar yapılandırma dosyasında sunucu sorgularının etkinleştirilmesini gerektirir — oyun sunucunuzun belgelerine bakın. Protokol ayrıntıları için <gamedigLink>desteklenen oyunlar listesine</gamedigLink> bakın.",
+						"pagespeed": "Web sitenizin sayfa yükleme performansını, Core Web Vitals metriklerini ve optimizasyon puanlarını takip edin.",
+						"grpc": "gRPC sunucusunun ana bilgisayar adını ve portunu girin, isteğe bağlı olarak sağlık kontrolü için bir servis adı belirtin ve bir görünen ad ekleyin.",
+						"websocket": "İzlenecek WebSocket URL'sini girin (örn. wss://example.com/socket) ve bir görünen ad ekleyin.",
+						"hardware": "Altyapınızın CPU, bellek, disk kullanımını ve sıcaklığını izleyin. Capture uç nokta URL'si tam yolu /api/v1/metrics içermelidir (ör. http://192.168.1.10:5001/api/v1/metrics). Yetkilendirme anahtarına yalnızca token dizesini yapıştırın — 'Bearer' eklemeyin.",
+						"dns": "Belirli bir DNS sunucusunun yanıt verip vermediğini izleyin.",
+						"heartbeat": "Panoda görünen anlaşılır bir görünen ad ekleyin. Ping URL'si kaydettikten sonra monitörün ayrıntılar sayfasında gösterilir."
+					},
+					"heartbeatAutoCreate": "İşler heartbeat monitörlerini kendileri de oluşturabilir: ping URL'sine <code>?create=true</code> ekleyin."
+				},
+				"headers": {
+					"title": "İstek başlıkları",
+					"description": "Bu monitörün her isteğiyle birlikte gönderilen özel başlıklar. İstek farklı bir kaynağa yönlendirilirse bu başlıklar gönderilmez, bu nedenle nihai URL'yi kullanın.",
+					"option": {
+						"name": {
+							"placeholder": "Başlık adı"
+						},
+						"value": {
+							"placeholder": "Başlık değeri",
+							"stored": "Kayıtlı, korumak için boş bırakın"
+						},
+						"addButton": "Başlık ekle",
+						"removeAriaLabel": "Başlığı kaldır"
+					}
+				},
+				"ignoreTls": {
+					"description": "HTTPS bağlantıları için TLS/SSL sertifika doğrulamasını yapılandırın.",
+					"option": {
+						"tls": {
+							"label": "TLS/SSL hatalarını yoksay"
+						}
+					},
+					"title": "TLS/SSL ayarları"
+				},
+				"incidents": {
+					"description": "Bir monitörün ne zaman çevrimdışı olduğunu belirlemek için kayan pencere kullanılır. Monitörün durumu, yalnızca kayan penceredeki kontrol yüzdesi belirlenen değeri karşıladığında değişir.",
+					"option": {
+						"checks": {
+							"label": "Kayan penceredeki kontrol sayısı"
+						},
+						"percentage": {
+							"label": "Monitör durumu değişmeden önce kayan penceredeki kontrollerin yüzde kaçı başarısız/başarılı olmalı?"
+						}
+					},
+					"title": "Olaylar"
+				},
+				"notifications": {
+					"description": "Kullanmak istediğiniz bildirim kanallarını seçin",
+					"title": "Bildirimler"
+				},
+				"tags": {
+					"description": "Bu monitöre uygulamak istediğiniz etiketleri seçin",
+					"title": "Etiketler"
+				},
+				"type": {
+					"description": "Gerçekleştirilecek kontrol türünü seçin",
+					"optionDockerDescription": "Bir container'ın çalışıp çalışmadığını izlemek için Docker kullanın.",
+					"optionGameDescription": "Belirli bir oyun sunucusunun çevrimiçi olup olmadığını izleyin.",
+					"optionGrpcDescription": "Standart Health Checking Protocol kullanarak gRPC servislerini izleyin.",
+					"optionWebSocketDescription": "Bağlantı sağlığı ve yanıt süresi için WebSocket uç noktalarını izleyin.",
+					"optionHttpDescription": "Web sitenizi veya API uç noktanızı izlemek için HTTP(S) kullanın.",
+					"optionPingDescription": "Bir sunucunun çevrimiçi olup olmadığını izlemek için ICMP Ping kullanın.",
+					"optionPortDescription": "Bir sunucuda belirli bir portun açık olup olmadığını izleyin.",
+					"title": "Tür",
+					"optionDnsDescription": "Belirli bir DNS sunucusunun yanıt verip vermediğini izleyin.",
+					"optionHeartbeatDescription": "Bir cron işi veya zamanlanmış görev sinyal göndermeyi bıraktığında uyarı alın."
+				},
+				"thresholds": {
+					"title": "Uyarı eşikleri",
+					"description": "Bu altyapı monitörü için uyarıların tetikleneceği eşikleri tanımlayın.",
+					"option": {
+						"cpuThreshold": {
+							"label": "CPU uyarı eşiği (%)"
+						},
+						"memoryThreshold": {
+							"label": "Bellek uyarı eşiği (%)"
+						},
+						"diskThreshold": {
+							"label": "Disk uyarı eşiği (%)"
+						},
+						"tempThreshold": {
+							"label": "Sıcaklık uyarı eşiği (°C)"
+						}
+					}
+				},
+				"geoChecks": {
+					"title": "Coğrafi dağıtılmış kontroller",
+					"description": "Küresel erişilebilirlik ve performansı izlemek için birden fazla coğrafi konumdan kontrol çalıştırın.",
+					"option": {
+						"enabled": {
+							"label": "Coğrafi dağıtılmış kontrolleri etkinleştir"
+						},
+						"locations": {
+							"label": "Konumlar",
+							"placeholder": "Konum seçin",
+							"options": {
+								"EU": "Avrupa",
+								"NA": "Kuzey Amerika",
+								"AS": "Asya",
+								"SA": "Güney Amerika",
+								"AF": "Afrika",
+								"OC": "Okyanusya"
+							}
+						},
+						"interval": {
+							"label": "Kontrol aralığı",
+							"value": {
+								"fiveMinutes": "5 dakika",
+								"tenMinutes": "10 dakika",
+								"fifteenMinutes": "15 dakika",
+								"thirtyMinutes": "30 dakika"
+							}
+						}
+					}
+				},
+				"stats": {
+					"title": "Monitör geçmişi",
+					"description": "Ekibinizin tüm izleme geçmişini ve istatistiklerini temizleyin. Bu işlem geri alınamaz.",
+					"buttonText": "Tüm istatistikleri temizle",
+					"dialog": {
+						"title": "Tüm izleme geçmişi temizlensin mi?",
+						"description": "Bu işlem ekibinizin tüm izleme geçmişini, istatistiklerini ve kontrol verilerini kalıcı olarak silecektir. Bu işlem geri alınamaz.",
+						"confirm": "Evet, tüm istatistikleri temizle"
+					}
+				},
+				"dockerLogs": {
+					"title": "Konteyner günlükleri",
+					"description": "Her kontrolde bu ana makinedeki her konteynerin en son günlük satırlarını toplar. Günlükler 7 gün saklanır. Çok fazla çıktı üreten konteynerlere sahip ana makinelerde veritabanı alanından tasarruf etmek için bunu kapalı bırakın.",
+					"option": {
+						"enabled": {
+							"label": "Konteyner günlüklerini topla"
+						}
+					}
+				},
+				"dockerAlerts": {
+					"title": "Konteyner uyarıları",
+					"description": "Üzerindeki herhangi bir konteyner durdurulduğunda veya sağlık kontrolünden geçemediğinde bu ana makineyi ihlal edilmiş olarak işaretler ve değişiklikte bildirim gönderir. 0 koduyla çıkan konteynerler durdurulmuş sayılmaz. Capture çıkış kodlarını bildirmediği için Capture ana makinelerinde durdurulan her konteyner sayılır.",
+					"option": {
+						"onStopped": {
+							"label": "Bir konteyner durduğunda uyar"
+						},
+						"onUnhealthy": {
+							"label": "Bir konteyner sağlıksız olduğunda uyar"
+						}
+					}
+				},
+				"dockerTls": {
+					"title": "TLS kimlik bilgileri",
+					"description": "Karşılıklı TLS ile uzak bir Docker daemon'una bağlanır. docker --tlsverify komutuna vereceğiniz PEM dosyalarını yapıştırın. İstemci anahtarı saklanmadan önce şifrelenir ve bir daha gösterilmez.",
+					"option": {
+						"ca": {
+							"label": "CA sertifikası",
+							"placeholder": "-----BEGIN CERTIFICATE-----"
+						},
+						"cert": {
+							"label": "İstemci sertifikası",
+							"placeholder": "-----BEGIN CERTIFICATE-----"
+						},
+						"key": {
+							"label": "İstemci anahtarı",
+							"placeholder": "-----BEGIN PRIVATE KEY-----"
+						},
+						"ignoreTls": {
+							"label": "TLS/SSL hatalarını yoksay",
+							"description": "Daemon'un sertifikasının doğrulanmasını atlar, böylece CA sertifikası isteğe bağlı hale gelir. Daemon istemciyi doğruladığı için istemci sertifikası ve anahtarı yine de gereklidir."
+						},
+						"useTls": {
+							"label": "TLS kullan",
+							"plainWarning": "TLS olmadan Checkmate düz TCP üzerinden bağlanır (varsayılan bağlantı noktası 2375). Bağlantı şifrelenmez ve kimlik doğrulaması yapılmaz; yalnızca güvenilir bir ağda kullanın."
+						}
+					}
+				},
+				"heartbeatSlug": {
+					"label": "Slug",
+					"hint": "Bu monitörü ping URL'sinde tanımlar. Küçük harfler, rakamlar ve kısa çizgiler.",
+					"editAlert": "Slug'ı değiştirmek ping URL'sini değiştirir. Mevcut URL'yi kullanan işler çalışmayı bırakır."
+				},
+				"group": {
+					"title": "Grup",
+					"description": "Bu monitörü, monitör listesinde kendi bölümünde göstermek için bir gruba ekleyin. Gruplar Ayarlar'da oluşturulur. Grup olmaması için boş bırakın.",
+					"option": {
+						"name": {
+							"label": "Grup",
+							"placeholder": "Bir grup seçin"
+						}
+					}
+				}
+			}
+		},
+		"editUser": {
+			"form": {
+				"roles": {
+					"title": "Roller",
+					"description": "Kullanıcıya roller atayın. Birden fazla rol seçilebilir."
+				}
+			},
+			"dialog": {
+				"removeUser": {
+					"title": "Kullanıcıyı kaldır",
+					"content": "{{name}} adlı kullanıcıyı ekibinizden kaldırmak istediğinizden emin misiniz? Bu işlem geri alınamaz."
+				}
+			}
+		},
+		"incidents": {
+			"fallback": {
+				"title": "Olay yok — tüm sistemler sağlıklı",
+				"description": "Bir izleyici devre dışı kaldığında veya kurtarıldığında, olay zamanlama, izleyici detayları ve çözüm geçmişiyle birlikte burada görünecek."
+			},
+			"dialog": {
+				"resolveIncident": {
+					"title": "Olayı çöz",
+					"option": {
+						"comment": {
+							"label": "Yorum (isteğe bağlı)",
+							"placeholder": "Çözüm hakkında bir yorum ekleyin..."
+						}
+					}
+				},
+				"details": {
+					"analysis": "Olay analizi",
+					"comment": "Yorum:",
+					"detailsLabel": "Detaylar",
+					"downtime": "Kesinti süresi:",
+					"message": "Mesaj:",
+					"monitor": "Monitör:",
+					"overview": "Genel bakış",
+					"resolutionDetails": "Çözüm detayları",
+					"resolutionType": "Tür:",
+					"resolutionTypes": {
+						"automatic": "Otomatik",
+						"manual": "Manuel"
+					},
+					"resolve": "Olayı çöz",
+					"resolvedAt": "Çözülme zamanı:",
+					"resolvedBy": "Çözen:",
+					"startedAt": "Başlangıç zamanı:",
+					"status": "Durum:",
+					"statusCode": "Durum kodu:",
+					"timeline": "Zaman çizelgesi",
+					"title": "Olay detayları",
+					"url": "URL:"
+				}
+			},
+			"filters": {
+				"allMonitors": "Tüm monitörler",
+				"monitor": "Monitör",
+				"resolutionType": "Çözüm türü",
+				"resolutionTypes": {
+					"manual": "Manuel",
+					"automatic": "Otomatik",
+					"all": "Tümü"
+				}
+			},
+			"summaryCard": {
+				"activeIncidents": {
+					"title": "Aktif olaylar",
+					"active_zero": "Aktif olay yok",
+					"active_one": "{{count}} aktif olay",
+					"active_other": "{{count}} aktif olay"
+				},
+				"incidentStats": {
+					"avgResolutionTime": "Ort. çözüm süresi",
+					"mostAffectedMonitor": "En çok etkilenen monitör",
+					"title": "Olay istatistikleri",
+					"totalIncidents": "Toplam olay sayısı"
+				},
+				"latestIncidents": {
+					"title": "Son olaylar"
+				}
+			},
+			"table": {
+				"actions": {
+					"details": "Detaylar",
+					"goToMonitor": "Monitöre git",
+					"resolveManually": "Manuel olarak çöz"
+				},
+				"activeIncidents": "Aktif olaylar",
+				"headers": {
+					"endTime": "Bitiş zamanı",
+					"resolutionType": "Çözüm türü",
+					"startTime": "Başlangıç saati",
+					"statusCode": "Durum kodu"
+				},
+				"resolvedIncidents": "Çözülen olaylar",
+				"status": {
+					"active": "Aktif",
+					"resolved": "Çözüldü"
+				}
+			},
+			"header": {
+				"title": "Olaylar",
+				"description": "Bir izleyici devre dışı kaldığında veya kurtarıldığında, olaylar zamanlama, izleyici detayları ve çözüm geçmişiyle birlikte burada görünür."
+			}
+		},
+		"infrastructure": {
+			"charts": {
+				"labels": {
+					"disk": "Disk kullanımı",
+					"loopbackOnlyNotice": "Capture yalnızca konteyner ağ arayüzlerini görüyor ve hiçbiri gerçek trafik taşımıyor. Bu, Capture yalnızca kendi ağ ad alanını görebilen bir konteyner içinde çalıştığında normaldir — ana makineye benzer adlara sahip arayüzler (eth0, ens3) ana makinenin değil, konteynerin sanal arayüzleridir. Gerçek ağ etkinliğini görmek için Capture'ı doğrudan ana makinede çalıştırın.",
+					"temp": "Sıcaklık",
+					"sensor": "Sensör {{number}}",
+					"available": "Kullanılabilir"
+				}
+			},
+			"disks": {
+				"inodeUsage": "Inode kullanımı",
+				"space": "Alan",
+				"inodes": "Inode'lar",
+				"throughput": "Okuma ve yazma hızı",
+				"queueDepth": "G/Ç kuyruk derinliği",
+				"read": "Okuma",
+				"write": "Yazma"
+			},
+			"network": {
+				"throughput": "Aktarım hızı",
+				"packets": "Saniyedeki paket sayısı",
+				"errors": "Hatalar ve düşürülen paketler",
+				"sent": "Gönderilen",
+				"received": "Alınan",
+				"errIn": "Gelen hatalar",
+				"errOut": "Giden hatalar",
+				"dropIn": "Gelen düşürülenler",
+				"dropOut": "Giden düşürülenler",
+				"fifoIn": "Gelen FIFO hataları",
+				"fifoOut": "Giden FIFO hataları"
+			},
+			"raid": {
+				"state": "Durum",
+				"level": "Seviye",
+				"disks": "Diskler",
+				"degradedDisks": "Bozulmuş diskler",
+				"syncAction": "Eşitleme eylemi",
+				"syncProgress": "Eşitleme ilerlemesi",
+				"member": "Üye",
+				"time": "Zaman"
+			},
+			"agentErrors": {
+				"title": "Ajanın okuyamadığı değerler"
+			},
+			"gauges": {
+				"cpu": {
+					"lowerLabel": "Maks frekans",
+					"title": "CPU kullanımı",
+					"upperLabel": "Mevcut frekans"
+				},
+				"disk": {
+					"lowerLabel": "Boş",
+					"upperLabel": "Kullanılan"
+				},
+				"memory": {
+					"title": "Bellek kullanımı",
+					"upperLabel": "Kullanılan"
+				}
+			},
+			"statBoxes": {
+				"cpuFrequency": "CPU Frekansı",
+				"cpuLogical": "CPU (Mantıksal)",
+				"cpuPhysical": "CPU (fiziksel)",
+				"memory": "Bellek",
+				"os": "İşletim sistemi",
+				"host": "Ana makine",
+				"kernel": "Çekirdek",
+				"agent": "Ajan",
+				"maxFrequency": "Maks frekans"
+			},
+			"table": {
+				"headers": {
+					"cpu": "CPU",
+					"disk": "Disk",
+					"memory": "Bellek"
+				}
+			},
+			"tabs": {
+				"labels": {
+					"network": "Ağ",
+					"overview": "Genel bakış",
+					"disks": "Diskler",
+					"raid": "RAID"
+				}
+			},
+			"fallback": {
+				"actionButton": "Monitör oluşturun!",
+				"title": "Henüz altyapı izleyicisi yok",
+				"description": "Sunucu performansını izleyin, darboğazları belirleyin ve gerçek zamanlı altyapı izleme ile güvenilirliği sağlayın."
+			},
+			"header": {
+				"title": "Altyapı izleyicileri",
+				"description": "Sunucu performansını izleyin, darboğazları belirleyin ve gerçek zamanlı altyapı izleme ile güvenilirliği sağlayın."
+			}
+		},
+		"apiKeys": {
+			"fallback": {
+				"title": "Henüz API anahtarı yok",
+				"description": "Home Assistant gibi başka bir aracın bu Checkmate'i okuyabilmesi veya yönetebilmesi için bir API anahtarı oluşturun.",
+				"actionButton": "API anahtarı oluştur"
+			},
+			"table": {
+				"headers": {
+					"access": "Erişim",
+					"created": "Oluşturuldu",
+					"lastUsed": "Son kullanım",
+					"expires": "Sona erme"
+				},
+				"never": "Hiçbir zaman"
+			},
+			"access": {
+				"read": {
+					"label": "Salt okunur",
+					"description": "Görüntüleyebilir ve hiçbir şeyi değiştirmez."
+				},
+				"readWrite": {
+					"label": "Okuma ve yazma",
+					"description": "Oluşturabilir, değiştirebilir ve silebilir."
+				}
+			},
+			"role": {
+				"user": {
+					"description": "Herhangi bir ekip üyesinin gördüklerini görür: monitörler, kontroller, olaylar, bakım pencereleri, bildirim kanalları, durum sayfaları ve etiketler."
+				},
+				"admin": {
+					"description": "Yalnızca yöneticilerin gördüklerini de görür: sunucu tanılamaları, Docker konteyner günlükleri ve monitör gizli bilgilerini içeren monitör dışa aktarımı. Herhangi bir şeyi değiştirmek için gereklidir."
+				}
+			},
+			"form": {
+				"name": {
+					"title": "Ad",
+					"description": "Bu anahtarı tanımanızı sağlayacak bir ad, örneğin onu kullanan araç.",
+					"optionName": "Ad",
+					"placeholder": "Home Assistant"
+				},
+				"access": {
+					"title": "Kapsam",
+					"description": "Bu anahtarın yalnızca okuyabileceği mi, yoksa değiştirebileceği de mi."
+				},
+				"role": {
+					"title": "Rol",
+					"description": "Bu anahtarın kimin görünümüne sahip olduğu."
+				}
+			},
+			"created": {
+				"title": "Yeni API anahtarınız",
+				"description": "Checkmate API'sine yapılan isteklerde bu anahtarı bearer belirteci olarak kullanın.",
+				"keyLabel": "API anahtarı",
+				"copyNow": "Bu anahtarı şimdi kopyalayın. Yalnızca bir kez gösterilir ve tekrar okunamaz.",
+				"done": "Bitti"
+			},
+			"mcp": {
+				"title": "Bir yapay zekâ ajanı bağlayın",
+				"descriptionWithKey": "MCP sunucumuz üzerinden bir yapay zekâ ajanı bağlayabilirsiniz. Ajanınız için kurulumu kopyalayın; bu anahtarı zaten içerir.",
+				"descriptionWithoutKey": "MCP sunucumuz üzerinden bir yapay zekâ ajanı bağlayabilirsiniz. Ajanınız için kurulumu kopyalayın. API anahtarınızı kaydetmediyseniz yeni bir tane oluşturun.",
+				"urlLabel": "MCP sunucusu URL'si",
+				"claudeCodeLabel": "Claude Code: bu komutu çalıştırın",
+				"codexLabel": "Codex: bunu ~/.codex/config.toml dosyasına ekleyin",
+				"enable": {
+					"title": "MCP sunucusu",
+					"description": "Claude gibi yapay zekâ ajanlarının monitörlerinizi okumasına ve yönetmesine izin verin. Her ajan bir API anahtarıyla bağlanır."
+				}
+			},
+			"delete": {
+				"description": "Bu anahtarı kullanan her şey hemen çalışmayı durdurur. Bu işlem geri alınamaz."
+			}
+		},
+		"tags": {
+			"header": {
+				"title": "Etiketler",
+				"description": "Monitörlerinizi etiketlerle düzenleyin"
+			},
+			"fallback": {
+				"title": "Henüz etiket yok",
+				"description": "Monitörlerinizi etiketlerle düzenleyin. Bir etiket oluşturup bir monitöre atadığınızda, uygulama genelinde bu etikete göre filtreleme yapabilir ve etiket ayrıntılarını burada görebilirsiniz.",
+				"actionButton": "Etiket oluştur"
+			},
+			"table": {
+				"headers": {
+					"color": "Renk",
+					"appearance": "Görünüm"
+				}
+			},
+			"form": {
+				"name": {
+					"title": "Etiket adı",
+					"description": "Etiketiniz için bir ad seçin",
+					"optionName": "Etiket adı",
+					"placeholder": "ör. Grup 1"
+				},
+				"color": {
+					"title": "Etiket rengi",
+					"description": "Etiketiniz için bir renk seçin",
+					"optionName": "Etiket rengi",
+					"placeholder": "ör. #13715B"
+				}
+			}
+		},
+		"groups": {
+			"fallback": {
+				"title": "Henüz grup yok",
+				"description": "Gruplar, ilgili monitörleri monitör listelerinde birlikte gösterir; her grup kendi kartındadır. Burada bir grup oluşturun, ardından bir monitörde seçin.",
+				"actionButton": "Grup oluştur"
+			},
+			"actions": {
+				"rename": "Yeniden adlandır"
+			},
+			"form": {
+				"name": {
+					"title": "Grup adı",
+					"description": "Grubunuz için bir ad seçin. Bir monitör tek bir grupta olabilir.",
+					"optionName": "Grup adı",
+					"placeholder": "örn. Web siteleri"
+				}
+			},
+			"delete": {
+				"title": "{{name}} grubu silinsin mi?",
+				"description": "Monitörleri korunur ve artık bir grupta olmaz. Bu işlem geri alınamaz."
+			}
+		},
+		"logs": {
+			"fallback": {
+				"title": "Henüz günlük yok",
+				"description": "Sunucu etkinliği, uyarılar ve hatalar Checkmate çalıştıkça burada görünecek."
+			},
+			"tabs": {
+				"diagnostics": "Teşhis",
+				"logs": "Sunucu günlükleri",
+				"queue": "İş kuyruğu"
+			},
+			"logLevelSelect": {
+				"label": "Günlük seviyesi"
+			},
+			"workers": "İşçiler",
+			"workersExplainers": "İşçi süreçlerini gösterir. İşçi kimlikleri kısaltılmıştır, tam kimliği görmek için üzerine gelin",
+			"jobQueue": "İş kuyruğu",
+			"jobQueueExplainer": "<highlight>Vurgulanan satırlar</highlight> şu anda bir işçi tarafından işlenmekte olan işlerdir.",
+			"failedJobs": "Başarısız işler",
+			"failedJobsExplainer": "Monitöre göre son başarısızlıklar — son başarısızlık zamanı, başarısızlık sayısı ve nedeni.",
+			"noLogs": "Günlük bulunamadı",
+			"metrics": {
+				"jobs": "İşler",
+				"activeJobs": "Aktif işler",
+				"failingJobs": "Başarısız olan işler",
+				"totalRuns": "Toplam çalıştırma",
+				"totalFailures": "Toplam başarısızlık"
+			},
+			"diagnostics": {
+				"stats": {
+					"eventLoopDelay": "Olay döngüsü gecikmesi",
+					"uptime": "Çalışma süresi",
+					"usedHeapSize": "Kullanılan heap boyutu",
+					"totalHeapSize": "Toplam heap boyutu",
+					"osMemoryLimit": "İşletim sistemi bellek limiti"
+				},
+				"mongoDBStats": {
+					"readyState": "Hazır olma durumu",
+					"readsPerSecond": "Okuma/sn",
+					"insertsPerSecond": "Ekleme/sn",
+					"updatesPerSecond": "Güncelleme/sn",
+					"deletesPerSecond": "Silme/sn",
+					"writesPerSecond": "Toplam yazma/sn",
+					"host": "Ana bilgisayar",
+					"port": "Port",
+					"dbName": "Veritabanı adı",
+					"storageSize": "Depolama boyutu"
+				},
+				"mongoDBCollectionStats": {
+					"documents": "Belgeler: {{count}}",
+					"bucketCount": "Bucket sayısı: {{count}}",
+					"storageSize": "Depolama boyutu: {{size}}",
+					"indexSize": "Dizin boyutu: {{size}}",
+					"totalSize": "Toplam boyut: {{size}}",
+					"dbUsageTooltip": "DB depolama payı: %{{percentage}}"
+				},
+				"gauges": {
+					"heapAllocation": "Heap tahsisi",
+					"heapUsage": "Heap kullanımı",
+					"heapUtilization": "Heap verimliliği",
+					"instantCpuUsage": "CPU kullanımı",
+					"availableMemoryPercentage": "% kullanılabilir bellek",
+					"allocatedPercentage": "% tahsis edilmiş",
+					"usedSPercentage": "Tek CPU çekirdeğinin %'si",
+					"total": "Toplam",
+					"used": "Kullanılan"
+				},
+				"sections": {
+					"runtimeStats": {
+						"title": "Çalışma istatistikleri",
+						"description": "Node.js süreci ve ana makinenin anlık görüntüsü. 5 saniyede bir güncellenir."
+					},
+					"memoryCpu": {
+						"title": "Bellek ve CPU",
+						"description": "Sürecin ayrılmış belleğini ve ana makinenin CPU'sunu nasıl kullandığı."
+					},
+					"mongoDBStats": {
+						"title": "MongoDB istatistikleri",
+						"description": "MongoDB metriklerinin anlık görüntüsü"
+					},
+					"mongoDBCollectionStats": {
+						"title": "MongoDB koleksiyon istatistikleri",
+						"description": "MongoDB koleksiyonlarına ait istatistikler"
+					}
+				}
+			},
+			"table": {
+				"headers": {
+					"host": "Ana bilgisayar",
+					"processId": "Süreç kimliği",
+					"workerId": "İşçi kimliği",
+					"workerMode": "İşçi modu",
+					"lastSeenAt": "Son görülme",
+					"timestamp": "Zaman damgası",
+					"level": "Seviye",
+					"service": "Servis",
+					"monitorId": "Monitör ID",
+					"runCount": "Çalışma sayısı",
+					"failCount": "Başarısızlık sayısı",
+					"nextScheduledAt": "Sonraki çalıştırma",
+					"lockedBy": "Kilitleyen",
+					"lastFinishedAt": "Son tamamlanma zamanı",
+					"lastFailedAt": "Son başarısızlık zamanı",
+					"failReason": "Başarısızlık nedeni",
+					"state": "Durum"
+				}
+			},
+			"queueFallback": {
+				"title": "Kuyrukta iş yok",
+				"description": "Zamanlanmış veya çalışan izleyici kontrolleri burada görünür. Boş bir kuyruk her şeyin güncel olduğu anlamına gelir."
+			},
+			"header": {
+				"title": "Günlükler ve kuyruk",
+				"description": "Sunucu günlüklerini, izleyici iş kuyruğunu ve çalışma zamanı tanılarını tek bir yerde inceleyin."
+			},
+			"details": {
+				"fields": "Alanlar",
+				"stack": "Yığın izi"
+			}
+		},
+		"maintenanceWindow": {
+			"fallback": {
+				"actionButton": "Bakım penceresi oluşturun!",
+				"title": "Planlanmış bakım penceresi yok",
+				"description": "Planlı kesintileri zamanlayın; uyarılar bastırılsın, ekibiniz ve kullanıcılarınız ne bekleyeceklerini bilsin."
+			},
+			"table": {
+				"headers": {
+					"nextWindow": "Sonraki pencere",
+					"repeat": "Tekrarla"
+				}
+			},
+			"form": {
+				"general": {
+					"title": "Genel ayarlar",
+					"description": "Bakım pencereniz için bir ad ve tekrar seçeneği belirleyin.",
+					"option": {
+						"name": {
+							"label": "Ad",
+							"placeholder": "örn. Haftalık Bakım"
+						},
+						"repeat": {
+							"label": "Tekrarla"
+						}
+					}
+				},
+				"startDate": {
+					"title": "Başlangıç tarihi",
+					"description": "Bakım pencereniz için başlangıç tarihini seçin.",
+					"option": {
+						"startDate": {
+							"label": "Başlangıç tarihi"
+						}
+					}
+				},
+				"startTime": {
+					"title": "Başlangıç saati",
+					"description": "Bakım pencereniz için başlangıç saati ve süreyi ayarlayın. Tüm değerler UTC cinsindendir",
+					"option": {
+						"duration": {
+							"label": "Süre"
+						},
+						"startTime": {
+							"label": "Başlangıç saati"
+						}
+					},
+					"monitors": {
+						"title": "Monitörler",
+						"description": "Bakım penceresinin uygulanacağı monitörler",
+						"option": {
+							"addMonitors": {
+								"label": "Monitör ekle"
+							}
+						}
+					}
+				}
+			},
+			"header": {
+				"title": "Bakım pencereleri",
+				"description": "Planlı kesintileri zamanlayın; uyarılar bastırılsın, ekibiniz ve kullanıcılarınız ne bekleyeceklerini bilsin."
+			}
+		},
+		"notifications": {
+			"fallback": {
+				"actionButton": "Kanal oluştur",
+				"title": "Henüz bildirim kanalı yok",
+				"description": "Slack, Discord, e-posta, webhook ve daha fazlasını bağlayın — olaylar olur olmaz doğru kişilere haber verilir."
+			},
+			"form": {
+				"accessToken": {
+					"optionAccessToken": "Erişim token'ı",
+					"placeholder": "syt_YWxleF9ob2xsaWRheQ_VmtScmV0U2VjcmV0S2V5_abc123"
+				},
+				"address": {
+					"description": "Bildirimlerin gönderileceği adres.",
+					"optionAddress": "Adres",
+					"placeholderEmail": "example@example.com",
+					"placeholderWebhook": "https://your-server.com/webhook",
+					"title": "Adres"
+				},
+				"homeServer": {
+					"optionHomeServer": "Ana sunucu",
+					"placeholder": "example.com"
+				},
+				"matrix": {
+					"description": "Bildirimler için Matrix ana sunucu bağlantınızı yapılandırın.",
+					"title": "Matrix yapılandırması"
+				},
+				"notificationName": {
+					"description": "Bildirim kanalı için açıklayıcı bir ad",
+					"optionName": "Kanal adı",
+					"placeholder": "örn. Üretim Uyarıları",
+					"title": "Kanal adı"
+				},
+				"pagerDuty": {
+					"description": "Uyarıları almak için PagerDuty entegrasyon anahtarınız.",
+					"optionIntegrationKey": "Entegrasyon anahtarı",
+					"placeholder": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6",
+					"title": "Entegrasyon anahtarı"
+				},
+				"roomId": {
+					"optionRoomId": "Oda ID",
+					"placeholder": "!abcdefg:matrix.org"
+				},
+				"type": {
+					"description": "Oluşturulacak bildirim kanalı türünü seçin.",
+					"optionType": "Tür",
+					"title": "Kanal türü",
+					"value": {
+						"email": "E-posta",
+						"slack": "Slack",
+						"discord": "Discord",
+						"webhook": "Webhook",
+						"rocket_chat": "Rocket.Chat",
+						"mattermost": "Mattermost",
+						"pager_duty": "PagerDuty",
+						"matrix": "Matrix",
+						"teams": "Teams",
+						"telegram": "Telegram",
+						"pushover": "Pushover",
+						"signalgrid": "Signalgrid",
+						"twilio": "Twilio",
+						"ntfy": "ntfy"
+					}
+				},
+				"telegram": {
+					"title": "Telegram yapılandırması",
+					"description": "Telegram bildirimlerini etkinleştirmek için, Telegram botlarını oluşturup yönetmek için kullanılan resmi bot BotFather ile bir Telegram botu oluşturun. Daha sonra, API jetonunu (token) ve sohbet kimliğini (chat ID) alın ve buraya yazın.",
+					"optionBotToken": "Bot token",
+					"placeholderBotToken": "123456789:ABCdefGhIJKlmNoPQRsTUVwxyZ",
+					"optionChatId": "Sohbet ID",
+					"placeholderChatId": "-1001234567890",
+					"optionThreadId": "Konu kimliği (isteğe bağlı)",
+					"placeholderThreadId": "42"
+				},
+				"pushover": {
+					"title": "Pushover yapılandırması",
+					"description": "Pushover uygulama belirtecinizi ve kullanıcı anahtarınızı girin.",
+					"optionAppToken": "Uygulama belirteci",
+					"placeholderAppToken": "Uygulama belirtecini girin",
+					"optionUserKey": "Kullanıcı anahtarı",
+					"placeholderUserKey": "Kullanıcı anahtarını girin"
+				},
+				"signalgrid": {
+					"title": "Signalgrid yapılandırması",
+					"description": "Cihazlarınızda anlık bildirim almak için Signalgrid'i yapılandırın.",
+					"optionClientKey": "İstemci anahtarı",
+					"placeholderClientKey": "Signalgrid istemci anahtarınız",
+					"optionChannel": "Kanal",
+					"placeholderChannel": "Signalgrid kanalınız"
+				},
+				"twilio": {
+					"title": "Twilio yapılandırması",
+					"description": "SMS göndermek için Twilio hesap kimlik bilgilerinizi girin.",
+					"optionAccountSid": "Hesap SID",
+					"placeholderAccountSid": "Hesap SID girin",
+					"optionAuthToken": "Kimlik doğrulama belirteci",
+					"placeholderAuthToken": "Kimlik doğrulama belirtecini girin",
+					"optionFromNumber": "Gönderen numara",
+					"placeholderFromNumber": "+1234567890",
+					"optionToNumber": "Alıcı numara",
+					"placeholderToNumber": "+1234567890"
+				},
+				"ntfy": {
+					"title": "ntfy yapılandırması",
+					"description": "Anlık bildirimler için bir ntfy sunucusu ve konusu yapılandırın.",
+					"optionServerUrl": "Sunucu URL'si",
+					"placeholderServerUrl": "https://ntfy.sh",
+					"optionTopic": "Konu",
+					"placeholderTopic": "checkmate-alerts"
+				}
+			},
+			"table": {
+				"headers": {
+					"destination": "Hedef"
+				}
+			},
+			"header": {
+				"title": "Bildirimler",
+				"description": "Slack, Discord, e-posta, webhook ve daha fazlasını bağlayın — olaylar olur olmaz doğru kişilere haber verilir."
+			}
+		},
+		"pageSpeed": {
+			"charts": {
+				"common": {
+					"cls": "Cumulative Layout Shift (CLS)",
+					"fcp": "First Contentful Paint (FCP)",
+					"lcp": "Largest Contentful Paint (LCP)",
+					"si": "Speed Index (SI)",
+					"tbt": "Total Blocking Time (TBT)"
+				},
+				"legend": {
+					"title": "PageSpeed raporu",
+					"weight": "Ağırlık"
+				},
+				"pie": {
+					"title": "Performans raporu"
+				}
+			},
+			"table": {
+				"headers": {
+					"pageSpeedScore": "PageSpeed puanı"
+				}
+			},
+			"fallback": {
+				"actionButton": "Monitör oluşturun!",
+				"title": "Henüz PageSpeed izleyicisi yok",
+				"description": "Core Web Vitals ve Lighthouse puanlarını zaman içinde izleyerek kullanıcılarınız fark etmeden gerilemeleri yakalayın."
+			},
+			"header": {
+				"title": "PageSpeed izleyicileri",
+				"description": "Core Web Vitals ve Lighthouse puanlarını zaman içinde izleyerek kullanıcılarınız fark etmeden gerilemeleri yakalayın."
+			},
+			"strategy": {
+				"desktop": "Masaüstü",
+				"mobile": "Mobil"
+			}
+		},
+		"settings": {
+			"tabs": {
+				"general": "Genel",
+				"monitoring": "İzleme",
+				"email": "E-posta",
+				"integrations": "Entegrasyonlar",
+				"tags": "Etiketler",
+				"groups": "Gruplar",
+				"proxies": "Proxy sunucuları",
+				"apiKeys": "API anahtarları",
+				"data": "Veri",
+				"connect": "Checkmate Connect"
+			},
+			"form": {
+				"timezone": {
+					"title": "Tarih ve saat",
+					"description": "Uygulama genelinde tarih ve saatleri göstermek için kullanılan saat dilimini ve saat biçimini seçin.",
+					"option": {
+						"timezone": {
+							"label": "Görüntüleme saat dilimi",
+							"browserDefault": "Tarayıcı varsayılanı ({{timezone}})"
+						},
+						"timeFormat": {
+							"label": "Saat biçimi",
+							"24h": "24 saat",
+							"12h": "12 saat"
+						}
+					}
+				},
+				"ui": {
+					"title": "Görünüm",
+					"description": "Açık ve koyu mod arasında geçiş yapın, dili değiştirin veya grafik görüntüleme türünü özelleştirin.",
+					"option": {
+						"theme": {
+							"label": "Tema modu",
+							"light": "Açık",
+							"dark": "Koyu"
+						},
+						"language": {
+							"label": "Dil"
+						},
+						"chartType": {
+							"label": "Grafik türü",
+							"histogram": "Histogram",
+							"heatmap": "Isı haritası"
+						}
+					}
+				},
+				"globalProxy": {
+					"title": "Genel proxy",
+					"description": "İzleme kontrollerini varsayılan olarak bir proxy üzerinden yönlendirin. Proxy ayarı \"Varsayılan\" olan tüm HTTP monitörleri için geçerlidir; \"Asla proxy kullanma\" veya özel bir proxy olarak ayarlanmış monitörler etkilenmez.",
+					"option": {
+						"enabled": {
+							"label": "Genel proxy kullan"
+						},
+						"proxy": {
+							"label": "Bir genel proxy seçin"
+						},
+						"empty": {
+							"text": "Henüz yapılandırılmış proxy yok.",
+							"link": "Önce bir tane oluşturun"
+						}
+					}
+				},
+				"pagespeed": {
+					"title": "Google PageSpeed API anahtarı",
+					"description": "Google PageSpeed izlemesini etkinleştirmek için Google PageSpeed API anahtarınızı girin.",
+					"option": {
+						"apiKey": {
+							"label": "PageSpeed API anahtarı",
+							"placeholder": "Google PageSpeed API anahtarınızı girin"
+						}
+					}
+				},
+				"url": {
+					"title": "Durum sayfasında monitör IP/URL gösterimi",
+					"description": "Monitörün IP adresini veya URL'sini herkese açık durum sayfasında görüntüleyin. Devre dışı bırakılırsa hassas bilgileri korumak için yalnızca monitör adı gösterilir.",
+					"option": {
+						"showURL": {
+							"label": "Durum sayfasında IP/URL göster"
+						}
+					}
+				},
+				"stats": {
+					"title": "Monitör geçmişi",
+					"description": "Ekibinizin tüm izleme geçmişini ve istatistiklerini temizleyin. Bu işlem geri alınamaz.",
+					"option": {
+						"clear": {
+							"label": "Tüm istatistikleri temizle. Bu işlem geri alınamaz."
+						}
+					},
+					"dialog": {
+						"title": "Tüm izleme geçmişi temizlensin mi?",
+						"description": "Bu işlem geri alınamaz"
+					}
+				},
+				"retention": {
+					"title": "Veri saklama",
+					"description": "Kontrol saklama süresi, son grafikler, kontrol listesi ve durum sayfaları için tek tek kontrollerin ne kadar süre saklanacağını belirler. Uzun vadeli geçmiş, hafta, ay, yıl ve tüm zamanlar grafikleri için günlük ortalamaların ne kadar süre saklanacağını belirler.",
+					"option": {
+						"days": {
+							"label": "Kontrol saklama süresi (gün)",
+							"unlimited": "Sınırsız"
+						},
+						"summaryDays": {
+							"label": "Uzun vadeli geçmiş (gün)",
+							"validation": {
+								"belowChecks": "Uzun vadeli geçmiş, kontrol saklama süresinden kısa olamaz"
+							}
+						}
+					}
+				},
+				"thresholds": {
+					"title": "Genel eşikler",
+					"description": "Altyapı izleme için genel CPU, bellek, disk ve sıcaklık eşiklerini ayarlayın. Bunlar, geçersiz kılınmadığı sürece tüm donanım monitörlerine uygulanır.",
+					"option": {
+						"cpu": {
+							"label": "CPU eşiği (%)",
+							"placeholder": "1 - 100"
+						},
+						"memory": {
+							"label": "Bellek eşiği (%)",
+							"placeholder": "1 - 100"
+						},
+						"disk": {
+							"label": "Disk eşiği (%)",
+							"placeholder": "1 - 100"
+						},
+						"temperature": {
+							"label": "Sıcaklık eşiği (°C)",
+							"placeholder": "1 - 150"
+						}
+					}
+				},
+				"email": {
+					"title": "E-posta ayarları",
+					"description": "Sisteminiz için e-posta ayarlarını yapılandırın. Bu, bildirim ve uyarı göndermek için kullanılır.",
+					"descriptionTransport": "Bu, NodeMailer için SMTP aktarımı oluşturur",
+					"descriptionTransportLink": "Özellikleri burada görün",
+					"option": {
+						"host": {
+							"label": "E-posta sunucusu - Bağlanılacak ana bilgisayar adı veya IP adresi",
+							"placeholder": "smtp.gmail.com"
+						},
+						"port": {
+							"label": "E-posta portu - Bağlanılacak port",
+							"placeholder": "587"
+						},
+						"address": {
+							"label": "E-posta adresi - Kimlik doğrulama için kullanılır",
+							"placeholder": "you@example.com"
+						},
+						"user": {
+							"label": "E-posta kullanıcısı - Kimlik doğrulama için kullanıcı adı, belirtilirse e-posta adresini geçersiz kılar",
+							"placeholder": "Gerekli değilse boş bırakın"
+						},
+						"password": {
+							"label": "E-posta parolası - Kimlik doğrulama için parola",
+							"placeholder": "Parolanızı girin"
+						},
+						"tlsServername": {
+							"label": "TLS sunucu adı - Ana bilgisayar IP olduğunda TLS doğrulama için isteğe bağlı ana bilgisayar adı",
+							"placeholder": "example.com"
+						},
+						"connectionHost": {
+							"label": "E-posta bağlantı sunucusu - HELO/EHLO karşılamasında kullanılacak ana bilgisayar adı",
+							"placeholder": "localhost"
+						},
+						"secure": {
+							"label": "SSL kullan (önerilen): Bağlantıyı SSL/TLS ile şifreleyin"
+						},
+						"pool": {
+							"label": "Bağlantı havuzunu etkinleştir: Performansı artırmak için mevcut bağlantıları yeniden kullanın"
+						},
+						"ignoreTLS": {
+							"label": "STARTTLS'yi devre dışı bırak: Sunucu desteklese bile TLS kullanma"
+						},
+						"requireTLS": {
+							"label": "STARTTLS'yi zorunlu kıl: TLS yükseltmesini zorunlu kıl, desteklenmiyorsa başarısız ol"
+						},
+						"rejectUnauthorized": {
+							"label": "Geçersiz sertifikaları reddet: Kendinden imzalı veya güvenilmeyen sertifikalı bağlantıları reddet"
+						},
+						"displayName": {
+							"label": "Gönderen adı (isteğe bağlı) - Gönderen alanında gösterilen kullanıcı dostu ad",
+							"placeholder": "Checkmate bildirimleri"
+						}
+					}
+				},
+				"egress": {
+					"title": "Giden bağlantı öz denetimi",
+					"description": "Bu örnekten bir dizi güvenilirlik hedefini düzenli olarak yoklar. Hiçbirine ulaşılamadığı sürece giden bağlantı kesik kabul edilir ve monitör hataları olay olarak kaydedilmez.",
+					"option": {
+						"enabled": {
+							"label": "Giden bağlantı öz denetimini etkinleştir"
+						},
+						"targets": {
+							"label": "Güvenilirlik hedefleri",
+							"placeholder": "https://example.com\ndns.google:53\n1.1.1.1",
+							"helper": "Her satıra bir tane, en fazla {{max}}. Varsayılanları kullanmak için boş bırakın (https://www.google.com/generate_204, https://www.cloudflare.com/cdn-cgi/trace). Yalın bir ana bilgisayar veya IP'ye ping atılır (ICMP), host:port bir TCP bağlantısı açar ve http:// veya https:// URL'si HTTP üzerinden istenir.",
+							"validation": {
+								"max": "En fazla {{max}} hedef",
+								"length": "Her hedef en fazla {{max}} karakter olmalıdır",
+								"invalid": "\"{{target}}\" bir ana bilgisayar adı veya IP adresi, host:port ya da http(s) URL'si değil"
+							}
+						}
+					}
+				},
+				"demoMonitors": {
+					"title": "Demo monitörler",
+					"description": "Gösterim amaçlı örnek monitörler ekleyin."
+				},
+				"removeMonitors": {
+					"title": "Sistemi sıfırla",
+					"description": "Sistemdeki tüm monitörleri kaldır.",
+					"dialog": {
+						"title": "Tüm monitörler kaldırılsın mı?",
+						"description": "Bu işlem geri alınamaz.",
+						"paragraph": "Tüm kontrol geçmişi, olaylar, planlanmış bakım pencereleri ve bu monitörleri kullanan durum sayfaları da kaldırılacaktır. Verilerin yedeğini saklamak istiyorsanız, önce monitörleri dışa aktarın."
+					}
+				},
+				"exportMonitors": {
+					"title": "Monitörleri dışa aktar"
+				},
+				"importExportMonitors": {
+					"title": "Monitörleri içe / dışa aktar",
+					"description": "Yedekleme veya aktarım için monitör verilerinizi JSON dosyası olarak içe veya dışa aktarın.",
+					"backupNotice": "Bu JSON dosyası yalnızca monitörlerinizi içerir, bu nedenle tam bir yedek değildir. Checkmate verilerinizi yedeklemek veya geri yüklemek için Checkmate Connect kullanın.",
+					"connectTabLink": "Checkmate Connect sekmesini aç",
+					"connectSiteLink": "Checkmate Connect web sitesini ziyaret et"
+				},
+				"connect": {
+					"superadminOnly": "Bu sunucuyu yalnızca bir süper yönetici kaydedebilir, uzaktan erişimi değiştirebilir, yedek alıp geri yükleyebilir veya kaydını kaldırabilir. Rolünüz yakın zamanda değiştiyse oturumu kapatıp yeniden açın.",
+					"clickToConfirm": "Onaylamak için tekrar tıklayın",
+					"status": {
+						"title": "Durum",
+						"description": "Bu kurulumun bağlantı durumu.",
+						"enrolled": "Kayıtlı",
+						"notEnrolled": "Kayıtlı değil",
+						"connected": "Tünel bağlı",
+						"disconnected": "Tünel bağlı değil",
+						"connecting": "Tünel bağlanıyor",
+						"remoteAccessOff": "Uzaktan erişim kapalı",
+						"agentId": "Ajan ID",
+						"lastConnected": "Son bağlantı",
+						"siteLink": "{{site}}'yu aç"
+					},
+					"getStarted": {
+						"title": "Başlarken",
+						"description": "Checkmate Connect bu kuruluma her yerden erişmenizi sağlar ve şifreli yedeklerini bulutta saklar.",
+						"steps": {
+							"account": {
+								"title": "Connect hesabı oluşturun",
+								"body": "{{site}} adresinde bir e-posta adresi ve parolayla kaydolun."
+							},
+							"server": {
+								"title": "Sunucunuzu ekleyin",
+								"body": "Kimlik bilgisi bloğunu almak için Connect panelinde sunucuya bir ad verin. Blok yalnızca bir kez gösterilir, hemen kopyalayın."
+							},
+							"paste": {
+								"title": "Buraya yapıştırın",
+								"body": "Kimlik bilgisi bloğunu aşağıdaki kutuya yapıştırın ve Kaydı tamamla'ya tıklayın."
+							},
+							"remoteAccess": {
+								"title": "Uzaktan erişimi açın",
+								"body": "Tünel bağlandığında Connect adresiniz kullanılabilir hale gelir."
+							}
+						},
+						"button": "{{site}}'ya git"
+					},
+					"enroll": {
+						"title": "Kurulum kaydı",
+						"description": "Checkmate Connect panonuzdaki kimlik bilgisi bloğunu yapıştırın. Kimlik bilgisi bu kurulumun veritabanında şifreli olarak saklanır ve yalnızca Checkmate Connect ile kimlik doğrulamak için dışarı gönderilir.",
+						"button": "Kaydı tamamla"
+					},
+					"remoteAccess": {
+						"title": "Uzaktan erişim",
+						"description": "Bu kuruluma Connect adresinizden erişebilmeniz için giden bir tünel açık tutulur. Hiçbir gelen bağlantı noktası açılmaz."
+					},
+					"tooltips": {
+						"enroll": "Bu sunucuyu hesabınıza bağlayın",
+						"unenroll": "Bu sunucunun Connect bağlantısını kesin",
+						"generateKey": "Yedeklerinizin kilidini açan anahtarı oluşturun",
+						"lostKey": "Yeni bir anahtarla baştan başlayın",
+						"runFull": "Tüm veritabanını şimdi yedekleyin",
+						"runConfig": "Kontrol geçmişi dışındaki her şeyi yedekleyin",
+						"importKey": "Orijinal sunucunuzdaki anahtarı kullanın",
+						"useKey": "Bu anahtarı yedeklerinizle doğrulayın",
+						"replaceKey": "Başka bir kurtarma anahtarına geçin",
+						"restore": "Bu sunucunun verilerini bu yedekle değiştirin"
+					},
+					"backup": {
+						"title": "Bulut yedekleri",
+						"description": "Bu kurulumun veritabanının Checkmate Connect hizmetine yüklenen şifreli yedekleri. Veriler yüklenmeden önce burada şifrelenir; bulutta yalnızca şifreli veri saklanır.",
+						"needsKey": "Yedeklemeye başlamak için aşağıdan bir kurtarma anahtarı ayarlayın.",
+						"generateKey": "Kurtarma anahtarı oluştur",
+						"existingBackups": "Bu hesapta zaten bulut yedekleri var. Bunları geri yüklemek için orijinal sunucunuzdaki kurtarma anahtarını girin.",
+						"lostKey": "Anahtarımı kaybettim",
+						"lostKeyWarning": "Mevcut bulut yedekleriniz orijinal anahtar olmadan geri yüklenemez. Yeni anahtarla alınan ilk yedekten sonra 30 gün saklanırlar, böylece orijinal anahtarı bulursanız geri dönebilirsiniz.",
+						"importKey": "Zaten bir kurtarma anahtarım var",
+						"importKeyHelp": "Orijinal sunucunuzdaki 64 karakterlik anahtarı yapıştırın. Checkmate, anahtarı kaydetmeden önce doğrulamak için bulut yedeklerinizden birinin şifresini çözer.",
+						"replaceKey": "Farklı bir kurtarma anahtarı kullan",
+						"replaceKeyHelp": "Bunun yerine kullanmak istediğiniz 64 karakterlik anahtarı yapıştırın. Checkmate, anahtarı doğrulamak için bulut yedeklerinizin şifresini çözer ve hiçbiri açılmazsa mevcut anahtarınızı korur.",
+						"replaceKeyWarning": "Geçiş yaptıktan sonra mevcut anahtarınızla alınan yedekler geri yüklenemez.",
+						"importKeyConfirm": "Bu anahtarı kullan",
+						"verifyOutcome": {
+							"ok": "Kurtarma anahtarı kaydedildi",
+							"wrong-key": "Bu anahtar bulut yedeklerinizin şifresini çözmüyor",
+							"no-backups": "Bu anahtarın doğrulanabileceği bulut yedeği yok",
+							"failed": "Anahtar doğrulanamadı: {{error}}"
+						},
+						"keyTitle": "Kurtarma anahtarı",
+						"keyWarning": "Bu anahtarı bu sunucudan uzakta, güvenli bir yerde saklayın. Yalnızca bir kez gösterilir. Kaybederseniz bulut yedekleriniz geri yüklenemez ve kimse anahtarı sizin için kurtaramaz.",
+						"keyCopy": "Anahtarı kopyala",
+						"keyLabel": "Kurtarma anahtarınız",
+						"keyContinue": "Kaydettim",
+						"keyDone": "Anahtarı sakladım",
+						"keyShowAgain": "Anahtarı tekrar göster",
+						"keyVerifyHelp": "Anahtarı kaydettiğiniz yeri açın ve çalışan bir kopyanız olduğunu doğrulamak için buraya yapıştırın.",
+						"keyPlaceholder": "Kurtarma anahtarı",
+						"keyAcknowledge": "Bu anahtarı kaybedersem bulut yedeklerimi geri yükleyemeyeceğimi anlıyorum.",
+						"keyMismatch": "Bu, kurtarma anahtarınızla eşleşmiyor. Anahtarı tekrar gösterin ve yeni bir kopyasını kaydedin.",
+						"keyAckRequired": "Anladığınızı onaylamak için kutuyu işaretleyin.",
+						"toolsMissing": "Bulut yedekleri için mongodump ve mongorestore gerekir, ancak bunlar bu sunucuda bulunamadı.",
+						"toolsMac": "macOS üzerinde şunu çalıştırın: brew install mongodb/brew/mongodb-database-tools",
+						"toolsLink": "Linux için MongoDB Database Tools indir",
+						"toolsPath": "Başka bir yere kuruluysa CONNECT_MONGODUMP_BIN ve CONNECT_MONGORESTORE_BIN değişkenlerini ayarlayın. Araçlar bulunduktan sonra bu mesaj bir dakika içinde kaybolur.",
+						"runFull": "Şimdi yedekle",
+						"runConfig": "Yalnızca yapılandırmayı yedekle",
+						"kind": {
+							"full": "Tam veritabanı",
+							"config": "Yalnızca yapılandırma"
+						},
+						"progress": {
+							"idle": "Boşta",
+							"finished": {
+								"backup": {
+									"ok": "Yedekleme tamamlandı",
+									"failed": "Yedekleme başarısız oldu"
+								},
+								"restore": {
+									"ok": "Geri yükleme tamamlandı",
+									"failed": "Geri yükleme başarısız oldu"
+								},
+								"verify": {
+									"ok": "Kurtarma anahtarı kaydedildi",
+									"failed": "Anahtar doğrulaması başarısız oldu"
+								}
+							},
+							"queued": {
+								"backup": "Yedekleme işi kuyruğa alındı",
+								"restore": "Geri yükleme işi kuyruğa alındı"
+							},
+							"checking": "Anahtarınız doğrulanıyor…",
+							"restore": {
+								"downloading": "Adım 1/3: yedek indiriliyor",
+								"decrypting": "Adım 2/3: yedeğin şifresi çözülüyor",
+								"restoring": "Adım 3/3: veritabanınız geri yükleniyor"
+							},
+							"verify": {
+								"downloading": "Anahtarınız doğrulanıyor: yedek indiriliyor ({{attempt}}/{{attempts}})",
+								"decrypting": "Anahtarınız doğrulanıyor: yedeğin şifresi çözülüyor ({{attempt}}/{{attempts}})"
+							},
+							"backup": {
+								"dumping": "Adım 1/3: veritabanınız okunuyor ve şifreleniyor",
+								"uploading": "Adım 2/3: şifreli yedek yükleniyor",
+								"saving": "Adım 3/3: yedek hesabınıza kaydediliyor"
+							}
+						},
+						"progressWithPercent": "{{step}} (%{{percent}})",
+						"progressWithSize": "{{step}} ({{size}})",
+						"lastBackupSucceeded": "Son yedek ({{date}}): başarılı",
+						"lastBackupSucceededSize": "Son yedek ({{date}}): başarılı · {{size}}",
+						"lastBackupFailed": "Son yedek ({{date}}): başarısız — {{error}}",
+						"lastRestoreSucceeded": "Son geri yükleme ({{date}}): başarılı",
+						"lastRestoreFailed": "Son geri yükleme ({{date}}): başarısız — {{error}}",
+						"restore": {
+							"title": "Bir yedeği geri yükle",
+							"description": "Seçilen yedeği indirir, bu sunucuda doğrulayıp şifresini çözer, ardından mevcut veritabanını değiştirir.",
+							"empty": "Henüz doğrulanmış bulut yedeği yok.",
+							"button": "Geri yükle",
+							"confirmTitle": "Yedek geri yüklensin mi? ({{kind}}, tarih: {{date}})",
+							"confirmBody": "Bu işlem mevcut veritabanını değiştirir ve geri alınamaz. Kullanıcı hesapları da değiştirilir, bu nedenle ardından yedekteki bir hesapla oturum açın.",
+							"differentKey": "Farklı anahtar",
+							"expires": "Silinme: {{date}} sonrası"
+						}
+					},
+					"schedule": {
+						"title": "Zamanlanmış yedeklemeler",
+						"description": "Şifreli bulut yedeklemesini otomatik olarak çalıştırın. İlki bu özelliği açar açmaz başlar; başka bir yedekleme veya geri yükleme sürerken zamanı gelen zamanlanmış yedekleme bir sonraki aralığa kadar atlanır.",
+						"interval": "Yedekleme sıklığı",
+						"kind": "Yedek türü"
+					},
+					"recoveryKey": {
+						"title": "Kurtarma anahtarı",
+						"description": "Bulut yedeklerinizi bu sunucuda şifreler. Bu sunucudan asla çıkmaz ve o olmadan yedekleriniz geri yüklenemez.",
+						"set": "Bu sunucuda bir kurtarma anahtarı ayarlı."
+					},
+					"unenroll": {
+						"title": "Kaydı kaldır",
+						"description": "Bu kurulumun Checkmate Connect bağlantısını keser ve yerel kimlik bilgisini siler. Yerel izleme etkilenmez.",
+						"button": "Kaydı kaldır"
+					}
+				},
+				"about": {
+					"title": "Hakkında",
+					"developedBy": "Bluewave Labs tarafından geliştirildi"
+				},
+				"validation": {
+					"errorMessage": "Lütfen aşağıdaki doğrulama hatalarını düzeltin:"
+				},
+				"heartbeatKey": {
+					"title": "Heartbeat ping anahtarı",
+					"description": "Heartbeat monitörlerine ping göndermek için kullanılan anahtar.",
+					"noKey": "Henüz anahtar yok. Heartbeat ping'leri göndermeye başlamak için bir anahtar oluşturun.",
+					"keySet": "Bir anahtar ayarlı. Kopyalayabileceğiniz yeni bir anahtar almak için yenileyin.",
+					"generate": "Anahtar oluştur",
+					"rotate": "Anahtarı yenile",
+					"rotateConfirmTitle": "Heartbeat ping anahtarı yenilensin mi?",
+					"rotateConfirmBody": "Mevcut anahtar hemen çalışmayı bırakır. Bu takımdaki bir heartbeat monitörüne ping gönderen her iş güncellenmelidir.",
+					"keyLabel": "Ping anahtarı",
+					"copyNow": "Bu anahtarı şimdi kopyalayın. Tekrar gösterilmeyecek."
+				}
+			},
+			"header": {
+				"title": "Ayarlar",
+				"description": "SMTP, entegrasyonlar, saklama ve genel uygulama davranışını yapılandırın."
+			}
+		},
+		"statusPages": {
+			"deleteSuccess": "Durum sayfası başarıyla silindi",
+			"rangeSelectorAria": "Geçmiş aralığı",
+			"range": {
+				"latest": "En son",
+				"30d": "30 gün",
+				"60d": "60 gün",
+				"90d": "90 gün"
+			},
+			"fallback": {
+				"title": "Henüz durum sayfası yok",
+				"actionButton": "Durum sayfası oluşturun!",
+				"description": "Müşterilerinize ve paydaşlarınıza gerçek zamanlı çalışma süresi ve olay geçmişini gösteren herkese açık bir sayfa yayınlayın."
+			},
+			"monitorsList": {
+				"chartTypeHeatmap": "Isı haritası",
+				"chartTypeHistogram": "Histogram",
+				"noData": "Veri mevcut değil",
+				"infrastructure": {
+					"title": "Altyapı",
+					"cpu": "CPU",
+					"memory": "RAM",
+					"memoryText": "Bellek",
+					"disk": "Disk",
+					"usage": "Kullanım",
+					"used": "Kullanılan",
+					"total": "Toplam"
+				},
+				"uptime": {
+					"title": "Çalışma süresi",
+					"responseTime": "Yanıt süresi"
+				},
+				"chart": {
+					"avg": "ort {{value}}",
+					"downTooltip": "Çalışmıyor",
+					"heatmapAria": "Yanıt süresi ısı haritası",
+					"dayAria": "{{date}}, çalışma süresi {{uptime}}",
+					"dayUptime": "Çalışma süresi: {{uptime}} ({{upChecks}}/{{totalChecks}} kontrol)",
+					"dayAvgResponse": "Ort. yanıt: {{value}}",
+					"max": "maks {{value}}"
+				},
+				"status": {
+					"breached": "Eşik aşıldı",
+					"down": "Çalışmıyor",
+					"initializing": "Başlatılıyor",
+					"maintenance": "Bakım",
+					"paused": "Duraklatıldı",
+					"up": "Çalışıyor"
+				},
+				"incidents": {
+					"modalTitle": "Olaylar: {{date}}",
+					"loading": "Yükleniyor...",
+					"noIncidents": "Bu gün için bildirilen olay yok.",
+					"ongoing": "Devam ediyor",
+					"errorLoading": "Olaylar yüklenemedi."
+				}
+			},
+			"statusBar": {
+				"allDown": "Tüm sistemler çevrimdışı",
+				"allUp": "Tüm sistemler çalışıyor",
+				"degraded": "Bazı sistemlerde sorun yaşanıyor",
+				"unknown": "Sistem durumu belirlenemiyor",
+				"allBreached": "Tüm sistemler eşik değerlerini aştı",
+				"allMaintenance": "Tüm sistemler bakımda",
+				"allPaused": "Tüm sistemler duraklatıldı",
+				"allInitializing": "Tüm sistemler başlatılıyor",
+				"breachedAndDown": "Bazı sistemler eşik değerlerini aştı ve çalışmıyor",
+				"breached": "Bazı sistemler eşik değerlerini aştı",
+				"maintenanceAndDown": "Bazı sistemler bakım sırasında çalışmıyor",
+				"maintenance": "Bazı sistemler bakımda",
+				"partiallyPaused": "Bazı sistemler duraklatıldı",
+				"initializing": "Bazı sistemler başlatılıyor",
+				"noMonitors": "Hiç monitör yapılandırılmadı",
+				"monitoringSummary": "{{count}} hizmet izleniyor · 10 saniyede bir güncellenir",
+				"monitoringSummary_other": "{{count}} hizmet izleniyor · 10 saniyede bir güncellenir"
+			},
+			"table": {
+				"headers": {
+					"name": "Durum sayfası adı",
+					"url": "Herkese açık URL"
+				},
+				"published": "Yayında",
+				"unpublished": "Yayında değil"
+			},
+			"title": "Durum sayfaları",
+			"details": {
+				"empty": {
+					"title": "Burada henüz hiçbir şey yok",
+					"addMonitor": "Başlamak için bir monitör ekleyin"
+				},
+				"notFound": {
+					"title": "Durum sayfası bulunamadı",
+					"description": "Bu sayfa mevcut değil veya yayınlanmamış."
+				}
+			},
+			"form": {
+				"access": {
+					"title": "Erişim",
+					"description": "Durum sayfanız hazırsa yayında olarak işaretleyebilirsiniz.",
+					"option": {
+						"published": {
+							"name": "Yayında ve herkese açık"
+						}
+					}
+				},
+				"basicInfo": {
+					"title": "Temel bilgiler",
+					"description": "Şirket adını ve durum sayfanızın işaret ettiği alt alan adını tanımlayın.",
+					"option": {
+						"name": {
+							"label": "Şirket adı",
+							"placeholder": "Acme Inc."
+						},
+						"url": {
+							"label": "Durum sayfası adresiniz",
+							"placeholder": "my-status-page"
+						},
+						"customDomain": {
+							"label": "Özel alan adı",
+							"placeholder": "status.example.com",
+							"helper": "İsteğe bağlı. Durum sayfasını kendi alan adınızda sunmak için bir DNS kaydını bu Checkmate örneğine yönlendirin."
+						}
+					}
+				},
+				"monitors": {
+					"title": "Monitörler",
+					"description": "Durum sayfanızda görüntülenecek monitörleri seçin.",
+					"noMonitors": "Monitör seçilmedi",
+					"option": {
+						"monitors": {
+							"label": "Monitör seçin",
+							"placeholder": "Monitör arayın ve seçin..."
+						}
+					}
+				},
+				"timezone": {
+					"title": "Saat dilimi",
+					"description": "Durum sayfanızın görüntüleneceği saat dilimini seçin.",
+					"option": {
+						"timezone": {
+							"label": "Saat dilimi",
+							"placeholder": "Saat dilimi seçin..."
+						}
+					}
+				},
+				"appearance": {
+					"title": "Görünüm",
+					"description": "Herkese açık durum sayfanızın varsayılan görünümünü ve hissini tanımlayın.",
+					"option": {
+						"logo": {
+							"label": "Logo"
+						},
+						"color": {
+							"label": "Marka rengi"
+						}
+					}
+				},
+				"features": {
+					"title": "Özellikler",
+					"description": "Durum sayfanızda hangi bilgilerin görüntüleneceğini yapılandırın.",
+					"option": {
+						"showCharts": {
+							"label": "Yanıt süresi grafiklerini göster"
+						},
+						"showUptimePercentage": {
+							"label": "Çalışma süresi yüzdesini göster"
+						},
+						"showAdminLoginLink": {
+							"label": "Yönetici giriş bağlantısını göster"
+						},
+						"showInfrastructure": {
+							"label": "Altyapı metriklerini göster"
+						}
+					}
+				},
+				"theme": {
+					"description": "Genel durum sayfanız için görsel stili seçin.",
+					"label": "Tema",
+					"options": {
+						"bold": {
+							"description": "Büyük tipografi ve kendinden emin aralıklar. Marka odaklı sayfalar için harika.",
+							"name": "Kalın"
+						},
+						"editorial": {
+							"description": "Serifli başlıklar ve ince ayraçlar. Belirgin ve sakin.",
+							"name": "Editöryal"
+						},
+						"minimal": {
+							"name": "Minimal",
+							"description": "Yalnızca temel öğelerle düz, odaklı ve kompakt."
+						},
+						"modern": {
+							"description": "Atan bir durum noktası ve yumuşakça solan kartlarla SaaS kalitesinde.",
+							"name": "Modern"
+						},
+						"refined": {
+							"description": "Temiz, profesyonel, klasik Checkmate görünümüne yakın.",
+							"name": "Zarif"
+						}
+					},
+					"title": "Sayfa teması"
+				},
+				"themeMode": {
+					"auto": "Otomatik (ziyaretçinin cihazına göre)",
+					"dark": "Yalnızca koyu",
+					"label": "Tema modu",
+					"light": "Yalnızca açık"
+				},
+				"customCSS": {
+					"title": "Özel CSS",
+					"description": "Herkese açık durum sayfanızın görünümüne ince ayar yapmak için özel CSS ekleyin.",
+					"option": {
+						"customCSS": {
+							"label": "Özel CSS",
+							"placeholder": "footer { display: none; }"
+						}
+					}
+				}
+			},
+			"header": {
+				"title": "Durum sayfaları",
+				"description": "Müşterilerinize ve paydaşlarınıza gerçek zamanlı çalışma süresi ve olay geçmişini gösteren herkese açık sayfalar yayınlayın."
+			},
+			"preview": {
+				"title": "Durum sayfası önizlemesi"
+			},
+			"editorial": {
+				"allUp": "Tüm sistemler normal şekilde çalışıyor.",
+				"reportTitle": "Hizmet raporu"
+			},
+			"footer": {
+				"poweredBy": "Sağlayan"
+			}
+		},
+		"uptime": {
+			"filters": {
+				"search": {
+					"placeholder": "Monitör ara..."
+				},
+				"activeTags": "Aktif etiketler"
+			},
+			"table": {
+				"headers": {
+					"responseTime": "Yanıt süresi",
+					"uptime": "Çalışma süresi %"
+				}
+			},
+			"fallback": {
+				"actionButton": "Monitör oluşturun!",
+				"title": "Henüz çalışma süresi izleyicisi yok",
+				"description": "HTTP uç noktalarını, ping'leri, konteynerleri ve portları izleyin — bir şey kapandığında anında uyarı alın."
+			},
+			"header": {
+				"title": "Çalışma süresi izleyicileri",
+				"description": "HTTP uç noktalarını, ping'leri, konteynerleri ve portları izleyin — bir şey kapandığında anında uyarı alın."
+			},
+			"details": {
+				"heartbeat": {
+					"title": "Heartbeat URL'si",
+					"description": "İşinizin her çalıştığında bu URL'ye istek göndermesini sağlayın. Uyarı aralığı içinde istek gelmezse monitör kapalı duruma geçer.",
+					"pingUrl": "Ping URL'si",
+					"examplesTitle": "Ping gönderme yolları",
+					"examplesDescription": "İşinize uyanı seçin. Her örnek kendi başına eksiksiz bir komuttur, bu yüzden yalnızca birine ihtiyacınız var.",
+					"examples": {
+						"post": "Başarıda ping gönder",
+						"cron": "Cron işi başarılı olduktan sonra ping gönder",
+						"exitCode": "İşin çıkış kodunu bildir (0 açık, diğer her şey kapalı)",
+						"fail": "Hata bildir",
+						"duration": "Çıkış kodunu ve işin ne kadar sürdüğünü bildir"
+					},
+					"options": {
+						"title": "Ping URL'sini oluşturma",
+						"description": "Bunlardan herhangi birini ping URL'sinin sonuna ekleyin:",
+						"fail": "bir hata kaydeder",
+						"exitCode": "bir çıkış kodu kaydeder: 0 çalışıyor, diğer her değer çalışmıyor demektir",
+						"duration": "işin ne kadar sürdüğünü milisaniye cinsinden kaydeder",
+						"msg": "kontrole bir mesaj ekler",
+						"combine": "/fail veya bir çıkış kodu kullanın, ikisini birden değil. Sorgu parametreleri her URL ile çalışır ve & ile birleştirilebilir, örneğin /1?duration=5000&msg=disk%20full."
+					},
+					"keyHint": "<pingKey> yerine takımınızın ping anahtarını yazın.",
+					"keyLink": "Ayarlar → İzleme bölümünden yönetin"
+				}
+			}
+		},
+		"docker": {
+			"table": {
+				"headers": {
+					"host": "Ana makine",
+					"containers": "Konteynerler"
+				},
+				"containersRunning": "{{total}} konteynerden {{running}} çalışıyor"
+			},
+			"header": {
+				"title": "Docker monitörleri",
+				"description": "Docker ana makinelerinizi ve üzerlerinde çalışan her konteyneri izleyin."
+			},
+			"fallback": {
+				"title": "Henüz Docker monitörü yok",
+				"description": "Konteynerlerini izlemek için bir Docker ana makinesi ekleyin.",
+				"actionButton": "Monitör oluştur"
+			},
+			"container": {
+				"header": {
+					"title": "Konteyner ayrıntıları",
+					"description": "Bu konteynerin durumu, kaynak kullanımı ve günlükleri."
+				},
+				"tabs": {
+					"overview": "Genel bakış",
+					"logs": "Günlükler"
+				},
+				"logs": {
+					"recentLines": "{{count}} son satır",
+					"loading": "Yükleniyor...",
+					"updatedSecondsAgo": "{{count}} sn önce güncellendi",
+					"updatedMinutesAgo": "{{count}} dk önce güncellendi",
+					"skipped": "Bazı günlük kayıtları atlandı",
+					"loadOlder": "Daha eski günlükleri yükle",
+					"loadingOlder": "Yükleniyor...",
+					"noOlder": "Saklanan günlüklerin başlangıcı",
+					"loadError": "Günlükler yüklenemedi",
+					"loadOlderError": "Daha eski günlükler yüklenemedi",
+					"empty": {
+						"title": "Henüz günlük toplanmadı",
+						"description": "Satırlar bir sonraki kontrolden sonra burada görünecek. Yalnızca toplama açıldıktan sonra yazılan çıktı saklanır."
+					},
+					"disabled": {
+						"title": "Bu ana makine için günlük toplama kapalı",
+						"description": "Toplamaya başlamak için monitör ayarlarından konteyner günlüklerini açın.",
+						"action": "Monitörü yapılandır"
+					},
+					"forbidden": {
+						"title": "Konteyner günlüklerine erişiminiz yok",
+						"description": "Günlükleri yalnızca yöneticiler görebilir. Görmeniz gerekiyorsa bir yöneticiden erişim isteyin."
+					}
+				}
+			},
+			"host": {
+				"statBoxes": {
+					"containers": "Konteynerler",
+					"running": "Çalışan",
+					"stopped": "Durdurulan",
+					"unhealthy": "Sağlıksız"
+				},
+				"table": {
+					"headers": {
+						"container": "Konteynerler",
+						"cpu": "CPU",
+						"memory": "Bellek"
+					}
+				}
+			}
+		},
+		"dashboard": {
+			"noData": "Şu anda veri yok.",
+			"monitorStatus": {
+				"ofUp": "/ {{total}} çalışıyor"
+			},
+			"cards": {
+				"monitorStatus": "Monitör durumu",
+				"currentlyDown": "Şu anda kapalı",
+				"uptime": "Monitör çalışma süresi",
+				"monitorsByType": "Türe göre monitörler",
+				"diagnostic": "Checkmate tanılama",
+				"queue": "Kuyruk"
+			},
+			"uptimeCard": {
+				"toggleSortOrder": "Sıralamayı değiştir"
+			},
+			"currentlyDown": {
+				"empty": "Şu anda kapalı monitör yok."
+			},
+			"diagnostic": {
+				"version": "Sürüm",
+				"updateAvailable": "{{version}} mevcut",
+				"heapUsage": "Heap kullanımı",
+				"cpuUsage": "CPU kullanımı",
+				"eventLoopDelay": "Olay döngüsü gecikmesi",
+				"dbSize": "Veritabanı boyutu",
+				"dbOperations": "Veritabanı işlemleri",
+				"dbOperationsSummary": "{{reads}} okuma/sn · {{writes}} yazma/sn"
+			},
+			"queue": {
+				"jobs": "İşler",
+				"activeJobs": "Aktif işler",
+				"failingJobs": "Başarısız işler",
+				"workers": "Çalışanlar",
+				"overdueChecks": "Geciken kontroller"
+			},
+			"header": {
+				"title": "Panel",
+				"description": "Her monitör türünü tek yerde görün ve dikkat gerektireni fark edin."
+			},
+			"editCards": "Kartları düzenle",
+			"editCardsModal": {
+				"title": "Panel kartları",
+				"description": "Panelinizde görüntülenecek kartları seçin.",
+				"groups": {
+					"uptime": "Çalışma süresi"
+				},
+				"done": "Tamam"
+			},
+			"arrange": {
+				"start": "Düzenle",
+				"done": "Bitti",
+				"reset": "Sırayı sıfırla",
+				"handle": "{{card}} kartını taşımak için sürükleyin"
+			}
+		}
+	}
 }

@@ -1,0 +1,2661 @@
+{
+	"common": {
+		"auth": {
+			"roles": {
+				"admin": "Admin",
+				"demo": "Démo",
+				"superadmin": "Super admin",
+				"user": "Utilisateur"
+			}
+		},
+		"alerts": {
+			"pageSpeedApiKey": {
+				"content": "Attention : vous n'avez pas encore ajouté de clé API Google PageSpeed. Rendez-vous dans <settingsLink>Paramètres</settingsLink> pour en ajouter une. Sans elle, le moniteur PageSpeed ne fonctionnera pas."
+			}
+		},
+		"appName": "Checkmate",
+		"breadcrumbs": {
+			"details": "Détails",
+			"home": "Accueil"
+		},
+		"buttons": {
+			"addMember": "Ajouter un membre",
+			"cancel": "Annuler",
+			"close": "Fermer",
+			"configure": "Configurer",
+			"confirm": "Confirmer",
+			"create": "Créer",
+			"delete": "Supprimer",
+			"generateToken": "Générer un jeton",
+			"incidents": "Incidents",
+			"inviteMember": "Inviter un membre",
+			"pause": "Pause",
+			"resume": "Reprendre",
+			"save": "Enregistrer",
+			"next": "Suivant",
+			"back": "Retour",
+			"sendInvite": "Envoyer l'invitation",
+			"test": "Tester",
+			"testNotifications": "Tester les notifications",
+			"toggleTheme": "Afficher le mode clair & sombre",
+			"flushQueue": "Vider la file d'attente",
+			"notFound": "Aller au tableau de bord",
+			"resetPassword": "Réinitialiser le mot de passe",
+			"clear": "Effacer",
+			"addDemo": "Ajouter des moniteurs de démo",
+			"removeMonitors": "Supprimer les moniteurs",
+			"sendTestEmail": "Envoyer un email de test",
+			"exportToJSON": "Exporter en JSON",
+			"importFromJSON": "Importer depuis JSON",
+			"clearFilters": "Effacer les filtres",
+			"removeUser": "Supprimer l'utilisateur",
+			"removeItem": "Retirer {{item}}"
+		},
+		"charts": {
+			"labels": {
+				"averageResponseTime": "Temps de réponse moyen",
+				"checkCount": "Vérifications",
+				"cpuUsage": "Utilisation du CPU",
+				"downtime": "Temps d'arrêt",
+				"high": "haut",
+				"low": "bas",
+				"memoryUsage": "Utilisation de la mémoire",
+				"responseTime": "Temps de réponse",
+				"timingPhases": "Phases de la requête",
+				"totalResponseTime": "Temps de réponse total",
+				"uptime": "Disponibilité"
+			},
+			"histogram": {
+				"avg": "Moy : {{value}}",
+				"max": "Max : {{value}}",
+				"responseTime": "Temps de réponse : {{value}}",
+				"total": "Total : {{value}}",
+				"avgCpuUsage": "Utilisation moyenne du CPU : {{value}}",
+				"avgMemoryUsage": "Utilisation moyenne de la mémoire : {{value}}"
+			},
+			"phases": {
+				"dns": "DNS",
+				"tcp": "TCP",
+				"tls": "TLS",
+				"request": "Requête",
+				"firstByte": "Premier octet",
+				"download": "Téléchargement"
+			}
+		},
+		"dialogs": {
+			"delete": {
+				"description": "Cette action est irréversible.",
+				"title": "Êtes-vous sûr de vouloir supprimer ceci ?"
+			}
+		},
+		"labels": {
+			"active": "Actif",
+			"paused": "en pause",
+			"na": "N/A",
+			"resolved": "Résolu",
+			"responseTime": "Temps de réponse",
+			"state": "État",
+			"uptime": "Temps de fonctionnement",
+			"health": "Santé",
+			"restarts": "Redémarrages",
+			"idle": "Inactif",
+			"running": "En cours d'exécution"
+		},
+		"form": {
+			"autocomplete": {
+				"placeholder": "Tapez pour rechercher"
+			},
+			"role": {
+				"option": {
+					"role": {
+						"label": "Rôles"
+					}
+				}
+			},
+			"name": {
+				"option": {
+					"firstName": {
+						"label": "Prénom",
+						"placeholder": "Jean"
+					},
+					"lastName": {
+						"label": "Nom",
+						"placeholder": "Dupont"
+					}
+				}
+			},
+			"email": {
+				"option": {
+					"email": {
+						"label": "Email",
+						"placeholder": "you@example.com"
+					}
+				}
+			}
+		},
+		"table": {
+			"empty": "Rien à afficher",
+			"headers": {
+				"actions": "Actions",
+				"dateTime": "Date et heure",
+				"message": "Message",
+				"monitor": "Moniteur",
+				"monitorId": "ID du moniteur",
+				"name": "Nom",
+				"status": "Statut",
+				"type": "Type",
+				"url": "URL",
+				"interval": "Intervalle",
+				"active": "Actif",
+				"responseTime": "Temps de réponse",
+				"tags": "Étiquettes"
+			}
+		},
+		"statusCode": {
+			"down": "Hors service",
+			"networkError": {
+				"dns": "Impossible de résoudre le nom d'hôte (échec de la recherche DNS).",
+				"refused": "Le serveur a refusé la connexion (port fermé ou service non à l'écoute).",
+				"reset": "La connexion a été réinitialisée avant la réception d'une réponse.",
+				"timeout": "Le serveur n'a pas répondu à temps (délai d'attente dépassé).",
+				"tls": "Échec de la négociation TLS ou SSL (problème de certificat ou de chiffrement).",
+				"unknown": "Aucune réponse HTTP reçue de la cible."
+			}
+		},
+		"copy": {
+			"copy": "Copier dans le presse-papiers",
+			"copied": "Copié dans le presse-papiers",
+			"copyFailed": "Copie impossible. Sélectionnez le texte et copiez-le manuellement."
+		},
+		"filters": {
+			"any": "Tous",
+			"state": "État"
+		},
+		"fallback": {
+			"error": {
+				"title": "Une erreur s'est produite",
+				"description": "Veuillez réessayer plus tard",
+				"action": "Recharger"
+			}
+		},
+		"secret": {
+			"stored": "Une valeur est enregistrée.",
+			"replace": "Remplacer",
+			"remove": "Supprimer",
+			"keep": "Conserver la valeur enregistrée",
+			"willBeRemoved": "Sera supprimée lors de l'enregistrement.",
+			"undo": "Annuler"
+		}
+	},
+	"components": {
+		"imageUpload": {
+			"clickToUpload": "Cliquer pour téléverser",
+			"dragAndDrop": "glisser et déposer",
+			"supportedFormats": "Formats supportés",
+			"maxSize": "Taille maximum",
+			"orDragAndDrop": "ou glisser et déposer",
+			"errors": {
+				"invalidFileSize": "Le fichier est trop volumineux !",
+				"invalidFileFormat": "Format de fichier non supporté !"
+			}
+		},
+		"multiSelect": {
+			"selectedCount_one": "{{count}} sélectionné",
+			"selectedCount_other": "{{count}} sélectionnés"
+		},
+		"headerStatusPageControls": {
+			"publicLink": "Lien public"
+		},
+		"headerTimeRange": {
+			"labels": {
+				"day": "Jour",
+				"month": "Mois",
+				"recent": "Récent",
+				"week": "Semaine",
+				"year": "Année",
+				"all": "Tout"
+			},
+			"description": {
+				"recent": "Statistiques des 2 dernières heures.",
+				"day": "Statistiques des dernières 24 heures.",
+				"week": "Statistiques des 7 derniers jours.",
+				"month": "Statistiques des 30 derniers jours.",
+				"year": "Statistiques des 365 derniers jours.",
+				"all": "Statistiques sur toute la période."
+			},
+			"rangeExceedsRetention": "L'historique est conservé pendant {{days}} jours ; cette période affiche donc au maximum les {{days}} derniers jours.",
+			"retentionSettingsLink": "Modifier la rétention"
+		},
+		"offlineBanner": {
+			"serverUnreachable": "Impossible de joindre le serveur",
+			"retry": "Réessayer",
+			"retrying": "Nouvelle tentative...",
+			"reconnected": "Connexion rétablie avec le serveur."
+		},
+		"egressBanner": {
+			"degraded": "Checkmate ne parvient pas à joindre ses cibles de fiabilité. La connectivité sortante semble interrompue depuis {{time}} ; les échecs des moniteurs ne sont pas signalés comme incidents jusqu'à son rétablissement.",
+			"degradedNoTime": "Checkmate ne parvient pas à joindre ses cibles de fiabilité. La connectivité sortante semble interrompue ; les échecs des moniteurs ne sont pas signalés comme incidents jusqu'à son rétablissement.",
+			"degradedWorkers": "{{degraded}} workers sur {{total}} ont perdu la connectivité sortante depuis {{time}}. Leurs échecs de moniteurs ne sont pas signalés comme incidents jusqu'à son rétablissement.",
+			"degradedWorkersNoTime": "{{degraded}} workers sur {{total}} ont perdu la connectivité sortante. Leurs échecs de moniteurs ne sont pas signalés comme incidents jusqu'à son rétablissement."
+		},
+		"sidebar": {
+			"menu": {
+				"uptime": "Temps en ligne",
+				"pagespeed": "Vitesse",
+				"infrastructure": "Infrastructure",
+				"docker": "Docker",
+				"notifications": "Notifications",
+				"checks": "Vérifications",
+				"incidents": "Incidents",
+				"statusPages": "Pages de statut",
+				"maintenance": "Maintenance",
+				"logs": "Journaux",
+				"settings": "Paramètres",
+				"groups": {
+					"monitoring": "Surveillance",
+					"alerting": "Alertes",
+					"reporting": "Rapports",
+					"configuration": "Configuration"
+				},
+				"dashboard": "Tableau de bord"
+			},
+			"bottomMenu": {
+				"support": "Support",
+				"discussions": "Discussions",
+				"docs": "Documentation",
+				"changelog": "Journal des modifications"
+			},
+			"accountMenu": {
+				"profile": "Profil",
+				"password": "Mot de passe",
+				"team": "Équipe"
+			},
+			"starPrompt": {
+				"title": "Star Checkmate",
+				"description": "Consultez les dernières versions et aidez la communauté à grandir sur GitHub"
+			},
+			"authFooter": {
+				"navControls": "Contrôle",
+				"logOut": "Déconnexion",
+				"roles": {
+					"superAdmin": "Super admin",
+					"admin": "Admin",
+					"user": "Utilisateur",
+					"demoUser": "Utilisateur de démonstration"
+				}
+			},
+			"toggle": {
+				"collapse": "Réduire la barre latérale",
+				"expand": "Développer la barre latérale"
+			},
+			"cards": {
+				"forExample": "Par exemple",
+				"readDocs": "Lire la documentation",
+				"dashboard": {
+					"description": "Votre page d'accueil. Des cartes affichent l'état des moniteurs, ceux qui sont en panne en ce moment et la disponibilité de vos moniteurs.",
+					"examples": {
+						"first": "Ouvrez-la dès le matin pour voir si quelque chose est en panne.",
+						"second": "Faites glisser les cartes dans l'ordre souhaité et masquez celles dont vous n'avez pas besoin."
+					}
+				},
+				"uptime": {
+					"description": "Des moniteurs qui vérifient régulièrement qu'un service est joignable. Types disponibles : HTTP, ping, port, DNS, heartbeat, WebSocket, gRPC et serveurs de jeu.",
+					"examples": {
+						"first": "Un moniteur HTTP qui vérifie votre site chaque minute et vous alerte s'il ne répond plus.",
+						"second": "Un moniteur heartbeat que votre sauvegarde nocturne contacte à la fin, pour être prévenu si la tâche ne s'exécute pas."
+					}
+				},
+				"docker": {
+					"description": "Un moniteur par hôte Docker. Checkmate suit chaque conteneur de l'hôte, avec ses propres graphiques de ressources et ses logs.",
+					"examples": {
+						"first": "Connectez le démon Docker de votre serveur personnel et ouvrez n'importe quel conteneur pour voir son CPU, sa mémoire et ses logs.",
+						"second": "Voyez d'un coup d'œil quels conteneurs d'un hôte sont arrêtés."
+					}
+				},
+				"infrastructure": {
+					"description": "Les métriques CPU, mémoire, disque et réseau de vos serveurs, collectées par l'agent Capture que vous installez sur chacun d'eux.",
+					"examples": {
+						"first": "Recevez une alerte quand le disque d'un serveur est rempli à plus de 90 %.",
+						"second": "Affichez la température du CPU d'un petit serveur personnel sous forme de graphique."
+					}
+				},
+				"pagespeed": {
+					"description": "Exécute Google Lighthouse sur une page selon un planning et enregistre ses scores Performance, Accessibilité, Bonnes pratiques et SEO.",
+					"examples": {
+						"first": "Suivez le score Performance de votre page d'accueil pour repérer la version qui l'a ralentie.",
+						"second": "Auditez votre page d'atterrissage comme un visiteur mobile pour voir son score sur téléphone."
+					}
+				},
+				"incidents": {
+					"description": "Les périodes où un moniteur était en panne. Un incident s'ouvre quand un moniteur tombe en panne et se ferme quand il se rétablit ou que quelqu'un le résout.",
+					"examples": {
+						"first": "Voyez quand votre API est tombée cette nuit, combien de temps la panne a duré et quand elle s'est rétablie.",
+						"second": "Résolvez un incident manuellement et laissez un commentaire sur ce qui l'a réglé."
+					}
+				},
+				"notifications": {
+					"description": "Où partent les alertes : e-mail, Slack, Discord, Telegram, PagerDuty, webhooks et plus encore. Configurez un canal une fois et associez-le à autant de moniteurs que vous voulez.",
+					"examples": {
+						"first": "Configurez une notification Slack et associez-la à tous vos moniteurs de production.",
+						"second": "Envoyez un message de test pour vérifier le jeton d'un bot Telegram avant de l'associer à un moniteur."
+					}
+				},
+				"maintenance": {
+					"description": "Des créneaux planifiés pendant lesquels les moniteurs choisis ne sont pas vérifiés, pour que les interruptions prévues ne déclenchent ni incident ni alerte. Ponctuels ou répétés chaque jour ou chaque semaine.",
+					"examples": {
+						"first": "Un créneau hebdomadaire chaque dimanche à 2 h pendant la sauvegarde de votre base de données.",
+						"second": "Un créneau ponctuel de deux heures le samedi soir pour une migration de serveur."
+					}
+				},
+				"status": {
+					"description": "Des pages publiques qui affichent l'état des moniteurs que vous choisissez. Ceux que vous n'ajoutez pas restent privés.",
+					"examples": {
+						"first": "Une page que vos clients peuvent consulter pendant une panne au lieu d'écrire au support.",
+						"second": "Ajoutez votre logo et la couleur de votre marque pour que la page ressemble à votre site."
+					}
+				},
+				"checks": {
+					"description": "Chaque résultat enregistré par vos moniteurs : si la vérification a réussi, sa durée et l'éventuelle erreur. Les vérifications alimentent la disponibilité, les graphiques et les incidents.",
+					"examples": {
+						"first": "Filtrez les vérifications d'un moniteur sur les échecs de la semaine passée pour voir l'erreur renvoyée à chaque fois.",
+						"second": "Limitez la liste à un moniteur et au dernier jour pour voir exactement quand les échecs ont commencé."
+					}
+				},
+				"logs": {
+					"description": "L'état de Checkmate lui-même : logs de l'application, file de tâches et diagnostics du serveur. Réservé aux administrateurs.",
+					"examples": {
+						"first": "Quand les moniteurs ne se mettent plus à jour, vérifiez si la file de tâches traite encore les vérifications.",
+						"second": "Filtrez les logs de l'application sur les erreurs pour comprendre pourquoi quelque chose a échoué."
+					}
+				},
+				"settings": {
+					"description": "Vos préférences personnelles et la configuration de toute l'instance, comme les seuils d'alerte par défaut, la conservation des vérifications, l'e-mail et les intégrations.",
+					"examples": {
+						"first": "Modifiez la durée de conservation de l'historique des vérifications, ou ajoutez une clé API Google PageSpeed pour éviter la limitation des audits.",
+						"second": "Saisissez le serveur SMTP que Checkmate utilise pour envoyer les alertes par e-mail."
+					}
+				}
+			}
+		},
+		"starPrompt": {
+			"title": "Star Checkmate",
+			"description": "Consultez les dernières versions et aidez la communauté à grandir sur GitHub"
+		},
+		"pageHeader": {
+			"links": {
+				"support": "Assistance",
+				"discussions": "Discussions",
+				"docs": "Documentation",
+				"changelog": "Journal des modifications"
+			},
+			"update": {
+				"available": "{{version}} disponible",
+				"tooltip": "Une version plus récente de Checkmate est disponible. Voir les notes de version."
+			}
+		},
+		"whatsNew": {
+			"eyebrow": "Nouveau dans Checkmate {{version}}",
+			"stepCount": "{{current}} sur {{total}}",
+			"goToStep": "Aller à l'étape {{step}}",
+			"skip": "Passer",
+			"done": "Terminé",
+			"connectTag": "Checkmate Connect",
+			"connectHint": "Un superadmin inscrit ce serveur dans {{settings}}.",
+			"connectAskSuperadmin": "Demandez à un superadmin de le configurer dans {{settings}}.",
+			"connectCta": "Configurer Checkmate Connect",
+			"steps": {
+				"dashboard": {
+					"title": "Le tableau de bord est votre nouvelle page d'accueil",
+					"description": "Checkmate s'ouvre sur un tableau de bord qui affiche l'état des moniteurs, ceux qui sont hors service et la disponibilité de chacun. Les admins voient aussi la file des tâches et les diagnostics de Checkmate. Placez les cartes dans l'ordre voulu avec {{arrange}}. Masquez celles dont vous n'avez pas besoin avec {{editCards}}."
+				},
+				"heartbeat": {
+					"title": "Des moniteurs heartbeat pour les tâches planifiées",
+					"description": "Les tâches cron, sauvegardes et scripts envoient un ping à Checkmate à chaque exécution. Si aucun ping n'arrive pendant la fenêtre d'alerte, le moniteur passe hors service et vos notifications partent."
+				},
+				"remoteAccess": {
+					"title": "Ouvrez Checkmate de partout sans ouvrir de ports",
+					"description": "Avec Checkmate Connect, ce serveur garde un tunnel sortant ouvert. Vous l'atteignez depuis son adresse Connect sans ouvrir de ports entrants ni configurer de VPN."
+				},
+				"backups": {
+					"title": "Planifiez des sauvegardes chiffrées dans le cloud",
+					"description": "Sauvegardez vers Checkmate Connect tous les 1, 3 ou 7 jours, soit la base de données complète, soit la configuration seule. Ce serveur chiffre les données avant l'envoi. Vous pouvez restaurer une sauvegarde depuis {{settings}}."
+				},
+				"intervals": {
+					"title": "Vérifiez les moniteurs toutes les heures ou une fois par jour",
+					"description": "Un moniteur peut désormais s'exécuter toutes les 1, 2, 6 ou 12 heures, ou une fois par jour. Si l'intervalle voulu n'est pas dans la liste, saisissez-le. Les longs intervalles conviennent aux moniteurs qui n'ont pas besoin d'une vérification chaque minute, comme PageSpeed."
+				}
+			},
+			"scene": {
+				"heartbeat": {
+					"monitorName": "Sauvegarde nocturne",
+					"subtitle": "{{type}} · fenêtre d'alerte {{window}}",
+					"downTitle": "{{name}} est hors service",
+					"pingNotReceived": "Ping non reçu"
+				},
+				"remote": {
+					"network": "Votre réseau",
+					"server": "Serveur Checkmate",
+					"tunnel": "Tunnel sortant",
+					"noInbound": "Aucun port entrant ouvert",
+					"laptop": "Votre ordinateur portable"
+				},
+				"backup": {
+					"encrypted": "Chiffré ici avant l'envoi. Le cloud ne stocke que du texte chiffré.",
+					"database": "Base de données",
+					"connect": "Connect"
+				},
+				"interval": {
+					"createMonitor": "Créer un moniteur",
+					"checksInADay": "Vérifications par jour",
+					"checksPerDay_one": "{{formatted}} vérification par jour",
+					"checksPerDay_many": "{{formatted}} vérifications par jour",
+					"checksPerDay_other": "{{formatted}} vérifications par jour",
+					"nextCheck": "Prochaine vérification dans {{interval}}"
+				}
+			}
+		},
+		"notifications": {
+			"title": "Notifications",
+			"empty": "Vous êtes à jour",
+			"showRecent": "Afficher la dernière semaine",
+			"emptyRecent": "Aucun incident au cours de la dernière semaine",
+			"newIncidents": "Nouveaux incidents : {{count}}"
+		}
+	},
+	"pages": {
+		"proxies": {
+			"header": {
+				"title": "Proxys",
+				"description": "Gérez vos serveurs proxy pour acheminer le trafic de surveillance HTTP."
+			},
+			"fallback": {
+				"title": "Aucun proxy pour le moment",
+				"description": "Acheminez les vérifications des moniteurs HTTP via un serveur proxy. Une fois un proxy créé, vous pouvez le sélectionner sur des moniteurs individuels ou le définir comme proxy global par défaut dans les Paramètres.",
+				"actionButton": "Créer un proxy"
+			},
+			"form": {
+				"name": {
+					"title": "Nom du proxy",
+					"description": "Un nom convivial pour identifier ce proxy",
+					"optionName": "Nom du proxy",
+					"placeholder": "Mon proxy"
+				},
+				"server": {
+					"title": "Serveur proxy",
+					"description": "L'adresse à laquelle le serveur proxy est joignable. Définissez le protocole utilisé par Checkmate pour s'y connecter, son nom d'hôte ou son adresse IP, et le port sur lequel il écoute.",
+					"option": {
+						"protocol": {
+							"label": "Protocole"
+						},
+						"host": {
+							"label": "Nom d'hôte / adresse IP",
+							"placeholder": "proxy.example.com"
+						},
+						"port": {
+							"label": "Port"
+						}
+					}
+				},
+				"auth": {
+					"title": "Authentification",
+					"description": "Facultatif. Nécessaire uniquement si le serveur proxy exige une authentification basique.",
+					"option": {
+						"username": {
+							"label": "Nom d'utilisateur",
+							"placeholder": "Nom d'utilisateur du proxy"
+						},
+						"password": {
+							"label": "Mot de passe"
+						}
+					}
+				}
+			},
+			"table": {
+				"headers": {
+					"protocol": "Protocole",
+					"host": "Hôte",
+					"port": "Port"
+				}
+			}
+		},
+		"notFound": {
+			"title": "Oh non ! Vous avez fait tomber vos sushis !",
+			"subtitle": "Soit l'URL n'existe pas, soit vous n'y avez pas accès."
+		},
+		"account": {
+			"tabs": {
+				"profile": "Profil",
+				"password": "Mot de passe",
+				"team": "Équipe"
+			},
+			"form": {
+				"name": {
+					"title": "Nom",
+					"description": "Mettez à jour vos informations personnelles"
+				},
+				"photo": {
+					"title": "Photo de profil",
+					"description": "Téléversez une photo de profil"
+				},
+				"currentPassword": {
+					"title": "Mot de passe actuel",
+					"description": "Saisissez votre mot de passe actuel pour vérifier votre identité",
+					"option": {
+						"label": "Mot de passe actuel",
+						"placeholder": "Saisissez le mot de passe actuel"
+					}
+				},
+				"newPassword": {
+					"title": "Nouveau mot de passe",
+					"description": "Choisissez un mot de passe fort d'au moins 8 caractères",
+					"option": {
+						"newPassword": {
+							"label": "Nouveau mot de passe",
+							"placeholder": "Saisissez le nouveau mot de passe"
+						},
+						"confirm": {
+							"label": "Confirmer le mot de passe",
+							"placeholder": "Confirmez le nouveau mot de passe"
+						}
+					}
+				},
+				"deleteAccount": {
+					"title": "Supprimer le compte",
+					"description": "Cette action est permanente et irréversible"
+				}
+			},
+			"team": {
+				"filter": {
+					"placeholder": "Filtrer par rôle",
+					"all": "Tous",
+					"admin": "Admin",
+					"member": "Membre"
+				},
+				"table": {
+					"headers": {
+						"email": "Email",
+						"role": "Rôle",
+						"created": "Créée"
+					}
+				},
+				"addMember": {
+					"title": "Inscrire un nouveau membre",
+					"description": "Créez un nouveau compte utilisateur. Partagez les identifiants de manière sécurisée après la création."
+				},
+				"invite": {
+					"title": "Inviter un membre",
+					"description": "Envoyez une invitation à rejoindre votre équipe",
+					"email": {
+						"label": "Adresse email",
+						"placeholder": "Saisissez l'adresse email"
+					},
+					"role": {
+						"label": "Rôle",
+						"placeholder": "Sélectionnez un rôle"
+					},
+					"linkLabel": "Lien d'invitation"
+				},
+				"fallback": {
+					"title": "Aucun membre d'équipe pour le moment",
+					"description": "Invitez vos coéquipiers par e-mail ou ajoutez-les directement. Une fois qu'ils auront rejoint, ils apparaîtront ici avec leur rôle."
+				}
+			},
+			"header": {
+				"title": "Compte",
+				"description": "Gérez votre profil, mot de passe, équipe et préférences d'espace de travail."
+			}
+		},
+		"auth": {
+			"brandPanel": {
+				"eyebrow": "Surveillance d'infrastructure open source",
+				"tagline": "Surveillez chaque mouvement de vos serveurs.",
+				"description": "Suivi en temps réel de la disponibilité, du temps de réponse et des incidents - auto-hébergé et à vous."
+			},
+			"common": {
+				"passwordRules": {
+					"length": {
+						"beginning": "Doit contenir au moins",
+						"highlighted": "Longueur de 8 caractères"
+					},
+					"lowercase": {
+						"beginning": "Doit contenir au moins",
+						"highlighted": "un caractère miniscule"
+					},
+					"match": {
+						"beginning": "Confirmer le mot de passe et le mot de passe",
+						"highlighted": "doit valoir"
+					},
+					"number": {
+						"beginning": "Doit contenir au moins",
+						"highlighted": "un nombre"
+					},
+					"special": {
+						"beginning": "Doit contenir au moins",
+						"highlighted": "un caractère spécial"
+					},
+					"uppercase": {
+						"beginning": "Doit contenir au moins",
+						"highlighted": "un caractère majuscule"
+					}
+				},
+				"form": {
+					"option": {
+						"email": {
+							"label": "Email",
+							"placeholder": "me@example.com"
+						},
+						"password": {
+							"label": "Mot de passe",
+							"placeholder": "********"
+						},
+						"confirmPassword": {
+							"label": "Confirmer le mot de passe"
+						}
+					}
+				}
+			},
+			"login": {
+				"title": "Bienvenue sur Checkmate !",
+				"subtitle": "Connectez-vous pour continuer",
+				"submit": "Connexion",
+				"links": {
+					"forgotPassword": {
+						"text": "Mot de passe oublié ?",
+						"linkText": "Réinitialiser le mot de passe"
+					},
+					"register": {
+						"text": "Vous n'avez pas de compte ?",
+						"linkText": "Inscrivez-vous ici"
+					}
+				}
+			},
+			"register": {
+				"title": "Bienvenue sur Checkmate !",
+				"subtitle": "Inscrivez-vous pour commencer",
+				"submit": "S'inscrire",
+				"form": {
+					"option": {
+						"setupToken": {
+							"label": "Jeton de configuration",
+							"placeholder": "La valeur de SETUP_TOKEN définie sur le serveur"
+						}
+					}
+				},
+				"setupNotice": "Cette page n'est disponible que lors de la configuration initiale. Une fois qu'un super administrateur est enregistré, des utilisateurs supplémentaires peuvent être invités depuis les paramètres de l'équipe."
+			},
+			"forgotPassword": {
+				"title": "Mot de passe oublié ?",
+				"subtitle": "Pas de souci, nous vous enverrons les instructions de réinitialisation.",
+				"submit": "Demander la récupération",
+				"links": {
+					"login": {
+						"text": "Retour à la",
+						"linkText": "connexion"
+					}
+				}
+			},
+			"setNewPassword": {
+				"title": "Réinitialisez votre mot de passe",
+				"subtitle": "Votre nouveau mot de passe doit être différent des mots de passe utilisés précédemment."
+			}
+		},
+		"checks": {
+			"selects": {
+				"monitor": {
+					"all": "Tous les moniteurs"
+				},
+				"status": {
+					"all": "Tous",
+					"down": "Hors ligne",
+					"up": "En ligne",
+					"degraded": "Sortie dégradée"
+				}
+			},
+			"table": {
+				"empty": "Aucune vérification en échec sur cette période",
+				"egressDegraded": "Sortie dégradée",
+				"headers": {
+					"statusCode": "Code de statut",
+					"location": "Emplacement"
+				}
+			},
+			"fallback": {
+				"title": "Aucune vérification pour le moment",
+				"description": "Une fois que vous aurez créé un moniteur, chaque sonde d'état et temps de réponse apparaîtra ici sous forme de vérification."
+			},
+			"header": {
+				"title": "Vérifications",
+				"description": "Chaque sonde que Checkmate exécute contre vos moniteurs apparaît ici avec le code d'état et le temps de réponse."
+			}
+		},
+		"common": {
+			"monitors": {
+				"actions": {
+					"configure": "Configurer",
+					"delete": "Supprimer",
+					"generateToken": "Générer un jeton",
+					"details": "Détails",
+					"incidents": "Incidents",
+					"inviteMember": "Inviter un membre",
+					"openSite": "Ouvrir le site",
+					"pause": "Pause",
+					"resume": "Reprendre",
+					"addToGroup": "Ajouter au groupe",
+					"moveToGroup": "Déplacer vers le groupe",
+					"removeFromGroup": "Retirer du groupe",
+					"selectAll": "Sélectionner tous les moniteurs",
+					"selectMonitor": "Sélectionner {{name}}",
+					"bulkSelected_one": "{{count}} moniteur sélectionné",
+					"bulkSelected_other": "{{count}} moniteurs sélectionnés"
+				},
+				"statBoxes": {
+					"activeFor": "Actif depuis",
+					"checkingEvery": "Intervalle de vérification : {{interval}}",
+					"certificateExpiry": "Expiration du certificat",
+					"domainExpiry": "Expiration du domaine",
+					"lastCheck": "Dernière vérification",
+					"lastResponseTime": "Dernier temps de réponse",
+					"serviceIsDown": "Le service est indisponible"
+				},
+				"status": {
+					"down": "hors ligne",
+					"breached": "seuil dépassé",
+					"initializing": "initialisation",
+					"maintenance": "maintenance",
+					"paused": "en pause",
+					"total": "total",
+					"up": "en ligne",
+					"degraded": "sortie dégradée"
+				},
+				"monitorTypes": {
+					"optionDocker": "Docker",
+					"optionGame": "Jeu",
+					"optionHttp": "HTTP(S)",
+					"optionPing": "Ping",
+					"optionPort": "Port",
+					"optionPagespeed": "PageSpeed",
+					"optionHardware": "Infrastructure",
+					"optionGrpc": "gRPC",
+					"optionWebSocket": "WebSocket",
+					"optionDns": "DNS",
+					"optionHeartbeat": "Heartbeat"
+				},
+				"bulkPause": {
+					"paused_one": "{{count}} moniteur en pause",
+					"paused_other": "{{count}} moniteurs en pause",
+					"resumed_one": "{{count}} moniteur repris",
+					"resumed_other": "{{count}} moniteurs repris",
+					"alreadyPaused_one": "Le moniteur sélectionné est déjà en pause",
+					"alreadyPaused_other": "Tous les moniteurs sélectionnés sont déjà en pause",
+					"alreadyRunning_one": "Le moniteur sélectionné est déjà en cours d'exécution",
+					"alreadyRunning_other": "Tous les moniteurs sélectionnés sont déjà en cours d'exécution",
+					"partialFailure": "{{successCount}} moniteurs mis à jour, mais {{failedCount}} n'ont pas pu se synchroniser avec la file d'attente des tâches"
+				},
+				"groups": {
+					"ungrouped": "Sans groupe",
+					"monitorCount_one": "{{count}} moniteur",
+					"monitorCount_other": "{{count}} moniteurs",
+					"headline": {
+						"allUp": "Tous en ligne",
+						"down": "{{count}} hors ligne",
+						"breached": "{{count}} en dépassement",
+						"checking": "Vérification",
+						"maintenance": "En maintenance",
+						"paused": "En pause",
+						"partlyPaused": "Partiellement en pause"
+					},
+					"counts": {
+						"up": "en ligne",
+						"down": "hors ligne",
+						"breached": "en dépassement",
+						"paused": "en pause",
+						"initializing": "en initialisation",
+						"maintenance": "en maintenance"
+					}
+				}
+			}
+		},
+		"createMonitor": {
+			"form": {
+				"advanced": {
+					"description": "Paramètres optionnels pour les cas d'utilisation avancés",
+					"option": {
+						"method": {
+							"label": "Méthode de requête",
+							"description": {
+								"GET": "GET récupère la réponse complète, corps compris. La correspondance avancée est entièrement prise en charge",
+								"HEAD": "HEAD ne récupère que les en-têtes de la réponse afin de réduire la charge sur la cible. Prend en charge la correspondance des codes de statut, mais pas la correspondance avancée, car il n'y a pas de corps."
+							}
+						},
+						"advancedMatching": {
+							"label": "Utiliser la correspondance avancée"
+						},
+						"expectedValue": {
+							"label": "Valeur attendue"
+						},
+						"jsonPath": {
+							"description": "Cette expression sera évaluée sur les données JSON de la réponse et le résultat sera utilisé pour la comparaison avec la valeur attendue. Consultez <jmesLink>jmespath.org</jmesLink> pour la documentation du langage de requête.",
+							"label": "Expression JSONPath"
+						},
+						"matchMethod": {
+							"label": "Méthode de correspondance",
+							"equal": "Égal",
+							"include": "Inclure",
+							"regex": "Regex"
+						},
+						"customUpCodes": {
+							"label": "Codes de statut acceptés",
+							"description": "Ajoutez les codes hors 2xx qui doivent également être considérés comme réussis."
+						}
+					},
+					"title": "Paramètres avancés"
+				},
+				"frequency": {
+					"description": "À quelle fréquence souhaitez-vous vérifier le statut de ce moniteur ?",
+					"customHint": "Pas dans la liste ? Saisissez un nombre, puis choisissez secondes, minutes, heures ou jours.",
+					"option": {
+						"frequency": {
+							"label": "Fréquence de vérification",
+							"value": {
+								"fifteenMinutes": "15 minutes",
+								"fifteenSeconds": "15 secondes",
+								"fiveMinutes": "5 minutes",
+								"fourMinutes": "4 minutes",
+								"oneMinute": "1 minute",
+								"tenMinutes": "10 minutes",
+								"thirtyMinutes": "30 minutes",
+								"thirtySeconds": "30 secondes",
+								"threeMinutes": "3 minutes",
+								"twoMinutes": "2 minutes"
+							}
+						}
+					},
+					"heartbeat": {
+						"title": "Fenêtre d'alerte",
+						"description": "Combien de temps attendre un ping avant de considérer ce moniteur comme hors service ?",
+						"label": "Alerter si aucun ping pendant",
+						"hint": "Choisissez la planification de votre tâche plus une marge, par ex. 65 minutes pour une tâche horaire."
+					},
+					"title": "Fréquence de vérification"
+				},
+				"general": {
+					"url": {
+						"alert": "Les prochaines vérifications utiliseront la nouvelle URL. L'historique de ce moniteur est conservé, mais il a été collecté à partir de l'ancienne URL."
+					},
+					"option": {
+						"host": {
+							"label": "Hôte",
+							"placeholder": "192.168.1.100 ou example.com"
+						},
+						"name": {
+							"label": "Nom d'affichage",
+							"placeholder": "ex. Mon site web"
+						},
+						"secret": {
+							"label": "Secret d'autorisation",
+							"placeholder": "Saisissez votre clé secrète"
+						},
+						"url": {
+							"label": "URL",
+							"placeholder": "https://www.google.com"
+						},
+						"proxyMode": {
+							"label": "Proxy",
+							"value": {
+								"inheritDirect": "Par défaut (connexion directe)",
+								"inheritGlobal": "Par défaut ({{name}})",
+								"none": "Ne jamais utiliser de proxy",
+								"custom": "Proxy personnalisé"
+							},
+							"description": {
+								"inheritDirect": "Aucun proxy global n'est configuré, la connexion est directe. Si un proxy global est configuré ultérieurement, ce moniteur l'utilisera.",
+								"inheritGlobal": "Utiliser le paramètre de proxy global",
+								"none": "Se connecte toujours directement, même si un proxy global est activé ultérieurement.",
+								"custom": "Acheminer les vérifications de ce moniteur via un proxy spécifique. Remplace le proxy global"
+							}
+						},
+						"proxy": {
+							"label": "Serveur proxy"
+						},
+						"game": {
+							"label": "Choisir un jeu",
+							"placeholder": "Sélectionner un jeu"
+						},
+						"port": {
+							"label": "Port à surveiller",
+							"placeholder": "80"
+						},
+						"grpcServiceName": {
+							"label": "Nom du service",
+							"placeholder": "ex. my.service.v1 (laisser vide pour la santé globale)"
+						},
+						"wsUrl": {
+							"label": "URL WebSocket",
+							"placeholder": "wss://example.com/socket"
+						},
+						"captureUrl": {
+							"label": "Point de terminaison Capture",
+							"placeholder": "http://192.168.1.10:5001/api/v1/metrics"
+						},
+						"dnsRecordType": {
+							"label": "Type d'enregistrement DNS",
+							"value": {
+								"A": "A",
+								"AAAA": "AAAA",
+								"CNAME": "CNAME",
+								"MX": "MX",
+								"NS": "NS",
+								"TXT": "TXT"
+							}
+						},
+						"dnsServer": {
+							"label": "Serveur DNS",
+							"placeholder": "8.8.8.8"
+						},
+						"strategy": {
+							"desktop": "Bureau",
+							"label": "Stratégie",
+							"mobile": "Mobile"
+						},
+						"dockerHost": {
+							"label": "Hôte Docker",
+							"placeholder": "unix:///var/run/docker.sock"
+						}
+					},
+					"title": "Paramètres généraux",
+					"description": {
+						"http": "Saisissez l'URL ou l'IP à surveiller (ex. https://example.com/ ou 192.168.1.100) et ajoutez un nom d'affichage clair visible sur le tableau de bord.",
+						"ping": "Entrez l'adresse IP ou le nom d'hôte à tester (par exemple, 192.168.1.100 ou exemple.fr) et ajoutez un nom familier qui apparaîtra sur le tableau de bord.",
+						"port": "Entrez l'URL ou l'adresse IP du serveur, le numéro de port et un nom d'affichage familier qui apparaîtra sur le tableau de bord.",
+						"docker": "Entrer l'ID Docker du container. Les identifiants Docker doivent être les 64 caractères de l'ID Docker. Vous pouvez utiliser la commande docker inspect <short_id> pour avoir l'ID complet.",
+						"game": "Saisissez l'adresse IP ou le nom d'hôte et le numéro de port à interroger (par ex. 192.168.1.100 ou example.com) et choisissez le type de jeu. Certains jeux nécessitent l'activation des requêtes serveur dans leur fichier de configuration — consultez la documentation de votre serveur de jeu. Voir la <gamedigLink>liste des jeux pris en charge</gamedigLink> pour les détails du protocole.",
+						"pagespeed": "Suivez les performances de chargement, les Core Web Vitals et les scores d'optimisation de votre site web.",
+						"grpc": "Saisissez le nom d'hôte et le port du serveur gRPC, spécifiez éventuellement un nom de service pour le bilan de santé, et ajoutez un nom d'affichage.",
+						"websocket": "Saisissez l'URL WebSocket à surveiller (ex. wss://example.com/socket) et ajoutez un nom d'affichage.",
+						"hardware": "Surveillez l'utilisation du processeur, de la mémoire, du disque et la température de votre infrastructure. L'URL du point de terminaison Capture doit inclure le chemin complet /api/v1/metrics (par ex. http://192.168.1.10:5001/api/v1/metrics). Pour le secret d'autorisation, collez uniquement la chaîne du jeton — n'incluez pas 'Bearer'.",
+						"dns": "Surveillez si un serveur DNS spécifique répond.",
+						"heartbeat": "Ajoutez un nom d'affichage clair qui apparaît sur le tableau de bord. L'URL de ping s'affiche sur la page de détails du moniteur après l'enregistrement."
+					},
+					"heartbeatAutoCreate": "Les tâches peuvent aussi créer elles-mêmes des moniteurs heartbeat : ajoutez <code>?create=true</code> à l'URL de ping."
+				},
+				"headers": {
+					"title": "En-têtes de requête",
+					"description": "En-têtes personnalisés envoyés avec chaque requête de ce moniteur. Ils sont supprimés si la requête est redirigée vers une autre origine, utilisez donc l'URL finale.",
+					"option": {
+						"name": {
+							"placeholder": "Nom de l'en-tête"
+						},
+						"value": {
+							"placeholder": "Valeur de l'en-tête",
+							"stored": "Enregistrée, laissez vide pour la conserver"
+						},
+						"addButton": "Ajouter un en-tête",
+						"removeAriaLabel": "Supprimer l'en-tête"
+					}
+				},
+				"ignoreTls": {
+					"description": "Configurez la validation des certificats TLS/SSL pour les connexions HTTPS.",
+					"option": {
+						"tls": {
+							"label": "Ignorer les erreurs TLS/SSL"
+						}
+					},
+					"title": "Paramètres TLS/SSL"
+				},
+				"incidents": {
+					"description": "Une fenêtre glissante est utilisée pour déterminer quand un moniteur tombe en panne. Le statut d'un moniteur ne changera que lorsque le pourcentage de vérifications dans la fenêtre glissante atteindra la valeur spécifiée.",
+					"option": {
+						"checks": {
+							"label": "Nombre de vérifications dans la fenêtre glissante"
+						},
+						"percentage": {
+							"label": "Quel pourcentage de vérifications dans la fenêtre glissante doit échouer/réussir avant que le statut du moniteur ne change ?"
+						}
+					},
+					"title": "Incidents"
+				},
+				"notifications": {
+					"description": "Sélectionnez les canaux de notification que vous souhaitez utiliser",
+					"title": "Notifications"
+				},
+				"tags": {
+					"description": "Sélectionnez les étiquettes à appliquer à ce moniteur",
+					"title": "Étiquettes"
+				},
+				"type": {
+					"description": "Sélectionnez le type de vérification à effectuer",
+					"optionDockerDescription": "Utilisez Docker pour surveiller si un conteneur est en cours d'exécution.",
+					"optionGameDescription": "Surveillez si un serveur de jeu spécifique est en ligne.",
+					"optionGrpcDescription": "Surveillez les services gRPC en utilisant le protocole standard de vérification de santé.",
+					"optionWebSocketDescription": "Surveillez les points de terminaison WebSocket pour la santé de connexion et le temps de réponse.",
+					"optionHttpDescription": "Utilisez HTTP(S) pour surveiller votre site web ou point de terminaison API.",
+					"optionPingDescription": "Utilisez le Ping ICMP pour surveiller si un serveur est en ligne.",
+					"optionPortDescription": "Surveillez si un port spécifique sur un serveur est ouvert.",
+					"title": "Type",
+					"optionDnsDescription": "Surveillez si un serveur DNS spécifique répond.",
+					"optionHeartbeatDescription": "Soyez alerté lorsqu'une tâche cron ou planifiée cesse de se signaler."
+				},
+				"thresholds": {
+					"title": "Seuils d'alerte",
+					"description": "Définissez les seuils auxquels les alertes doivent être déclenchées pour ce moniteur d'infrastructure.",
+					"option": {
+						"cpuThreshold": {
+							"label": "Seuil d'alerte CPU (%)"
+						},
+						"memoryThreshold": {
+							"label": "Seuil d'alerte mémoire (%)"
+						},
+						"diskThreshold": {
+							"label": "Seuil d'alerte disque (%)"
+						},
+						"tempThreshold": {
+							"label": "Seuil d'alerte température (°C)"
+						}
+					}
+				},
+				"geoChecks": {
+					"title": "Vérifications géo-distribuées",
+					"description": "Exécutez des vérifications depuis plusieurs emplacements géographiques pour surveiller la disponibilité et les performances globales.",
+					"option": {
+						"enabled": {
+							"label": "Activer les vérifications géo-distribuées"
+						},
+						"locations": {
+							"label": "Emplacements",
+							"placeholder": "Sélectionner les emplacements",
+							"options": {
+								"EU": "Europe",
+								"NA": "Amérique du Nord",
+								"AS": "Asie",
+								"SA": "Amérique du Sud",
+								"AF": "Afrique",
+								"OC": "Océanie"
+							}
+						},
+						"interval": {
+							"label": "Intervalle de vérification",
+							"value": {
+								"fiveMinutes": "5 minutes",
+								"tenMinutes": "10 minutes",
+								"fifteenMinutes": "15 minutes",
+								"thirtyMinutes": "30 minutes"
+							}
+						}
+					}
+				},
+				"stats": {
+					"title": "Historique du moniteur",
+					"description": "Effacez tout l'historique de surveillance et les statistiques de votre équipe. Cette action est irréversible.",
+					"buttonText": "Effacer toutes les statistiques",
+					"dialog": {
+						"title": "Effacer tout l'historique de surveillance ?",
+						"description": "Ceci supprimera définitivement tout l'historique de surveillance, les statistiques et les données de vérification de votre équipe. Cette action est irréversible.",
+						"confirm": "Oui, tout effacer"
+					}
+				},
+				"dockerLogs": {
+					"title": "Journaux des conteneurs",
+					"description": "Collecte à chaque vérification les lignes de journal les plus récentes de chaque conteneur de cet hôte. Les journaux sont conservés 7 jours. Laissez cette option désactivée pour les hôtes aux conteneurs bavards afin d'économiser de l'espace en base de données.",
+					"option": {
+						"enabled": {
+							"label": "Collecter les journaux des conteneurs"
+						}
+					}
+				},
+				"dockerAlerts": {
+					"title": "Alertes de conteneurs",
+					"description": "Marque cet hôte comme dégradé tant qu'un de ses conteneurs est arrêté ou échoue à son contrôle de santé, et notifie lors du changement. Les conteneurs qui se terminent avec le code 0 ne comptent pas comme arrêtés. Capture ne rapporte pas les codes de sortie, donc sur les hôtes Capture tout conteneur arrêté compte.",
+					"option": {
+						"onStopped": {
+							"label": "Alerter quand un conteneur est arrêté"
+						},
+						"onUnhealthy": {
+							"label": "Alerter quand un conteneur est défaillant"
+						}
+					}
+				},
+				"dockerTls": {
+					"title": "Identifiants TLS",
+					"description": "Se connecte à un démon Docker distant via TLS mutuel. Collez les fichiers PEM que vous passeriez à docker --tlsverify. La clé client est chiffrée avant d'être stockée et n'est plus jamais affichée.",
+					"option": {
+						"ca": {
+							"label": "Certificat d'autorité",
+							"placeholder": "-----BEGIN CERTIFICATE-----"
+						},
+						"cert": {
+							"label": "Certificat client",
+							"placeholder": "-----BEGIN CERTIFICATE-----"
+						},
+						"key": {
+							"label": "Clé client",
+							"placeholder": "-----BEGIN PRIVATE KEY-----"
+						},
+						"ignoreTls": {
+							"label": "Ignorer les erreurs TLS/SSL",
+							"description": "Ignore la vérification du certificat du démon, ce qui rend le certificat d'autorité optionnel. Le certificat et la clé client restent obligatoires car le démon les vérifie."
+						},
+						"useTls": {
+							"label": "Utiliser TLS",
+							"plainWarning": "Sans TLS, Checkmate se connecte en TCP simple (port par défaut 2375). La connexion n'est ni chiffrée ni authentifiée : utilisez-la uniquement sur un réseau de confiance."
+						}
+					}
+				},
+				"heartbeatSlug": {
+					"label": "Slug",
+					"hint": "Identifie ce moniteur dans l'URL de ping. Lettres minuscules, chiffres et tirets.",
+					"editAlert": "Modifier le slug modifie l'URL de ping. Les tâches qui utilisent l'URL actuelle cesseront de fonctionner."
+				},
+				"group": {
+					"title": "Groupe",
+					"description": "Placez ce moniteur dans un groupe pour l'afficher dans sa propre section de la liste des moniteurs. Les groupes se créent dans les Paramètres. Laissez vide pour aucun groupe.",
+					"option": {
+						"name": {
+							"label": "Groupe",
+							"placeholder": "Choisir un groupe"
+						}
+					}
+				}
+			}
+		},
+		"editUser": {
+			"form": {
+				"roles": {
+					"title": "Rôles",
+					"description": "Attribuez des rôles à l'utilisateur. Plusieurs rôles peuvent être sélectionnés."
+				}
+			},
+			"dialog": {
+				"removeUser": {
+					"title": "Supprimer l'utilisateur",
+					"content": "Êtes-vous sûr de vouloir supprimer {{name}} de votre équipe ? Cette action est irréversible."
+				}
+			}
+		},
+		"incidents": {
+			"fallback": {
+				"title": "Aucun incident — tous les systèmes sont sains",
+				"description": "Lorsqu'un moniteur tombe en panne ou se rétablit, l'incident apparaîtra ici avec l'horodatage, les détails du moniteur et l'historique de résolution."
+			},
+			"dialog": {
+				"resolveIncident": {
+					"title": "Résoudre l'incident",
+					"option": {
+						"comment": {
+							"label": "Commentaire (optionnel)",
+							"placeholder": "Ajoutez un commentaire sur la résolution..."
+						}
+					}
+				},
+				"details": {
+					"analysis": "Analyse de l'incident",
+					"comment": "Commentaire :",
+					"detailsLabel": "Détails",
+					"downtime": "Temps d'arrêt :",
+					"message": "Message :",
+					"monitor": "Moniteur :",
+					"overview": "Aperçu",
+					"resolutionDetails": "Détails de la résolution",
+					"resolutionType": "Type :",
+					"resolutionTypes": {
+						"automatic": "Automatique",
+						"manual": "Manuelle"
+					},
+					"resolve": "Résoudre l'incident",
+					"resolvedAt": "Résolu le :",
+					"resolvedBy": "Résolu par :",
+					"startedAt": "Démarré le :",
+					"status": "Statut :",
+					"statusCode": "Code de statut :",
+					"timeline": "Chronologie",
+					"title": "Détails de l'incident",
+					"url": "URL :"
+				}
+			},
+			"filters": {
+				"allMonitors": "Tous les moniteurs",
+				"monitor": "Moniteur",
+				"resolutionType": "Type de résolution",
+				"resolutionTypes": {
+					"manual": "Manuelle",
+					"automatic": "Automatique",
+					"all": "Tous"
+				}
+			},
+			"summaryCard": {
+				"activeIncidents": {
+					"title": "Incidents actifs",
+					"active_zero": "Aucun incident actif",
+					"active_one": "{{count}} incident actif",
+					"active_other": "{{count}} incidents actifs"
+				},
+				"incidentStats": {
+					"avgResolutionTime": "Temps de résolution moyen",
+					"mostAffectedMonitor": "Moniteur le plus affecté",
+					"title": "Statistiques des incidents",
+					"totalIncidents": "Total des incidents"
+				},
+				"latestIncidents": {
+					"title": "Derniers incidents"
+				}
+			},
+			"table": {
+				"actions": {
+					"details": "Détails",
+					"goToMonitor": "Aller au moniteur",
+					"resolveManually": "Résoudre manuellement"
+				},
+				"activeIncidents": "Incidents actifs",
+				"headers": {
+					"endTime": "Heure de fin",
+					"resolutionType": "Type de résolution",
+					"startTime": "Date de démarrage",
+					"statusCode": "Code de statut"
+				},
+				"resolvedIncidents": "Incidents résolus",
+				"status": {
+					"active": "Actif",
+					"resolved": "Résolu"
+				}
+			},
+			"header": {
+				"title": "Incidents",
+				"description": "Lorsqu'un moniteur tombe en panne ou se rétablit, les incidents apparaissent ici avec l'horodatage, les détails du moniteur et l'historique de résolution."
+			}
+		},
+		"infrastructure": {
+			"charts": {
+				"labels": {
+					"disk": "Utilisation disque",
+					"loopbackOnlyNotice": "Capture ne voit que les interfaces réseau du conteneur, et aucune ne transporte de trafic réel. C'est normal lorsque Capture s'exécute dans un conteneur qui ne peut observer que son propre espace de noms réseau — les interfaces portant des noms de type hôte (eth0, ens3) sont les interfaces virtuelles du conteneur, et non celles de l'hôte. Exécutez Capture directement sur l'hôte pour voir l'activité réseau réelle.",
+					"temp": "Temp.",
+					"sensor": "Capteur {{number}}",
+					"available": "Disponible"
+				}
+			},
+			"disks": {
+				"inodeUsage": "Utilisation des inodes",
+				"space": "Espace",
+				"inodes": "Inodes",
+				"throughput": "Débit de lecture et d'écriture",
+				"queueDepth": "Profondeur de la file d'E/S",
+				"read": "Lecture",
+				"write": "Écriture"
+			},
+			"network": {
+				"throughput": "Débit",
+				"packets": "Paquets par seconde",
+				"errors": "Erreurs et paquets rejetés",
+				"sent": "Envoyé",
+				"received": "Reçu",
+				"errIn": "Erreurs en entrée",
+				"errOut": "Erreurs en sortie",
+				"dropIn": "Rejets en entrée",
+				"dropOut": "Rejets en sortie",
+				"fifoIn": "Erreurs FIFO en entrée",
+				"fifoOut": "Erreurs FIFO en sortie"
+			},
+			"raid": {
+				"state": "État",
+				"level": "Niveau",
+				"disks": "Disques",
+				"degradedDisks": "Disques dégradés",
+				"syncAction": "Action de synchronisation",
+				"syncProgress": "Progression de la synchronisation",
+				"member": "Membre",
+				"time": "Heure"
+			},
+			"agentErrors": {
+				"title": "Valeurs que l'agent n'a pas pu lire"
+			},
+			"gauges": {
+				"cpu": {
+					"lowerLabel": "Fréquence max.",
+					"title": "Utilisation CPU",
+					"upperLabel": "Fréquence actuelle"
+				},
+				"disk": {
+					"lowerLabel": "Libre",
+					"upperLabel": "Utilisé"
+				},
+				"memory": {
+					"title": "Utilisation mémoire",
+					"upperLabel": "Utilisé"
+				}
+			},
+			"statBoxes": {
+				"cpuFrequency": "Fréquence CPU",
+				"cpuLogical": "CPU (Logique)",
+				"cpuPhysical": "CPU (Physique)",
+				"memory": "Mémoire",
+				"os": "OS",
+				"host": "Hôte",
+				"kernel": "Noyau",
+				"agent": "Agent",
+				"maxFrequency": "Fréquence max."
+			},
+			"table": {
+				"headers": {
+					"cpu": "CPU",
+					"disk": "Disque",
+					"memory": "Mémoire"
+				}
+			},
+			"tabs": {
+				"labels": {
+					"network": "Réseau",
+					"overview": "Aperçu",
+					"disks": "Disques",
+					"raid": "RAID"
+				}
+			},
+			"fallback": {
+				"actionButton": "Créer un moniteur !",
+				"title": "Aucun moniteur d'infrastructure",
+				"description": "Suivez les performances des serveurs, identifiez les goulots d'étranglement et garantissez la fiabilité avec une surveillance en temps réel."
+			},
+			"header": {
+				"title": "Moniteurs d'infrastructure",
+				"description": "Suivez les performances des serveurs, identifiez les goulots d'étranglement et garantissez la fiabilité avec une surveillance en temps réel."
+			}
+		},
+		"apiKeys": {
+			"fallback": {
+				"title": "Aucune clé API pour le moment",
+				"description": "Créez une clé API pour permettre à un autre outil, comme Home Assistant, de lire ou de gérer ce Checkmate.",
+				"actionButton": "Créer une clé API"
+			},
+			"table": {
+				"headers": {
+					"access": "Accès",
+					"created": "Créée",
+					"lastUsed": "Dernière utilisation",
+					"expires": "Expire"
+				},
+				"never": "Jamais"
+			},
+			"access": {
+				"read": {
+					"label": "Lecture seule",
+					"description": "Peut consulter et ne modifie rien."
+				},
+				"readWrite": {
+					"label": "Lecture et écriture",
+					"description": "Peut aussi créer, modifier et supprimer."
+				}
+			},
+			"role": {
+				"user": {
+					"description": "Voit ce que voit tout membre de l'équipe : moniteurs, vérifications, incidents, fenêtres de maintenance, canaux de notification, pages d'état et étiquettes."
+				},
+				"admin": {
+					"description": "Voit aussi ce que seuls les administrateurs voient : diagnostics du serveur, journaux des conteneurs Docker et export des moniteurs, qui contient les secrets des moniteurs. Nécessaire pour modifier quoi que ce soit."
+				}
+			},
+			"form": {
+				"name": {
+					"title": "Nom",
+					"description": "Un nom pour reconnaître cette clé, par exemple l'outil qui l'utilise.",
+					"optionName": "Nom",
+					"placeholder": "Home Assistant"
+				},
+				"access": {
+					"title": "Portée",
+					"description": "Si cette clé peut seulement lire ou aussi modifier."
+				},
+				"role": {
+					"title": "Rôle",
+					"description": "La vue dont dispose cette clé."
+				}
+			},
+			"created": {
+				"title": "Votre nouvelle clé API",
+				"description": "Utilisez cette clé comme jeton bearer dans les requêtes vers l'API Checkmate.",
+				"keyLabel": "Clé API",
+				"copyNow": "Copiez cette clé maintenant. Elle n'est affichée qu'une fois et ne pourra plus être lue.",
+				"done": "Terminé"
+			},
+			"mcp": {
+				"title": "Connecter un agent IA",
+				"descriptionWithKey": "Vous pouvez connecter un agent IA via notre serveur MCP. Copiez la configuration pour votre agent ; elle inclut déjà cette clé.",
+				"descriptionWithoutKey": "Vous pouvez connecter un agent IA via notre serveur MCP. Copiez la configuration pour votre agent. Si vous n'avez pas enregistré votre clé API, créez-en une nouvelle.",
+				"urlLabel": "URL du serveur MCP",
+				"claudeCodeLabel": "Claude Code : exécutez cette commande",
+				"codexLabel": "Codex : ajoutez ceci à ~/.codex/config.toml",
+				"enable": {
+					"title": "Serveur MCP",
+					"description": "Autorisez des agents IA comme Claude à lire et gérer vos moniteurs. Chaque agent se connecte avec une clé API."
+				}
+			},
+			"delete": {
+				"description": "Tout ce qui utilise cette clé cessera de fonctionner immédiatement. Cette action est irréversible."
+			}
+		},
+		"tags": {
+			"header": {
+				"title": "Étiquettes",
+				"description": "Organisez vos moniteurs avec des étiquettes"
+			},
+			"fallback": {
+				"title": "Aucune étiquette pour le moment",
+				"description": "Organisez vos moniteurs avec des étiquettes. Une fois une étiquette créée et attribuée à un moniteur, vous pourrez filtrer par cette étiquette dans toute l'application et en consulter les détails ici.",
+				"actionButton": "Créer une étiquette"
+			},
+			"table": {
+				"headers": {
+					"color": "Couleur",
+					"appearance": "Apparence"
+				}
+			},
+			"form": {
+				"name": {
+					"title": "Nom de l'étiquette",
+					"description": "Choisissez un nom pour votre étiquette",
+					"optionName": "Nom de l'étiquette",
+					"placeholder": "ex. Groupe 1"
+				},
+				"color": {
+					"title": "Couleur de l'étiquette",
+					"description": "Choisissez une couleur pour votre étiquette",
+					"optionName": "Couleur de l'étiquette",
+					"placeholder": "ex. #13715B"
+				}
+			}
+		},
+		"groups": {
+			"fallback": {
+				"title": "Aucun groupe pour le moment",
+				"description": "Les groupes affichent ensemble les moniteurs liés dans les listes de moniteurs, chaque groupe dans sa propre carte. Créez un groupe ici, puis choisissez-le sur un moniteur.",
+				"actionButton": "Créer un groupe"
+			},
+			"actions": {
+				"rename": "Renommer"
+			},
+			"form": {
+				"name": {
+					"title": "Nom du groupe",
+					"description": "Choisissez un nom pour le groupe. Un moniteur peut appartenir à un seul groupe.",
+					"optionName": "Nom du groupe",
+					"placeholder": "ex. Sites web"
+				}
+			},
+			"delete": {
+				"title": "Supprimer le groupe {{name}} ?",
+				"description": "Ses moniteurs sont conservés et ne font plus partie d'un groupe. Cette action est irréversible."
+			}
+		},
+		"logs": {
+			"fallback": {
+				"title": "Aucun journal pour le moment",
+				"description": "L'activité du serveur, les avertissements et les erreurs apparaîtront ici pendant l'exécution de Checkmate."
+			},
+			"tabs": {
+				"diagnostics": "Diagnostic",
+				"logs": "Journaux des serveurs",
+				"queue": "File d'attente des tâches"
+			},
+			"logLevelSelect": {
+				"label": "Niveau de log"
+			},
+			"workers": "Workers",
+			"workersExplainers": "Affiche les processus workers. Les ID de worker sont tronqués, survolez-les pour voir l'ID complet",
+			"jobQueue": "File d'attente des tâches",
+			"jobQueueExplainer": "<highlight>Les lignes mises en évidence</highlight> sont les tâches actuellement traitées par un worker.",
+			"failedJobs": "Tâches échouées",
+			"failedJobsExplainer": "Échecs récents par moniteur — heure du dernier échec, nombre d'échecs et raison.",
+			"noLogs": "Aucun log trouvé",
+			"metrics": {
+				"jobs": "Tâches",
+				"activeJobs": "Tâches actives",
+				"failingJobs": "Tâches en échec",
+				"totalRuns": "Exécutions totales",
+				"totalFailures": "Échecs totaux"
+			},
+			"diagnostics": {
+				"stats": {
+					"eventLoopDelay": "Délai de boucle d'événements",
+					"uptime": "Temps de fonctionnement",
+					"usedHeapSize": "Taille du tas utilisée",
+					"totalHeapSize": "Taille totale du tas",
+					"osMemoryLimit": "Limite mémoire de l'OS"
+				},
+				"mongoDBStats": {
+					"readyState": "État de connexion",
+					"readsPerSecond": "Lectures/s",
+					"insertsPerSecond": "Insertions/s",
+					"updatesPerSecond": "Mises à jour/s",
+					"deletesPerSecond": "Suppressions/s",
+					"writesPerSecond": "Écritures totales/s",
+					"host": "Hôte",
+					"port": "Port",
+					"dbName": "Nom de la base de données",
+					"storageSize": "Taille de stockage"
+				},
+				"mongoDBCollectionStats": {
+					"documents": "Documents : {{count}}",
+					"bucketCount": "Nombre de buckets : {{count}}",
+					"storageSize": "Taille de stockage : {{size}}",
+					"indexSize": "Taille des index : {{size}}",
+					"totalSize": "Taille totale : {{size}}",
+					"dbUsageTooltip": "{{percentage}} % du stockage de la base"
+				},
+				"gauges": {
+					"heapAllocation": "Allocation du tas",
+					"heapUsage": "Utilisation du tas",
+					"heapUtilization": "Utilisation du tas",
+					"instantCpuUsage": "Utilisation du CPU",
+					"availableMemoryPercentage": "% de mémoire disponible",
+					"allocatedPercentage": "% alloué",
+					"usedSPercentage": "% d'un cœur de CPU",
+					"total": "Total",
+					"used": "Utilisé"
+				},
+				"sections": {
+					"runtimeStats": {
+						"title": "Statistiques d'exécution",
+						"description": "Aperçu du processus Node.js et de la machine hôte. Mis à jour toutes les 5 secondes."
+					},
+					"memoryCpu": {
+						"title": "Mémoire et CPU",
+						"description": "Comment le processus utilise sa mémoire allouée et le CPU de l'hôte."
+					},
+					"mongoDBStats": {
+						"title": "Statistiques MongoDB",
+						"description": "Instantané des métriques MongoDB"
+					},
+					"mongoDBCollectionStats": {
+						"title": "Statistiques des collections MongoDB",
+						"description": "Statistiques pour les collections MongoDB"
+					}
+				}
+			},
+			"table": {
+				"headers": {
+					"host": "Hôte",
+					"processId": "ID du processus",
+					"workerId": "ID du worker",
+					"workerMode": "Mode du worker",
+					"lastSeenAt": "Vu pour la dernière fois",
+					"timestamp": "Horodatage",
+					"level": "Niveau",
+					"service": "Service",
+					"monitorId": "ID du moniteur",
+					"runCount": "Nombre d'exécutions",
+					"failCount": "Nombre d'échecs",
+					"nextScheduledAt": "Prochaine exécution",
+					"lockedBy": "Verrouillé par",
+					"lastFinishedAt": "Dernière fin",
+					"lastFailedAt": "Dernier échec",
+					"failReason": "Raison de l'échec",
+					"state": "État"
+				}
+			},
+			"queueFallback": {
+				"title": "Aucun travail dans la file",
+				"description": "Les vérifications de moniteurs planifiées ou en cours apparaîtront ici. Une file vide signifie que tout est à jour."
+			},
+			"header": {
+				"title": "Journaux et file",
+				"description": "Inspectez les journaux serveur, la file des tâches de moniteur et les diagnostics d'exécution au même endroit."
+			},
+			"details": {
+				"fields": "Champs",
+				"stack": "Pile d'appels"
+			}
+		},
+		"maintenanceWindow": {
+			"fallback": {
+				"actionButton": "Créer une fenêtre de maintenance !",
+				"title": "Aucune fenêtre de maintenance planifiée",
+				"description": "Planifiez les interruptions afin que les alertes soient supprimées et que votre équipe et vos utilisateurs sachent à quoi s'attendre."
+			},
+			"table": {
+				"headers": {
+					"nextWindow": "Prochaine fenêtre de maintenance",
+					"repeat": "Répéter"
+				}
+			},
+			"form": {
+				"general": {
+					"title": "Paramètres généraux",
+					"description": "Définissez un nom et une option de répétition pour votre fenêtre de maintenance.",
+					"option": {
+						"name": {
+							"label": "Nom",
+							"placeholder": "ex. Maintenance hebdomadaire"
+						},
+						"repeat": {
+							"label": "Répéter"
+						}
+					}
+				},
+				"startDate": {
+					"title": "Date de début",
+					"description": "Sélectionnez la date de début de votre fenêtre de maintenance.",
+					"option": {
+						"startDate": {
+							"label": "Date de début"
+						}
+					}
+				},
+				"startTime": {
+					"title": "Heure de début",
+					"description": "Définissez l'heure de début et la durée de votre fenêtre de maintenance. Toutes les valeurs sont en UTC",
+					"option": {
+						"duration": {
+							"label": "Durée"
+						},
+						"startTime": {
+							"label": "Heure de début"
+						}
+					},
+					"monitors": {
+						"title": "Moniteurs",
+						"description": "Moniteurs auxquels la fenêtre de maintenance doit s'appliquer",
+						"option": {
+							"addMonitors": {
+								"label": "Ajouter des moniteurs"
+							}
+						}
+					}
+				}
+			},
+			"header": {
+				"title": "Fenêtres de maintenance",
+				"description": "Planifiez les interruptions afin que les alertes soient supprimées et que votre équipe et vos utilisateurs sachent à quoi s'attendre."
+			}
+		},
+		"notifications": {
+			"fallback": {
+				"actionButton": "Créer un canal",
+				"title": "Aucun canal de notification",
+				"description": "Connectez Slack, Discord, e-mail, webhooks et plus encore pour que les bonnes personnes soient prévenues dès qu'un incident survient."
+			},
+			"form": {
+				"accessToken": {
+					"optionAccessToken": "Jeton d'accès",
+					"placeholder": "syt_YWxleF9ob2xsaWRheQ_VmtScmV0U2VjcmV0S2V5_abc123"
+				},
+				"address": {
+					"description": "L'adresse où les notifications seront envoyées.",
+					"optionAddress": "Adresse",
+					"placeholderEmail": "example@example.com",
+					"placeholderWebhook": "https://your-server.com/webhook",
+					"title": "Adresse"
+				},
+				"homeServer": {
+					"optionHomeServer": "Serveur d'accueil",
+					"placeholder": "example.com"
+				},
+				"matrix": {
+					"description": "Configurez la connexion de votre serveur Matrix pour les notifications.",
+					"title": "Configuration Matrix"
+				},
+				"notificationName": {
+					"description": "Un nom descriptif pour le canal de notification",
+					"optionName": "Nom du canal",
+					"placeholder": "ex. Alertes de production",
+					"title": "Nom du canal"
+				},
+				"pagerDuty": {
+					"description": "Votre clé d'intégration PagerDuty pour recevoir les alertes.",
+					"optionIntegrationKey": "Clé d'intégration",
+					"placeholder": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6",
+					"title": "Clé d'intégration"
+				},
+				"roomId": {
+					"optionRoomId": "ID de la salle",
+					"placeholder": "!abcdefg:matrix.org"
+				},
+				"type": {
+					"description": "Sélectionnez le type de canal de notification à créer.",
+					"optionType": "Type",
+					"title": "Type de canal",
+					"value": {
+						"email": "E-mail",
+						"slack": "Slack",
+						"discord": "Discord",
+						"webhook": "Webhook",
+						"rocket_chat": "Rocket.Chat",
+						"mattermost": "Mattermost",
+						"pager_duty": "PagerDuty",
+						"matrix": "Matrix",
+						"teams": "Teams",
+						"telegram": "Telegram",
+						"pushover": "Pushover",
+						"signalgrid": "Signalgrid",
+						"twilio": "Twilio",
+						"ntfy": "ntfy"
+					}
+				},
+				"telegram": {
+					"title": "Configuration Telegram",
+					"description": "Pour activer les notifications Telegram, créez un bot Telegram en utilisant BotFather, le robot officiel pour créer et gérer ses propres robots. Indiquez ensuite votre clé API et l'ID du chat ici.",
+					"optionBotToken": "Jeton du bot",
+					"placeholderBotToken": "123456789:ABCdefGhIJKlmNoPQRsTUVwxyZ",
+					"optionChatId": "ID du chat",
+					"placeholderChatId": "-1001234567890",
+					"optionThreadId": "ID du sujet (facultatif)",
+					"placeholderThreadId": "42"
+				},
+				"pushover": {
+					"title": "Configuration Pushover",
+					"description": "Entrez votre jeton d'application et votre clé utilisateur Pushover.",
+					"optionAppToken": "Jeton d'application",
+					"placeholderAppToken": "Entrez le jeton d'application",
+					"optionUserKey": "Clé utilisateur",
+					"placeholderUserKey": "Entrez la clé utilisateur"
+				},
+				"signalgrid": {
+					"title": "Configuration Signalgrid",
+					"description": "Configurez Signalgrid pour recevoir des notifications push sur vos appareils.",
+					"optionClientKey": "Clé client",
+					"placeholderClientKey": "Votre clé client Signalgrid",
+					"optionChannel": "Canal",
+					"placeholderChannel": "Votre canal Signalgrid"
+				},
+				"twilio": {
+					"title": "Configuration Twilio",
+					"description": "Entrez les identifiants de votre compte Twilio pour envoyer des SMS.",
+					"optionAccountSid": "SID du compte",
+					"placeholderAccountSid": "Entrez le SID du compte",
+					"optionAuthToken": "Jeton d'authentification",
+					"placeholderAuthToken": "Entrez le jeton d'authentification",
+					"optionFromNumber": "Numéro d'origine",
+					"placeholderFromNumber": "+1234567890",
+					"optionToNumber": "Numéro de destination",
+					"placeholderToNumber": "+1234567890"
+				},
+				"ntfy": {
+					"title": "Configuration ntfy",
+					"description": "Configurez un serveur ntfy et un sujet pour les notifications push.",
+					"optionServerUrl": "URL du serveur",
+					"placeholderServerUrl": "https://ntfy.sh",
+					"optionTopic": "Sujet",
+					"placeholderTopic": "checkmate-alerts"
+				}
+			},
+			"table": {
+				"headers": {
+					"destination": "Destination"
+				}
+			},
+			"header": {
+				"title": "Notifications",
+				"description": "Connectez Slack, Discord, e-mail, webhooks et plus encore pour que les bonnes personnes soient prévenues dès qu'un incident survient."
+			}
+		},
+		"pageSpeed": {
+			"charts": {
+				"common": {
+					"cls": "Décalage cumulatif de mise en page (CLS)",
+					"fcp": "Premier affichage de contenu (FCP)",
+					"lcp": "Plus grand affichage de contenu (LCP)",
+					"si": "Indice de vitesse (SI)",
+					"tbt": "Temps de blocage total (TBT)"
+				},
+				"legend": {
+					"title": "Rapport PageSpeed",
+					"weight": "Poids"
+				},
+				"pie": {
+					"title": "Rapport de performance"
+				}
+			},
+			"table": {
+				"headers": {
+					"pageSpeedScore": "Score PageSpeed"
+				}
+			},
+			"fallback": {
+				"actionButton": "Créer un moniteur !",
+				"title": "Aucun moniteur PageSpeed",
+				"description": "Suivez les Core Web Vitals et les scores Lighthouse au fil du temps pour détecter les régressions avant vos utilisateurs."
+			},
+			"header": {
+				"title": "Moniteurs PageSpeed",
+				"description": "Suivez les Core Web Vitals et les scores Lighthouse au fil du temps pour détecter les régressions avant vos utilisateurs."
+			},
+			"strategy": {
+				"desktop": "Bureau",
+				"mobile": "Mobile"
+			}
+		},
+		"settings": {
+			"tabs": {
+				"general": "Général",
+				"monitoring": "Surveillance",
+				"email": "E-mail",
+				"integrations": "Intégrations",
+				"tags": "Étiquettes",
+				"groups": "Groupes",
+				"proxies": "Proxys",
+				"apiKeys": "Clés API",
+				"data": "Données",
+				"connect": "Checkmate Connect"
+			},
+			"form": {
+				"timezone": {
+					"title": "Date et heure",
+					"description": "Choisissez le fuseau horaire et le format d'horloge utilisés pour afficher les dates et heures dans toute l'application.",
+					"option": {
+						"timezone": {
+							"label": "Fuseau horaire d'affichage",
+							"browserDefault": "Valeur par défaut du navigateur ({{timezone}})"
+						},
+						"timeFormat": {
+							"label": "Format de l'heure",
+							"24h": "24 heures",
+							"12h": "12 heures"
+						}
+					}
+				},
+				"ui": {
+					"title": "Apparence",
+					"description": "Basculez entre le mode clair et sombre, changez la langue ou personnalisez le type de graphique.",
+					"option": {
+						"theme": {
+							"label": "Mode du thème",
+							"light": "Clair",
+							"dark": "Sombre"
+						},
+						"language": {
+							"label": "Langue"
+						},
+						"chartType": {
+							"label": "Type de graphique",
+							"histogram": "Histogramme",
+							"heatmap": "Carte thermique"
+						}
+					}
+				},
+				"globalProxy": {
+					"title": "Proxy global",
+					"description": "Achemine par défaut les vérifications via un proxy. S'applique à tous les moniteurs HTTP dont le paramètre de proxy est « Par défaut » ; les moniteurs réglés sur « Ne jamais utiliser de proxy » ou sur un proxy personnalisé ne sont pas concernés.",
+					"option": {
+						"enabled": {
+							"label": "Utiliser le proxy global"
+						},
+						"proxy": {
+							"label": "Choisir un proxy global"
+						},
+						"empty": {
+							"text": "Aucun proxy configuré pour le moment.",
+							"link": "Créez-en un d'abord"
+						}
+					}
+				},
+				"pagespeed": {
+					"title": "Clé API Google PageSpeed",
+					"description": "Saisissez votre clé API Google PageSpeed pour activer la surveillance PageSpeed.",
+					"option": {
+						"apiKey": {
+							"label": "Clé API PageSpeed",
+							"placeholder": "Saisissez votre clé API Google PageSpeed"
+						}
+					}
+				},
+				"url": {
+					"title": "IP/URL du moniteur sur la page de statut",
+					"description": "Affichez l'adresse IP ou l'URL du moniteur sur la page de statut publique. Si désactivé, seul le nom du moniteur sera affiché pour protéger les informations sensibles.",
+					"option": {
+						"showURL": {
+							"label": "Afficher l'IP/URL sur la page de statut"
+						}
+					}
+				},
+				"stats": {
+					"title": "Historique du moniteur",
+					"description": "Effacez tout l'historique de surveillance et les statistiques de votre équipe. Cette action est irréversible.",
+					"option": {
+						"clear": {
+							"label": "Effacer toutes les statistiques. Cette action est irréversible."
+						}
+					},
+					"dialog": {
+						"title": "Effacer tout l'historique de surveillance ?",
+						"description": "Cette action est irréversible"
+					}
+				},
+				"retention": {
+					"title": "Rétention des données",
+					"description": "La rétention des vérifications est la durée de conservation des vérifications individuelles, pour les graphiques récents, la liste des vérifications et les pages de statut. L'historique à long terme est la durée de conservation des moyennes quotidiennes, pour les graphiques semaine, mois, année et historique complet.",
+					"option": {
+						"days": {
+							"label": "Rétention des vérifications (jours)",
+							"unlimited": "Illimité"
+						},
+						"summaryDays": {
+							"label": "Historique à long terme (jours)",
+							"validation": {
+								"belowChecks": "L'historique à long terme ne peut pas être plus court que la rétention des vérifications"
+							}
+						}
+					}
+				},
+				"thresholds": {
+					"title": "Seuils globaux",
+					"description": "Définissez les seuils globaux de CPU, mémoire, disque et température pour la surveillance d'infrastructure. Ils s'appliquent à tous les moniteurs d'infrastructure sauf remplacement.",
+					"option": {
+						"cpu": {
+							"label": "Seuil CPU (%)",
+							"placeholder": "1 - 100"
+						},
+						"memory": {
+							"label": "Seuil mémoire (%)",
+							"placeholder": "1 - 100"
+						},
+						"disk": {
+							"label": "Seuil disque (%)",
+							"placeholder": "1 - 100"
+						},
+						"temperature": {
+							"label": "Seuil température (°C)",
+							"placeholder": "1 - 150"
+						}
+					}
+				},
+				"email": {
+					"title": "Paramètres email",
+					"description": "Configurez les paramètres email de votre système. Ils sont utilisés pour envoyer des notifications et des alertes.",
+					"descriptionTransport": "Ceci créé un transport SMTP pour NodeMailer",
+					"descriptionTransportLink": "Voir les spécifications ici",
+					"option": {
+						"host": {
+							"label": "Hôte email - Nom d'hôte ou adresse IP de connexion",
+							"placeholder": "smtp.gmail.com"
+						},
+						"port": {
+							"label": "Port email - Port de connexion",
+							"placeholder": "587"
+						},
+						"address": {
+							"label": "Adresse email - Utilisée pour l'authentification",
+							"placeholder": "you@example.com"
+						},
+						"user": {
+							"label": "Utilisateur email - Nom d'utilisateur pour l'authentification, remplace l'adresse email si spécifié",
+							"placeholder": "Laisser vide si non requis"
+						},
+						"password": {
+							"label": "Mot de passe email - Mot de passe pour l'authentification",
+							"placeholder": "Saisissez votre mot de passe"
+						},
+						"tlsServername": {
+							"label": "Nom de serveur TLS - Nom d'hôte optionnel pour la validation TLS quand l'hôte est une IP",
+							"placeholder": "example.com"
+						},
+						"connectionHost": {
+							"label": "Hôte de connexion email - Nom d'hôte à utiliser dans le message HELO/EHLO",
+							"placeholder": "localhost"
+						},
+						"secure": {
+							"label": "Utiliser SSL (recommandé) : chiffrer la connexion avec SSL/TLS"
+						},
+						"pool": {
+							"label": "Activer le pool de connexions : réutiliser les connexions existantes pour améliorer les performances"
+						},
+						"ignoreTLS": {
+							"label": "Désactiver STARTTLS : ne pas utiliser TLS même si le serveur le supporte"
+						},
+						"requireTLS": {
+							"label": "Forcer STARTTLS : exiger la mise à niveau TLS, échouer si non supporté"
+						},
+						"rejectUnauthorized": {
+							"label": "Rejeter les certificats invalides : refuser les connexions avec des certificats auto-signés ou non fiables"
+						},
+						"displayName": {
+							"label": "Nom de l'expéditeur (facultatif) - Nom convivial affiché dans le champ De",
+							"placeholder": "Notifications Checkmate"
+						}
+					}
+				},
+				"egress": {
+					"title": "Auto-vérification de la sortie",
+					"description": "Sonde périodiquement un ensemble de cibles de fiabilité depuis cette instance. Tant qu'aucune n'est joignable, la connectivité sortante est considérée comme interrompue et les échecs des moniteurs ne sont pas enregistrés comme incidents.",
+					"option": {
+						"enabled": {
+							"label": "Activer l'auto-vérification de la sortie"
+						},
+						"targets": {
+							"label": "Cibles de fiabilité",
+							"placeholder": "https://example.com\ndns.google:53\n1.1.1.1",
+							"helper": "Une par ligne, jusqu'à {{max}}. Laissez vide pour utiliser les valeurs par défaut (https://www.google.com/generate_204, https://www.cloudflare.com/cdn-cgi/trace). Un hôte ou une IP seul est pingé (ICMP), host:port ouvre une connexion TCP et une URL http:// ou https:// est requêtée en HTTP.",
+							"validation": {
+								"max": "{{max}} cibles maximum",
+								"length": "Chaque cible doit comporter {{max}} caractères ou moins",
+								"invalid": "« {{target}} » n'est pas un nom d'hôte ou une adresse IP, un host:port ou une URL http(s)"
+							}
+						}
+					}
+				},
+				"demoMonitors": {
+					"title": "Moniteurs de démonstration",
+					"description": "Ajoutez des moniteurs d'exemple à des fins de démonstration."
+				},
+				"removeMonitors": {
+					"title": "Réinitialiser le système",
+					"description": "Supprimer tous les moniteurs de votre système.",
+					"dialog": {
+						"title": "Supprimer tous les moniteurs ?",
+						"description": "Cette action est irréversible.",
+						"paragraph": "L'historique des vérifications, les incidents, les fenêtres de maintenance planifiées et les pages de statut qui utilisaient ces moniteurs seront également supprimés. Exportez d'abord les moniteurs si vous souhaitez conserver une sauvegarde de leurs données."
+					}
+				},
+				"exportMonitors": {
+					"title": "Exporter les moniteurs"
+				},
+				"importExportMonitors": {
+					"title": "Importer / Exporter les moniteurs",
+					"description": "Importez ou exportez vos données de moniteurs sous forme de fichier JSON pour sauvegarde ou transfert.",
+					"backupNotice": "Ce fichier JSON ne contient que vos moniteurs : ce n'est donc pas une sauvegarde complète. Pour sauvegarder ou restaurer vos données Checkmate, utilisez Checkmate Connect.",
+					"connectTabLink": "Ouvrir l'onglet Checkmate Connect",
+					"connectSiteLink": "Visiter le site de Checkmate Connect"
+				},
+				"connect": {
+					"superadminOnly": "Seul un superadmin peut inscrire ce serveur, modifier l'accès à distance, lancer ou restaurer des sauvegardes, ou supprimer son inscription. Déconnectez-vous puis reconnectez-vous si votre rôle a changé récemment.",
+					"clickToConfirm": "Cliquez à nouveau pour confirmer",
+					"status": {
+						"title": "Statut",
+						"description": "État de connexion de cette installation.",
+						"enrolled": "Inscrit",
+						"notEnrolled": "Non inscrit",
+						"connected": "Tunnel connecté",
+						"disconnected": "Tunnel déconnecté",
+						"connecting": "Connexion du tunnel en cours",
+						"remoteAccessOff": "Accès à distance désactivé",
+						"agentId": "ID de l'agent",
+						"lastConnected": "Dernière connexion",
+						"siteLink": "Ouvrir {{site}}"
+					},
+					"getStarted": {
+						"title": "Premiers pas",
+						"description": "Checkmate Connect vous permet d'accéder à cette installation depuis n'importe où et en conserve des sauvegardes chiffrées dans le cloud.",
+						"steps": {
+							"account": {
+								"title": "Créez un compte Connect",
+								"body": "Inscrivez-vous sur {{site}} avec une adresse e-mail et un mot de passe."
+							},
+							"server": {
+								"title": "Ajoutez votre serveur",
+								"body": "Nommez-le dans le tableau de bord Connect pour obtenir un bloc d'identifiants. Il ne s'affiche qu'une fois, copiez-le tout de suite."
+							},
+							"paste": {
+								"title": "Collez-le ici",
+								"body": "Collez le bloc d'identifiants dans le champ ci-dessous et cliquez sur Inscrire."
+							},
+							"remoteAccess": {
+								"title": "Activez l'accès à distance",
+								"body": "Votre adresse Connect est active dès que le tunnel est connecté."
+							}
+						},
+						"button": "Aller sur {{site}}"
+					},
+					"enroll": {
+						"title": "Inscrire l'installation",
+						"description": "Collez le bloc d'identifiants de votre tableau de bord Checkmate Connect. Les identifiants sont stockés chiffrés dans la base de données de cette installation et n'en sortent que pour s'authentifier auprès de Checkmate Connect.",
+						"button": "Inscrire"
+					},
+					"remoteAccess": {
+						"title": "Accès à distance",
+						"description": "Maintient un tunnel sortant ouvert pour que vous puissiez accéder à cette installation depuis votre adresse Connect. Aucun port entrant n'est ouvert."
+					},
+					"tooltips": {
+						"enroll": "Connecter ce serveur à votre compte",
+						"unenroll": "Déconnecter ce serveur de Connect",
+						"generateKey": "Créer la clé qui déverrouille vos sauvegardes",
+						"lostKey": "Recommencer avec une nouvelle clé",
+						"runFull": "Sauvegarder toute la base de données maintenant",
+						"runConfig": "Tout sauvegarder sauf l'historique des vérifications",
+						"importKey": "Utiliser la clé de votre serveur d'origine",
+						"useKey": "Tester cette clé sur vos sauvegardes",
+						"replaceKey": "Passer à une autre clé de récupération",
+						"restore": "Remplacer les données de ce serveur par cette sauvegarde"
+					},
+					"backup": {
+						"title": "Sauvegardes cloud",
+						"description": "Sauvegardes chiffrées de la base de données de cette installation, envoyées vers Checkmate Connect. Les données sont chiffrées ici avant l'envoi ; le cloud ne stocke jamais que du texte chiffré.",
+						"needsKey": "Configurez une clé de récupération ci-dessous pour commencer les sauvegardes.",
+						"generateKey": "Générer une clé de récupération",
+						"existingBackups": "Ce compte possède déjà des sauvegardes cloud. Saisissez la clé de récupération de votre serveur d'origine pour les restaurer.",
+						"lostKey": "J'ai perdu ma clé",
+						"lostKeyWarning": "Vos sauvegardes cloud existantes ne peuvent pas être restaurées sans la clé d'origine. Elles sont conservées 30 jours après votre première sauvegarde avec une nouvelle clé, afin que vous puissiez revenir en arrière si vous retrouvez l'originale.",
+						"importKey": "J'ai déjà une clé de récupération",
+						"importKeyHelp": "Collez la clé de 64 caractères de votre serveur d'origine. Checkmate déchiffre l'une de vos sauvegardes cloud pour vérifier la clé avant de l'enregistrer.",
+						"replaceKey": "Utiliser une autre clé de récupération",
+						"replaceKeyHelp": "Collez la clé de 64 caractères que vous souhaitez utiliser à la place. Checkmate déchiffre vos sauvegardes cloud pour vérifier la clé et conserve votre clé actuelle si aucune ne s'ouvre.",
+						"replaceKeyWarning": "Les sauvegardes créées avec votre clé actuelle ne pourront plus être restaurées après le changement.",
+						"importKeyConfirm": "Utiliser cette clé",
+						"verifyOutcome": {
+							"ok": "Clé de récupération enregistrée",
+							"wrong-key": "Cette clé ne déchiffre pas vos sauvegardes cloud",
+							"no-backups": "Aucune sauvegarde cloud sur laquelle vérifier cette clé",
+							"failed": "Impossible de vérifier la clé : {{error}}"
+						},
+						"keyTitle": "Clé de récupération",
+						"keyWarning": "Conservez cette clé en lieu sûr, à l'écart de ce serveur. Elle n'est affichée qu'une seule fois. Si vous la perdez, vos sauvegardes cloud ne pourront pas être restaurées et personne ne pourra la récupérer pour vous.",
+						"keyCopy": "Copier la clé",
+						"keyLabel": "Votre clé de récupération",
+						"keyContinue": "Je l'ai enregistrée",
+						"keyDone": "J'ai conservé la clé",
+						"keyShowAgain": "Afficher à nouveau la clé",
+						"keyVerifyHelp": "Ouvrez l'endroit où vous avez enregistré la clé et collez-la ici pour confirmer que vous en avez une copie valide.",
+						"keyPlaceholder": "Clé de récupération",
+						"keyAcknowledge": "Je comprends que si je perds cette clé, je ne pourrai pas restaurer mes sauvegardes cloud.",
+						"keyMismatch": "Cela ne correspond pas à votre clé de récupération. Affichez à nouveau la clé et enregistrez-en une nouvelle copie.",
+						"keyAckRequired": "Cochez la case pour confirmer que vous avez compris.",
+						"toolsMissing": "Les sauvegardes cloud nécessitent mongodump et mongorestore, introuvables sur ce serveur.",
+						"toolsMac": "Sous macOS, exécutez : brew install mongodb/brew/mongodb-database-tools",
+						"toolsLink": "Télécharger MongoDB Database Tools pour Linux",
+						"toolsPath": "S'ils sont installés ailleurs, définissez CONNECT_MONGODUMP_BIN et CONNECT_MONGORESTORE_BIN. Ce message disparaît dans la minute qui suit la détection des outils.",
+						"runFull": "Sauvegarder maintenant",
+						"runConfig": "Sauvegarder la configuration uniquement",
+						"kind": {
+							"full": "Base de données complète",
+							"config": "Configuration uniquement"
+						},
+						"progress": {
+							"idle": "Inactif",
+							"finished": {
+								"backup": {
+									"ok": "Sauvegarde terminée",
+									"failed": "Échec de la sauvegarde"
+								},
+								"restore": {
+									"ok": "Restauration terminée",
+									"failed": "Échec de la restauration"
+								},
+								"verify": {
+									"ok": "Clé de récupération enregistrée",
+									"failed": "Échec de la vérification de la clé"
+								}
+							},
+							"queued": {
+								"backup": "Tâche de sauvegarde en file d'attente",
+								"restore": "Tâche de restauration en file d'attente"
+							},
+							"checking": "Vérification de votre clé…",
+							"restore": {
+								"downloading": "Étape 1 sur 3 : téléchargement de la sauvegarde",
+								"decrypting": "Étape 2 sur 3 : déchiffrement de la sauvegarde",
+								"restoring": "Étape 3 sur 3 : restauration de votre base de données"
+							},
+							"verify": {
+								"downloading": "Vérification de votre clé : téléchargement de la sauvegarde {{attempt}} sur {{attempts}}",
+								"decrypting": "Vérification de votre clé : déchiffrement de la sauvegarde {{attempt}} sur {{attempts}}"
+							},
+							"backup": {
+								"dumping": "Étape 1 sur 3 : lecture et chiffrement de votre base de données",
+								"uploading": "Étape 2 sur 3 : envoi de la sauvegarde chiffrée",
+								"saving": "Étape 3 sur 3 : enregistrement de la sauvegarde dans votre compte"
+							}
+						},
+						"progressWithPercent": "{{step}} ({{percent}} %)",
+						"progressWithSize": "{{step}} ({{size}})",
+						"lastBackupSucceeded": "Dernière sauvegarde ({{date}}) : réussie",
+						"lastBackupSucceededSize": "Dernière sauvegarde ({{date}}) : réussie · {{size}}",
+						"lastBackupFailed": "Dernière sauvegarde ({{date}}) : échec — {{error}}",
+						"lastRestoreSucceeded": "Dernière restauration ({{date}}) : réussie",
+						"lastRestoreFailed": "Dernière restauration ({{date}}) : échec — {{error}}",
+						"restore": {
+							"title": "Restaurer une sauvegarde",
+							"description": "Télécharge la sauvegarde sélectionnée, la vérifie et la déchiffre sur ce serveur, puis remplace la base de données actuelle.",
+							"empty": "Aucune sauvegarde cloud vérifiée pour l'instant.",
+							"button": "Restaurer",
+							"confirmTitle": "Restaurer la sauvegarde du {{date}} ({{kind}}) ?",
+							"confirmBody": "Cette opération remplace la base de données actuelle et est irréversible. Les comptes utilisateur sont également remplacés : connectez-vous ensuite avec un compte présent dans la sauvegarde.",
+							"differentKey": "Clé différente",
+							"expires": "Supprimée après le {{date}}"
+						}
+					},
+					"schedule": {
+						"title": "Sauvegardes planifiées",
+						"description": "Lance automatiquement une sauvegarde cloud chiffrée. La première démarre dès que vous activez cette option, et une sauvegarde planifiée qui arrive à échéance pendant qu'une autre sauvegarde ou restauration est en cours est ignorée jusqu'à l'intervalle suivant.",
+						"interval": "Sauvegarder toutes les",
+						"kind": "Type de sauvegarde"
+					},
+					"recoveryKey": {
+						"title": "Clé de récupération",
+						"description": "Chiffre vos sauvegardes cloud sur ce serveur. Elle ne quitte jamais ce serveur et, sans elle, vos sauvegardes ne peuvent pas être restaurées.",
+						"set": "Une clé de récupération est définie sur ce serveur."
+					},
+					"unenroll": {
+						"title": "Supprimer l'inscription",
+						"description": "Déconnecte cette installation de Checkmate Connect et supprime les identifiants locaux. La surveillance locale n'est pas affectée.",
+						"button": "Supprimer l'inscription"
+					}
+				},
+				"about": {
+					"title": "À propos",
+					"developedBy": "Développé par Bluewave Labs"
+				},
+				"validation": {
+					"errorMessage": "Veuillez corriger les erreurs de validation suivantes :"
+				},
+				"heartbeatKey": {
+					"title": "Clé de ping heartbeat",
+					"description": "Clé utilisée pour envoyer des pings aux moniteurs heartbeat.",
+					"noKey": "Aucune clé pour l'instant. Générez-en une pour commencer à envoyer des pings heartbeat.",
+					"keySet": "Une clé est définie. Renouvelez-la pour obtenir une nouvelle clé à copier.",
+					"generate": "Générer une clé",
+					"rotate": "Renouveler la clé",
+					"rotateConfirmTitle": "Renouveler la clé de ping heartbeat ?",
+					"rotateConfirmBody": "La clé actuelle cesse de fonctionner immédiatement. Chaque tâche qui envoie un ping à un moniteur heartbeat de cette équipe doit être mise à jour.",
+					"keyLabel": "Clé de ping",
+					"copyNow": "Copiez cette clé maintenant. Elle ne sera plus affichée."
+				}
+			},
+			"header": {
+				"title": "Paramètres",
+				"description": "Configurez SMTP, intégrations, rétention et comportement global de l'application."
+			}
+		},
+		"statusPages": {
+			"deleteSuccess": "Page de statut supprimée avec succès",
+			"rangeSelectorAria": "Période de l'historique",
+			"range": {
+				"latest": "Récent",
+				"30d": "30 jours",
+				"60d": "60 jours",
+				"90d": "90 jours"
+			},
+			"fallback": {
+				"title": "Aucune page de statut",
+				"actionButton": "Créer une page de statut !",
+				"description": "Publiez une page publique qui montre à vos clients et parties prenantes la disponibilité en temps réel et l'historique des incidents."
+			},
+			"monitorsList": {
+				"chartTypeHeatmap": "Carte thermique",
+				"chartTypeHistogram": "Histogramme",
+				"noData": "Aucune donnée disponible",
+				"infrastructure": {
+					"title": "Infrastructure",
+					"cpu": "CPU",
+					"memory": "RAM",
+					"memoryText": "Mémoire",
+					"disk": "Disque",
+					"usage": "Utilisation",
+					"used": "Utilisé",
+					"total": "Total"
+				},
+				"uptime": {
+					"title": "Disponibilité",
+					"responseTime": "Temps de réponse"
+				},
+				"chart": {
+					"avg": "moy {{value}}",
+					"downTooltip": "Hors service",
+					"heatmapAria": "Carte thermique des temps de réponse",
+					"dayAria": "{{date}}, {{uptime}} de disponibilité",
+					"dayUptime": "Disponibilité : {{uptime}} ({{upChecks}}/{{totalChecks}} vérifications)",
+					"dayAvgResponse": "Réponse moy. : {{value}}",
+					"max": "max {{value}}"
+				},
+				"status": {
+					"breached": "Seuil dépassé",
+					"down": "Hors service",
+					"initializing": "Initialisation",
+					"maintenance": "Maintenance",
+					"paused": "En pause",
+					"up": "Opérationnel"
+				},
+				"incidents": {
+					"modalTitle": "Incidents du {{date}}",
+					"loading": "Chargement...",
+					"noIncidents": "Aucun incident signalé pour ce jour.",
+					"ongoing": "En cours",
+					"errorLoading": "Échec du chargement des incidents."
+				}
+			},
+			"statusBar": {
+				"allDown": "Tous les systèmes sont hors service",
+				"allUp": "Tous les systèmes sont opérationnels",
+				"degraded": "Certains systèmes rencontrent des problèmes",
+				"unknown": "Impossible de déterminer le statut du système",
+				"allBreached": "Tous les systèmes ont dépassé les seuils",
+				"allMaintenance": "Tous les systèmes sont en maintenance",
+				"allPaused": "Tous les systèmes sont en pause",
+				"allInitializing": "Tous les systèmes sont en cours d'initialisation",
+				"breachedAndDown": "Certains systèmes ont dépassé les seuils et sont hors ligne",
+				"breached": "Certains systèmes ont dépassé les seuils",
+				"maintenanceAndDown": "Certains systèmes sont hors ligne pendant la maintenance",
+				"maintenance": "Certains systèmes sont en maintenance",
+				"partiallyPaused": "Certains systèmes sont en pause",
+				"initializing": "Certains systèmes sont en cours d'initialisation",
+				"noMonitors": "Aucun moniteur n'a été configuré",
+				"monitoringSummary": "Surveillance de {{count}} service · Mises à jour toutes les 10 secondes",
+				"monitoringSummary_other": "Surveillance de {{count}} services · Mises à jour toutes les 10 secondes"
+			},
+			"table": {
+				"headers": {
+					"name": "Nom de la page de statut",
+					"url": "URL publique"
+				},
+				"published": "Publiée",
+				"unpublished": "Non publiée"
+			},
+			"title": "Pages de statut",
+			"details": {
+				"empty": {
+					"title": "Il n'y a rien ici pour le moment",
+					"addMonitor": "Ajoutez un moniteur pour commencer"
+				},
+				"notFound": {
+					"title": "Page d'état introuvable",
+					"description": "Cette page n'existe pas ou n'est pas publiée."
+				}
+			},
+			"form": {
+				"access": {
+					"title": "Accès",
+					"description": "Si votre page de statut est prête, vous pouvez la marquer comme publiée.",
+					"option": {
+						"published": {
+							"name": "Publiée et visible par le public"
+						}
+					}
+				},
+				"basicInfo": {
+					"title": "Informations de base",
+					"description": "Définissez le nom de l'entreprise et le sous-domaine vers lequel pointe votre page de statut.",
+					"option": {
+						"name": {
+							"label": "Nom de l'entreprise",
+							"placeholder": "Acme Inc."
+						},
+						"url": {
+							"label": "Adresse de votre page de statut",
+							"placeholder": "ma-page-de-statut"
+						},
+						"customDomain": {
+							"label": "Domaine personnalisé",
+							"placeholder": "status.example.com",
+							"helper": "Facultatif. Faites pointer un enregistrement DNS vers cette instance Checkmate pour servir la page de statut sur votre propre domaine."
+						}
+					}
+				},
+				"monitors": {
+					"title": "Moniteurs",
+					"description": "Sélectionnez les moniteurs à afficher sur votre page de statut.",
+					"noMonitors": "Aucun moniteur sélectionné",
+					"option": {
+						"monitors": {
+							"label": "Sélectionner les moniteurs",
+							"placeholder": "Rechercher et sélectionner des moniteurs..."
+						}
+					}
+				},
+				"timezone": {
+					"title": "Fuseau horaire",
+					"description": "Sélectionnez le fuseau horaire d'affichage de votre page de statut.",
+					"option": {
+						"timezone": {
+							"label": "Fuseau horaire",
+							"placeholder": "Sélectionner un fuseau horaire..."
+						}
+					}
+				},
+				"appearance": {
+					"title": "Apparence",
+					"description": "Définissez l'apparence par défaut de votre page de statut publique.",
+					"option": {
+						"logo": {
+							"label": "Logo"
+						},
+						"color": {
+							"label": "Couleur de marque"
+						}
+					}
+				},
+				"features": {
+					"title": "Fonctionnalités",
+					"description": "Configurez les informations affichées sur votre page de statut.",
+					"option": {
+						"showCharts": {
+							"label": "Afficher les graphiques de temps de réponse"
+						},
+						"showUptimePercentage": {
+							"label": "Afficher le pourcentage de disponibilité"
+						},
+						"showAdminLoginLink": {
+							"label": "Afficher le lien de connexion administrateur"
+						},
+						"showInfrastructure": {
+							"label": "Afficher les métriques d'infrastructure"
+						}
+					}
+				},
+				"theme": {
+					"description": "Choisissez le style visuel de votre page de statut publique.",
+					"label": "Thème",
+					"options": {
+						"bold": {
+							"description": "Grande typographie et espacement assuré. Idéal pour les pages axées sur la marque.",
+							"name": "Audacieux"
+						},
+						"editorial": {
+							"description": "Titres avec serif et séparateurs fins. Distinctif et calme.",
+							"name": "Éditorial"
+						},
+						"minimal": {
+							"name": "Minimal",
+							"description": "Épuré, ciblé et compact, avec uniquement l'essentiel."
+						},
+						"modern": {
+							"description": "Qualité SaaS avec un point de statut pulsant et des cartes qui s'estompent doucement.",
+							"name": "Moderne"
+						},
+						"refined": {
+							"description": "Propre, professionnel, proche du look classique de Checkmate.",
+							"name": "Raffiné"
+						}
+					},
+					"title": "Thème de la page"
+				},
+				"themeMode": {
+					"auto": "Automatique (selon l'appareil du visiteur)",
+					"dark": "Sombre uniquement",
+					"label": "Mode de thème",
+					"light": "Clair uniquement"
+				},
+				"customCSS": {
+					"title": "CSS personnalisé",
+					"description": "Ajoutez du CSS personnalisé pour affiner l'apparence de votre page de statut publique.",
+					"option": {
+						"customCSS": {
+							"label": "CSS personnalisé",
+							"placeholder": "footer { display: none; }"
+						}
+					}
+				}
+			},
+			"header": {
+				"title": "Pages de statut",
+				"description": "Publiez des pages publiques montrant à vos clients et parties prenantes la disponibilité en temps réel et l'historique des incidents."
+			},
+			"preview": {
+				"title": "Aperçu de la page de statut"
+			},
+			"editorial": {
+				"allUp": "Tous les systèmes fonctionnent normalement.",
+				"reportTitle": "Rapport de service"
+			},
+			"footer": {
+				"poweredBy": "Propulsé par"
+			}
+		},
+		"uptime": {
+			"filters": {
+				"search": {
+					"placeholder": "Rechercher des moniteurs..."
+				},
+				"activeTags": "Étiquettes actives"
+			},
+			"table": {
+				"headers": {
+					"responseTime": "Temps de réponse",
+					"uptime": "Disponibilité %"
+				}
+			},
+			"fallback": {
+				"actionButton": "Créer un moniteur !",
+				"title": "Aucun moniteur de disponibilité",
+				"description": "Surveillez les points de terminaison HTTP, les pings, les conteneurs et les ports — soyez alerté dès qu'une panne survient."
+			},
+			"header": {
+				"title": "Moniteurs de disponibilité",
+				"description": "Surveillez les points de terminaison HTTP, les pings, les conteneurs et les ports — soyez alerté dès qu'une panne survient."
+			},
+			"details": {
+				"heartbeat": {
+					"title": "URL de heartbeat",
+					"description": "Faites appeler cette URL par votre tâche à chaque exécution. Si aucune requête n'arrive pendant la fenêtre d'alerte, le moniteur passe hors service.",
+					"pingUrl": "URL de ping",
+					"examplesTitle": "Façons d'envoyer un ping",
+					"examplesDescription": "Choisissez celle qui convient à votre tâche. Chaque exemple est une commande complète, une seule suffit.",
+					"examples": {
+						"post": "Ping en cas de succès",
+						"cron": "Ping après la réussite d'une tâche cron",
+						"exitCode": "Signaler le code de sortie de la tâche (0 = en service, toute autre valeur = hors service)",
+						"fail": "Signaler un échec",
+						"duration": "Indiquer le code de sortie et la durée de la tâche"
+					},
+					"options": {
+						"title": "Construire l'URL de ping",
+						"description": "Ajoutez l'un de ces éléments à la fin de l'URL de ping :",
+						"fail": "enregistre un échec",
+						"exitCode": "enregistre un code de sortie : 0 signifie opérationnel, toute autre valeur signifie hors service",
+						"duration": "enregistre la durée d'exécution de la tâche, en millisecondes",
+						"msg": "joint un message à la vérification",
+						"combine": "Utilisez /fail ou un code de sortie, pas les deux. Les paramètres de requête fonctionnent avec n'importe quelle URL et se combinent avec &, par exemple /1?duration=5000&msg=disk%20full."
+					},
+					"keyHint": "Remplacez <pingKey> par la clé de ping de votre équipe.",
+					"keyLink": "Gérez-la dans Paramètres → Surveillance"
+				}
+			}
+		},
+		"docker": {
+			"table": {
+				"headers": {
+					"host": "Hôte",
+					"containers": "Conteneurs"
+				},
+				"containersRunning": "{{running}} sur {{total}} en cours"
+			},
+			"header": {
+				"title": "Moniteurs Docker",
+				"description": "Surveillez vos hôtes Docker et chaque conteneur qui y tourne."
+			},
+			"fallback": {
+				"title": "Aucun moniteur Docker pour l'instant",
+				"description": "Ajoutez un hôte Docker pour surveiller ses conteneurs.",
+				"actionButton": "Créer un moniteur"
+			},
+			"container": {
+				"header": {
+					"title": "Détails du conteneur",
+					"description": "État, utilisation des ressources et journaux de ce conteneur."
+				},
+				"tabs": {
+					"overview": "Aperçu",
+					"logs": "Journaux"
+				},
+				"logs": {
+					"recentLines": "{{count}} lignes récentes",
+					"loading": "Chargement...",
+					"updatedSecondsAgo": "Mis à jour il y a {{count}} s",
+					"updatedMinutesAgo": "Mis à jour il y a {{count}} min",
+					"skipped": "Certaines entrées de journal ont été ignorées",
+					"loadOlder": "Charger les journaux plus anciens",
+					"loadingOlder": "Chargement...",
+					"noOlder": "Début des journaux conservés",
+					"loadError": "Impossible de charger les journaux",
+					"loadOlderError": "Impossible de charger les journaux plus anciens",
+					"empty": {
+						"title": "Aucun journal collecté pour l'instant",
+						"description": "Les lignes apparaîtront ici après la prochaine vérification. Seule la sortie écrite depuis l'activation de la collecte est conservée."
+					},
+					"disabled": {
+						"title": "La collecte des journaux est désactivée pour cet hôte",
+						"description": "Activez les journaux des conteneurs dans les paramètres du moniteur pour commencer la collecte.",
+						"action": "Configurer le moniteur"
+					},
+					"forbidden": {
+						"title": "Vous n'avez pas accès aux journaux des conteneurs",
+						"description": "Seuls les administrateurs peuvent consulter les journaux. Demandez l'accès à un administrateur si vous avez besoin de les voir."
+					}
+				}
+			},
+			"host": {
+				"statBoxes": {
+					"containers": "Conteneurs",
+					"running": "En cours",
+					"stopped": "Arrêtés",
+					"unhealthy": "Défaillants"
+				},
+				"table": {
+					"headers": {
+						"container": "Conteneurs",
+						"cpu": "CPU",
+						"memory": "Mémoire"
+					}
+				}
+			}
+		},
+		"dashboard": {
+			"noData": "Aucune donnée disponible pour le moment.",
+			"monitorStatus": {
+				"ofUp": "sur {{total}} actifs"
+			},
+			"cards": {
+				"monitorStatus": "État des moniteurs",
+				"currentlyDown": "Actuellement hors service",
+				"uptime": "Disponibilité des moniteurs",
+				"monitorsByType": "Moniteurs par type",
+				"diagnostic": "Diagnostic de Checkmate",
+				"queue": "File d'attente"
+			},
+			"uptimeCard": {
+				"toggleSortOrder": "Inverser l'ordre de tri"
+			},
+			"currentlyDown": {
+				"empty": "Aucun moniteur n'est hors service pour le moment."
+			},
+			"diagnostic": {
+				"version": "Version",
+				"updateAvailable": "{{version}} disponible",
+				"heapUsage": "Utilisation du tas",
+				"cpuUsage": "Utilisation du CPU",
+				"eventLoopDelay": "Délai de la boucle d'événements",
+				"dbSize": "Taille de la base de données",
+				"dbOperations": "Opérations de la base de données",
+				"dbOperationsSummary": "{{reads}} lectures/s · {{writes}} écritures/s"
+			},
+			"queue": {
+				"jobs": "Tâches",
+				"activeJobs": "Tâches actives",
+				"failingJobs": "Tâches en échec",
+				"workers": "Workers",
+				"overdueChecks": "Vérifications en retard"
+			},
+			"header": {
+				"title": "Tableau de bord",
+				"description": "Voyez tous les types de moniteurs au même endroit et repérez ce qui demande attention."
+			},
+			"editCards": "Modifier les cartes",
+			"editCardsModal": {
+				"title": "Cartes du tableau de bord",
+				"description": "Sélectionnez les cartes à afficher sur votre tableau de bord.",
+				"groups": {
+					"uptime": "Disponibilité"
+				},
+				"done": "Terminé"
+			},
+			"arrange": {
+				"start": "Réorganiser",
+				"done": "Terminé",
+				"reset": "Réinitialiser l'ordre",
+				"handle": "Faites glisser pour déplacer {{card}}"
+			}
+		}
+	}
+}

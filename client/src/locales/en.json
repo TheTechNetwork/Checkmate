@@ -1,0 +1,2661 @@
+{
+	"common": {
+		"auth": {
+			"roles": {
+				"admin": "Admin",
+				"demo": "Demo",
+				"superadmin": "Super admin",
+				"user": "User"
+			}
+		},
+		"alerts": {
+			"pageSpeedApiKey": {
+				"content": "Warning: You haven't added a Google PageSpeed API key yet. Visit <settingsLink>Settings</settingsLink> to add one. Without it, the PageSpeed monitor won't function."
+			}
+		},
+		"appName": "Checkmate",
+		"statusCode": {
+			"down": "Down",
+			"networkError": {
+				"timeout": "The server didn't respond in time (request timed out).",
+				"dns": "Couldn't resolve the hostname (DNS lookup failed).",
+				"refused": "The server refused the connection (port closed or service not listening).",
+				"tls": "TLS or SSL handshake failed (certificate or encryption issue).",
+				"reset": "The connection was reset before a response was received.",
+				"unknown": "No HTTP response was received from the target."
+			}
+		},
+		"breadcrumbs": {
+			"details": "Details",
+			"home": "Home"
+		},
+		"buttons": {
+			"addMember": "Add member",
+			"cancel": "Cancel",
+			"close": "Close",
+			"configure": "Configure",
+			"confirm": "Confirm",
+			"create": "Create",
+			"delete": "Delete",
+			"generateToken": "Generate token",
+			"incidents": "Incidents",
+			"inviteMember": "Invite member",
+			"pause": "Pause",
+			"resume": "Resume",
+			"save": "Save",
+			"next": "Next",
+			"back": "Back",
+			"sendInvite": "Send invite",
+			"test": "Test",
+			"testNotifications": "Test notifications",
+			"toggleTheme": "Toggles light & dark",
+			"flushQueue": "Flush queue",
+			"notFound": "Go to the main dashboard",
+			"resetPassword": "Reset password",
+			"clear": "Clear",
+			"addDemo": "Add demo monitors",
+			"removeMonitors": "Remove monitors",
+			"sendTestEmail": "Send test email",
+			"exportToJSON": "Export to JSON",
+			"importFromJSON": "Import from JSON",
+			"clearFilters": "Clear filters",
+			"removeUser": "Remove user",
+			"removeItem": "Remove {{item}}"
+		},
+		"charts": {
+			"labels": {
+				"averageResponseTime": "Average response time",
+				"checkCount": "Checks",
+				"cpuUsage": "CPU usage",
+				"downtime": "Downtime",
+				"high": "High",
+				"low": "Low",
+				"memoryUsage": "Memory usage",
+				"responseTime": "Response time",
+				"timingPhases": "Timing phases",
+				"totalResponseTime": "Total response time",
+				"uptime": "Uptime"
+			},
+			"histogram": {
+				"avg": "Avg: {{value}}",
+				"max": "Max: {{value}}",
+				"responseTime": "Response time: {{value}}",
+				"total": "Total: {{value}}",
+				"avgCpuUsage": "Average CPU usage: {{value}}",
+				"avgMemoryUsage": "Average memory usage: {{value}}"
+			},
+			"phases": {
+				"dns": "DNS",
+				"tcp": "TCP",
+				"tls": "TLS",
+				"request": "Request",
+				"firstByte": "First byte",
+				"download": "Download"
+			}
+		},
+		"dialogs": {
+			"delete": {
+				"description": "This action cannot be undone.",
+				"title": "Are you sure you want to delete this?"
+			}
+		},
+		"labels": {
+			"active": "Active",
+			"running": "Running",
+			"paused": "Paused",
+			"idle": "Idle",
+			"na": "N/A",
+			"resolved": "Resolved",
+			"responseTime": "Response time",
+			"state": "State",
+			"uptime": "Uptime",
+			"health": "Health",
+			"restarts": "Restarts"
+		},
+		"form": {
+			"autocomplete": {
+				"placeholder": "Type to search"
+			},
+			"role": {
+				"option": {
+					"role": {
+						"label": "Roles"
+					}
+				}
+			},
+			"name": {
+				"option": {
+					"firstName": {
+						"label": "First name",
+						"placeholder": "Enter your first name"
+					},
+					"lastName": {
+						"label": "Last name",
+						"placeholder": "Enter your last name"
+					}
+				}
+			},
+			"email": {
+				"option": {
+					"email": {
+						"label": "Email",
+						"placeholder": "you@example.com"
+					}
+				}
+			}
+		},
+		"table": {
+			"empty": "Nothing to show yet",
+			"headers": {
+				"actions": "Actions",
+				"dateTime": "Date & time",
+				"message": "Message",
+				"monitor": "Monitor",
+				"monitorId": "Monitor ID",
+				"name": "Name",
+				"status": "Status",
+				"type": "Type",
+				"url": "Url",
+				"interval": "Interval",
+				"active": "Active",
+				"responseTime": "Response time",
+				"tags": "Tags"
+			}
+		},
+		"copy": {
+			"copy": "Copy to clipboard",
+			"copied": "Copied to clipboard",
+			"copyFailed": "Could not copy. Select the text and copy it manually."
+		},
+		"filters": {
+			"any": "Any",
+			"state": "State"
+		},
+		"fallback": {
+			"error": {
+				"title": "Something went wrong",
+				"description": "Please try again later",
+				"action": "Reload"
+			}
+		},
+		"secret": {
+			"stored": "A value is stored.",
+			"replace": "Replace",
+			"remove": "Remove",
+			"keep": "Keep stored value",
+			"willBeRemoved": "Will be removed when you save.",
+			"undo": "Undo"
+		}
+	},
+	"components": {
+		"pageHeader": {
+			"links": {
+				"support": "Support",
+				"discussions": "Discussions",
+				"docs": "Documentation",
+				"changelog": "Changelog"
+			},
+			"update": {
+				"available": "{{version}} available",
+				"tooltip": "A newer version of Checkmate is available. View the release notes."
+			}
+		},
+		"imageUpload": {
+			"clickToUpload": "Click to upload",
+			"dragAndDrop": "or drag and drop",
+			"supportedFormats": "Supported formats",
+			"maxSize": "Max size",
+			"orDragAndDrop": "or drag and drop",
+			"errors": {
+				"invalidFileSize": "File size is too large!",
+				"invalidFileFormat": "Unsupported file format!"
+			}
+		},
+		"multiSelect": {
+			"selectedCount_one": "{{count}} selected",
+			"selectedCount_other": "{{count}} selected"
+		},
+		"headerStatusPageControls": {
+			"publicLink": "Public link"
+		},
+		"headerTimeRange": {
+			"labels": {
+				"day": "Day",
+				"month": "Month",
+				"recent": "Recent",
+				"week": "Week",
+				"year": "Year",
+				"all": "All"
+			},
+			"description": {
+				"recent": "Showing statistics for past 2 hours.",
+				"day": "Showing statistics for past 24 hours.",
+				"week": "Showing statistics for past 7 days.",
+				"month": "Showing statistics for past 30 days.",
+				"year": "Showing statistics for past 365 days.",
+				"all": "Showing statistics for all time."
+			},
+			"rangeExceedsRetention": "History is kept for {{days}} days, so this range shows at most the last {{days}} days.",
+			"retentionSettingsLink": "Change retention"
+		},
+		"offlineBanner": {
+			"serverUnreachable": "Unable to reach server",
+			"retry": "Retry",
+			"retrying": "Retrying...",
+			"reconnected": "Connection restored"
+		},
+		"egressBanner": {
+			"degraded": "Checkmate cannot reach its reliability targets. Outbound connectivity appears to be down since {{time}}; monitor failures are not being reported as incidents until it recovers.",
+			"degradedNoTime": "Checkmate cannot reach its reliability targets. Outbound connectivity appears to be down; monitor failures are not being reported as incidents until it recovers.",
+			"degradedWorkers": "{{degraded}} of {{total}} workers have lost outbound connectivity since {{time}}. Their monitor failures are not being reported as incidents until it recovers.",
+			"degradedWorkersNoTime": "{{degraded}} of {{total}} workers have lost outbound connectivity. Their monitor failures are not being reported as incidents until it recovers."
+		},
+		"sidebar": {
+			"menu": {
+				"uptime": "Uptime",
+				"pagespeed": "Pagespeed",
+				"infrastructure": "Infrastructure",
+				"docker": "Docker",
+				"notifications": "Notifications",
+				"checks": "Checks",
+				"incidents": "Incidents",
+				"statusPages": "Status pages",
+				"maintenance": "Maintenance",
+				"logs": "Logs",
+				"settings": "Settings",
+				"groups": {
+					"monitoring": "Monitoring",
+					"alerting": "Alerting",
+					"reporting": "Reporting",
+					"configuration": "Configuration"
+				},
+				"dashboard": "Dashboard"
+			},
+			"bottomMenu": {
+				"support": "Support",
+				"discussions": "Discussions",
+				"docs": "Docs",
+				"changelog": "Changelog"
+			},
+			"accountMenu": {
+				"profile": "Profile",
+				"password": "Password",
+				"team": "Team"
+			},
+			"starPrompt": {
+				"title": "Star Checkmate",
+				"description": "See the latest releases and help grow the community on GitHub"
+			},
+			"authFooter": {
+				"navControls": "Controls",
+				"logOut": "Log out",
+				"roles": {
+					"superAdmin": "Super admin",
+					"admin": "Admin",
+					"user": "User",
+					"demoUser": "Demo user"
+				}
+			},
+			"toggle": {
+				"collapse": "Collapse sidebar",
+				"expand": "Expand sidebar"
+			},
+			"cards": {
+				"forExample": "For example",
+				"readDocs": "Read the docs",
+				"dashboard": {
+					"description": "Your home page. Cards show monitor status, which monitors are down right now and uptime across your monitors.",
+					"examples": {
+						"first": "Open it first thing in the morning to see whether anything is down.",
+						"second": "Drag the cards into the order you want and hide the ones you don't need."
+					}
+				},
+				"uptime": {
+					"description": "Monitors that check whether a service is reachable, on a schedule. Types include HTTP, ping, port, DNS, heartbeat, WebSocket, gRPC and game servers.",
+					"examples": {
+						"first": "An HTTP monitor that checks your website every minute and alerts you when it stops responding.",
+						"second": "A heartbeat monitor your nightly backup job pings when it finishes, so you hear about it if the job doesn't run."
+					}
+				},
+				"docker": {
+					"description": "One monitor per Docker host. Checkmate tracks every container on it, each with its own resource charts and logs.",
+					"examples": {
+						"first": "Connect your home server's Docker daemon and open any container to see its CPU, memory and logs.",
+						"second": "See at a glance which containers on a host have stopped."
+					}
+				},
+				"infrastructure": {
+					"description": "CPU, memory, disk and network metrics from your servers, collected by the Capture agent you install on each one.",
+					"examples": {
+						"first": "Get an alert when a server's disk is more than 90% full.",
+						"second": "Chart the CPU temperature of a small home server."
+					}
+				},
+				"pagespeed": {
+					"description": "Runs Google Lighthouse against a page on a schedule and records its Performance, Accessibility, Best practices and SEO scores.",
+					"examples": {
+						"first": "Track your homepage's Performance score over time to spot the release that slowed it down.",
+						"second": "Audit your landing page as a mobile visitor to see how it scores on phones."
+					}
+				},
+				"incidents": {
+					"description": "Periods when a monitor was down. An incident opens when a monitor goes down and closes when it recovers or someone resolves it.",
+					"examples": {
+						"first": "See when your API went down last night, how long it lasted and when it recovered.",
+						"second": "Resolve an incident by hand and leave a comment about what fixed it."
+					}
+				},
+				"notifications": {
+					"description": "Where alerts go: email, Slack, Discord, Telegram, PagerDuty, webhooks and more. Set up a channel once and attach it to any number of monitors.",
+					"examples": {
+						"first": "Set up one Slack notification and attach it to every production monitor.",
+						"second": "Send a test message to check a Telegram bot token before attaching it to any monitor."
+					}
+				},
+				"maintenance": {
+					"description": "Planned time when the monitors you pick aren't checked, so planned downtime raises no incidents or alerts. Windows run once or repeat daily or weekly.",
+					"examples": {
+						"first": "A weekly window every Sunday at 2 AM while your database is backed up.",
+						"second": "A one-off two-hour window on Saturday night for a server migration."
+					}
+				},
+				"status": {
+					"description": "Public pages showing the status of the monitors you choose. Monitors you don't add stay private.",
+					"examples": {
+						"first": "A page your customers can check during an outage instead of emailing support.",
+						"second": "Add your logo and brand color so the page looks like part of your site."
+					}
+				},
+				"checks": {
+					"description": "Every result your monitors have recorded: whether each check passed, how long it took and any error. Checks feed uptime figures, charts and incidents.",
+					"examples": {
+						"first": "Filter a monitor's checks to failures from the past week to see the error each one returned.",
+						"second": "Narrow the list to one monitor and the last day to see exactly when it started failing."
+					}
+				},
+				"logs": {
+					"description": "The health of Checkmate itself: application logs, the job queue and server diagnostics. Admins only.",
+					"examples": {
+						"first": "When monitors stop updating, see whether the job queue is still processing checks.",
+						"second": "Filter application logs to errors to find out why something failed."
+					}
+				},
+				"settings": {
+					"description": "Your own preferences plus instance-wide configuration, such as default alert thresholds, check retention, email and integrations.",
+					"examples": {
+						"first": "Change how long check history is kept, or add a Google PageSpeed API key so audits aren't rate limited.",
+						"second": "Enter the SMTP server Checkmate uses to send email alerts."
+					}
+				}
+			}
+		},
+		"starPrompt": {
+			"title": "Star Checkmate",
+			"description": "See the latest releases and help grow the community on GitHub"
+		},
+		"whatsNew": {
+			"eyebrow": "New in Checkmate {{version}}",
+			"stepCount": "{{current}} of {{total}}",
+			"goToStep": "Go to step {{step}}",
+			"skip": "Skip",
+			"done": "Done",
+			"connectTag": "Checkmate Connect",
+			"connectHint": "A superadmin enrolls this server in {{settings}}.",
+			"connectAskSuperadmin": "Ask a superadmin to set it up in {{settings}}.",
+			"connectCta": "Set up Checkmate Connect",
+			"steps": {
+				"dashboard": {
+					"title": "The dashboard is your new home page",
+					"description": "Checkmate opens on a dashboard that shows monitor status, which monitors are down and the uptime of each one. Admins also see the job queue and Checkmate diagnostics. Drag cards into any order with {{arrange}}. Hide the ones you don't need with {{editCards}}."
+				},
+				"heartbeat": {
+					"title": "Heartbeat monitors for scheduled jobs",
+					"description": "Cron jobs, backups and scripts ping Checkmate each time they run. If no ping arrives within the alert window, the monitor goes down and your notifications fire."
+				},
+				"remoteAccess": {
+					"title": "Open Checkmate from anywhere without opening ports",
+					"description": "With Checkmate Connect, this server keeps an outbound tunnel open, so you can reach it from its Connect address without opening inbound ports or setting up a VPN."
+				},
+				"backups": {
+					"title": "Schedule encrypted backups to the cloud",
+					"description": "Back up to Checkmate Connect every 1, 3 or 7 days, either the full database or the configuration only. This server encrypts the data before it uploads. You can restore a backup from {{settings}}."
+				},
+				"intervals": {
+					"title": "Check monitors hourly or once a day",
+					"description": "A monitor can now run every 1, 2, 6 or 12 hours, or once a day. If the interval you want isn't in the list, type it in. Long intervals suit monitors that don't need a check every minute, such as PageSpeed."
+				}
+			},
+			"scene": {
+				"heartbeat": {
+					"monitorName": "Nightly backup",
+					"subtitle": "{{type}} · alert window {{window}}",
+					"downTitle": "{{name}} is down",
+					"pingNotReceived": "Ping not received"
+				},
+				"remote": {
+					"network": "Your network",
+					"server": "Checkmate server",
+					"tunnel": "Outbound tunnel",
+					"noInbound": "No inbound ports open",
+					"laptop": "Your laptop"
+				},
+				"backup": {
+					"encrypted": "Encrypted here before upload. The cloud only stores ciphertext.",
+					"database": "Database",
+					"connect": "Connect"
+				},
+				"interval": {
+					"createMonitor": "Create monitor",
+					"checksInADay": "Checks in a day",
+					"checksPerDay_one": "{{formatted}} check a day",
+					"checksPerDay_other": "{{formatted}} checks a day",
+					"nextCheck": "Next check in {{interval}}"
+				}
+			}
+		},
+		"notifications": {
+			"title": "Notifications",
+			"empty": "You're all caught up",
+			"showRecent": "Show the last week",
+			"emptyRecent": "No incidents in the last week",
+			"incidentUpdates": "Incident updates: {{count}}"
+		}
+	},
+	"pages": {
+		"proxies": {
+			"header": {
+				"title": "Proxies",
+				"description": "Manage your proxy servers for routing HTTP monitoring traffic."
+			},
+			"fallback": {
+				"title": "No proxies yet",
+				"description": "Route HTTP monitor checks through a proxy server. Once you create a proxy, you can select it on individual monitors or set it as the global default in Settings.",
+				"actionButton": "Create a proxy"
+			},
+			"form": {
+				"name": {
+					"title": "Proxy name",
+					"description": "A friendly name to identify this proxy",
+					"optionName": "Proxy name",
+					"placeholder": "My proxy"
+				},
+				"server": {
+					"title": "Proxy server",
+					"description": "Where the proxy server is reachable. Set the protocol Checkmate uses to connect to it, its hostname or IP address, and the port it listens on.",
+					"option": {
+						"protocol": {
+							"label": "Protocol"
+						},
+						"host": {
+							"label": "Hostname / IP address",
+							"placeholder": "proxy.example.com"
+						},
+						"port": {
+							"label": "Port"
+						}
+					}
+				},
+				"auth": {
+					"title": "Authentication",
+					"description": "Optional. Only needed if the proxy server requires basic authentication.",
+					"option": {
+						"username": {
+							"label": "Username",
+							"placeholder": "Proxy username"
+						},
+						"password": {
+							"label": "Password"
+						}
+					}
+				}
+			},
+			"table": {
+				"headers": {
+					"protocol": "Protocol",
+					"host": "Host",
+					"port": "Port"
+				}
+			}
+		},
+		"notFound": {
+			"title": "Oh no!  You dropped your sushi!",
+			"subtitle": "Either the URL doesn’t exist, or you don’t have access to it."
+		},
+		"account": {
+			"tabs": {
+				"profile": "Profile",
+				"password": "Password",
+				"team": "Team"
+			},
+			"form": {
+				"name": {
+					"title": "Name",
+					"description": "Update your personal information"
+				},
+				"photo": {
+					"title": "Profile photo",
+					"description": "Upload a profile picture"
+				},
+				"currentPassword": {
+					"title": "Current password",
+					"description": "Enter your current password to verify your identity",
+					"option": {
+						"label": "Current password",
+						"placeholder": "Enter current password"
+					}
+				},
+				"newPassword": {
+					"title": "New password",
+					"description": "Choose a strong password with at least 8 characters",
+					"option": {
+						"newPassword": {
+							"label": "New password",
+							"placeholder": "Enter new password"
+						},
+						"confirm": {
+							"label": "Confirm password",
+							"placeholder": "Confirm new password"
+						}
+					}
+				},
+				"deleteAccount": {
+					"title": "Delete account",
+					"description": "This action is permanent and cannot be undone"
+				}
+			},
+			"team": {
+				"fallback": {
+					"title": "No team members yet",
+					"description": "Invite teammates by email or add them directly. Once they join, they'll appear here with their role."
+				},
+				"filter": {
+					"placeholder": "Filter by role",
+					"all": "All roles",
+					"admin": "Admin",
+					"member": "Member"
+				},
+				"table": {
+					"headers": {
+						"email": "Email",
+						"role": "Role",
+						"created": "Created at"
+					}
+				},
+				"addMember": {
+					"title": "Register new team member",
+					"description": "Create a new user account. Share credentials securely after creation."
+				},
+				"invite": {
+					"title": "Invite team member",
+					"description": "Send an invitation to join your team",
+					"email": {
+						"label": "Email address",
+						"placeholder": "Enter email address"
+					},
+					"role": {
+						"label": "Role",
+						"placeholder": "Select a role"
+					},
+					"linkLabel": "Invite link"
+				}
+			},
+			"header": {
+				"title": "Account",
+				"description": "Manage your profile, password, team, and workspace preferences."
+			}
+		},
+		"auth": {
+			"brandPanel": {
+				"eyebrow": "Open-source infrastructure monitoring",
+				"tagline": "Watch every move your servers make.",
+				"description": "Real-time uptime, response time and incident tracking - self-hosted and yours to keep."
+			},
+			"common": {
+				"passwordRules": {
+					"length": {
+						"beginning": "Must be at least",
+						"highlighted": "8 characters long"
+					},
+					"lowercase": {
+						"beginning": "Must contain at least",
+						"highlighted": "one lower character"
+					},
+					"match": {
+						"beginning": "Passwords",
+						"highlighted": "must match"
+					},
+					"number": {
+						"beginning": "Must contain at least",
+						"highlighted": "one number"
+					},
+					"special": {
+						"beginning": "Must contain at least",
+						"highlighted": "one special character (!?@#$%^&*()-_=+[]{}|;:'\",./\\~`)"
+					},
+					"uppercase": {
+						"beginning": "Must contain at least",
+						"highlighted": "one upper character"
+					}
+				},
+				"form": {
+					"option": {
+						"email": {
+							"label": "Email",
+							"placeholder": "me@example.com"
+						},
+						"password": {
+							"label": "Password",
+							"placeholder": "********"
+						},
+						"confirmPassword": {
+							"label": "Confirm password"
+						}
+					}
+				}
+			},
+			"login": {
+				"title": "Welcome back to Checkmate!",
+				"subtitle": "Log in to continue",
+				"submit": "Login",
+				"links": {
+					"forgotPassword": {
+						"text": "Forgot password?",
+						"linkText": "Reset password"
+					},
+					"register": {
+						"text": "Don't have an account?",
+						"linkText": "Register here"
+					}
+				}
+			},
+			"register": {
+				"title": "Welcome back to Checkmate!",
+				"subtitle": "Sign up to get started",
+				"form": {
+					"option": {
+						"setupToken": {
+							"label": "Setup token",
+							"placeholder": "The SETUP_TOKEN value set on the server"
+						}
+					}
+				},
+				"setupNotice": "This page is only available during initial setup. Once a super admin is registered, additional users can be invited from team settings.",
+				"submit": "Register"
+			},
+			"forgotPassword": {
+				"title": "Forgot your password?",
+				"subtitle": "No worries, we'll send you reset instructions.",
+				"submit": "Request recovery",
+				"links": {
+					"login": {
+						"text": "Go back to",
+						"linkText": "login"
+					}
+				}
+			},
+			"setNewPassword": {
+				"title": "Reset your password",
+				"subtitle": "Your new password must be different from previously used passwords."
+			}
+		},
+		"checks": {
+			"fallback": {
+				"title": "No checks yet",
+				"description": "Once you create a monitor, every status probe and response time will appear here as a check."
+			},
+			"selects": {
+				"monitor": {
+					"all": "All monitors"
+				},
+				"status": {
+					"all": "All",
+					"down": "Down",
+					"up": "Up",
+					"degraded": "Egress degraded"
+				}
+			},
+			"table": {
+				"empty": "No checks match in this time range",
+				"egressDegraded": "Egress degraded",
+				"headers": {
+					"statusCode": "Status code",
+					"location": "Location"
+				}
+			},
+			"header": {
+				"title": "Checks",
+				"description": "Every probe Checkmate runs against your monitors lands here, with status code and response time."
+			}
+		},
+		"common": {
+			"monitors": {
+				"actions": {
+					"configure": "Configure",
+					"delete": "Delete",
+					"generateToken": "Generate token",
+					"details": "Details",
+					"incidents": "Incidents",
+					"inviteMember": "Invite member",
+					"openSite": "Open site",
+					"pause": "Pause",
+					"resume": "Resume",
+					"addToGroup": "Add to group",
+					"moveToGroup": "Move to group",
+					"removeFromGroup": "Remove from group",
+					"bulkSelected_one": "{{count}} monitor selected",
+					"bulkSelected_other": "{{count}} monitors selected",
+					"selectAll": "Select all monitors",
+					"selectMonitor": "Select {{name}}"
+				},
+				"bulkPause": {
+					"alreadyPaused_one": "The selected monitor is already paused",
+					"alreadyPaused_other": "All selected monitors are already paused",
+					"alreadyRunning_one": "The selected monitor is already running",
+					"alreadyRunning_other": "All selected monitors are already running",
+					"paused_one": "{{count}} monitor paused",
+					"paused_other": "{{count}} monitors paused",
+					"resumed_one": "{{count}} monitor resumed",
+					"resumed_other": "{{count}} monitors resumed",
+					"partialFailure": "{{successCount}} monitors updated, but {{failedCount}} failed to sync with the job queue"
+				},
+				"statBoxes": {
+					"activeFor": "Active for",
+					"checkingEvery": "Checking every {{interval}}",
+					"certificateExpiry": "Certificate expiry",
+					"domainExpiry": "Domain expiry",
+					"lastCheck": "Last check",
+					"lastResponseTime": "Last response time",
+					"serviceIsDown": "Service is down"
+				},
+				"status": {
+					"down": "down",
+					"breached": "alert",
+					"initializing": "initializing",
+					"maintenance": "maintenance",
+					"paused": "paused",
+					"total": "total",
+					"up": "up",
+					"degraded": "egress degraded"
+				},
+				"monitorTypes": {
+					"optionDocker": "Docker",
+					"optionGame": "Game",
+					"optionHttp": "HTTP(S)",
+					"optionPing": "Ping",
+					"optionPort": "Port",
+					"optionPagespeed": "PageSpeed",
+					"optionHardware": "Infrastructure",
+					"optionGrpc": "gRPC",
+					"optionWebSocket": "WebSocket",
+					"optionDns": "DNS",
+					"optionHeartbeat": "Heartbeat"
+				},
+				"groups": {
+					"ungrouped": "Ungrouped",
+					"monitorCount_one": "{{count}} monitor",
+					"monitorCount_other": "{{count}} monitors",
+					"headline": {
+						"allUp": "All up",
+						"down": "{{count}} down",
+						"breached": "{{count}} breached",
+						"checking": "Checking",
+						"maintenance": "In maintenance",
+						"paused": "Paused",
+						"partlyPaused": "Partly paused"
+					},
+					"counts": {
+						"up": "up",
+						"down": "down",
+						"breached": "breached",
+						"paused": "paused",
+						"initializing": "initializing",
+						"maintenance": "in maintenance"
+					}
+				}
+			}
+		},
+		"createMonitor": {
+			"form": {
+				"advanced": {
+					"description": "Optional settings for advanced use cases",
+					"option": {
+						"method": {
+							"label": "Request method",
+							"description": {
+								"GET": "GET fetches the full response including the body.  Advanced matching fully supported",
+								"HEAD": "HEAD fetches only response headers for reducing load on the target. Supports status code matching but not advanced matching as there is no body."
+							}
+						},
+						"advancedMatching": {
+							"label": "Use advanced matching"
+						},
+						"expectedValue": {
+							"label": "Expected value"
+						},
+						"jsonPath": {
+							"description": "This expression will be evaluated against the response JSON data and the result will be used to match against the expected value. See <jmesLink>jmespath.org</jmesLink> for query language documentation.",
+							"label": "JSONPath expression"
+						},
+						"matchMethod": {
+							"label": "Match method",
+							"equal": "Equal",
+							"include": "Include",
+							"regex": "Regex"
+						},
+						"customUpCodes": {
+							"label": "Accepted status codes",
+							"description": "Add any non-2xx codes that should also be considered successful."
+						}
+					},
+					"title": "Advanced settings"
+				},
+				"frequency": {
+					"description": "How often do you want to check the status of this monitor?",
+					"customHint": "Not in the list? Type any number, then pick seconds, minutes, hours or days.",
+					"option": {
+						"frequency": {
+							"label": "Check frequency",
+							"value": {
+								"fifteenMinutes": "15 minutes",
+								"fifteenSeconds": "15 seconds",
+								"fiveMinutes": "5 minutes",
+								"fourMinutes": "4 minutes",
+								"oneMinute": "1 minute",
+								"tenMinutes": "10 minutes",
+								"thirtyMinutes": "30 minutes",
+								"thirtySeconds": "30 seconds",
+								"threeMinutes": "3 minutes",
+								"twoMinutes": "2 minutes"
+							}
+						}
+					},
+					"heartbeat": {
+						"title": "Alert window",
+						"description": "How long to wait for a ping before marking this monitor down?",
+						"label": "Alert if no ping for",
+						"hint": "Pick your job's schedule plus some slack, e.g. 65 minutes for an hourly job."
+					},
+					"title": "Check frequency"
+				},
+				"general": {
+					"url": {
+						"alert": "Future checks will use the new URL. Historical data for this monitor is kept, but it was collected from the old URL."
+					},
+					"option": {
+						"dockerHost": {
+							"label": "Docker host",
+							"placeholder": "unix:///var/run/docker.sock"
+						},
+						"host": {
+							"label": "Host",
+							"placeholder": "192.168.1.100 or example.com"
+						},
+						"name": {
+							"label": "Display name",
+							"placeholder": "e.g. My Website"
+						},
+						"secret": {
+							"label": "Authorization secret",
+							"placeholder": "Enter your secret key"
+						},
+						"url": {
+							"label": "URL",
+							"placeholder": "https://www.google.com"
+						},
+						"proxyMode": {
+							"label": "Proxy",
+							"value": {
+								"inheritDirect": "Default (direct connection)",
+								"inheritGlobal": "Default ({{name}})",
+								"none": "Never use a proxy",
+								"custom": "Custom proxy"
+							},
+							"description": {
+								"inheritDirect": "No global proxy is configured, connect directly. If a global proxy is later configured, this monitor will use it.",
+								"inheritGlobal": "Use the global proxy setting",
+								"none": "Always connects directly even if a global proxy is enabled later.",
+								"custom": "Route this monitor's checks through a specific proxy. Overrides global proxy"
+							}
+						},
+						"proxy": {
+							"label": "Proxy server"
+						},
+						"game": {
+							"label": "Choose game",
+							"placeholder": "Select a game"
+						},
+						"port": {
+							"label": "Port to monitor",
+							"placeholder": "80"
+						},
+						"grpcServiceName": {
+							"label": "Service name",
+							"placeholder": "e.g. my.service.v1 (leave empty for overall health)"
+						},
+						"wsUrl": {
+							"label": "WebSocket URL",
+							"placeholder": "wss://example.com/socket"
+						},
+						"strategy": {
+							"label": "Strategy",
+							"desktop": "Desktop",
+							"mobile": "Mobile"
+						},
+						"captureUrl": {
+							"label": "Capture endpoint",
+							"placeholder": "http://192.168.1.10:5001/api/v1/metrics"
+						},
+						"dnsServer": {
+							"label": "DNS server",
+							"placeholder": "8.8.8.8"
+						},
+						"dnsRecordType": {
+							"label": "DNS record type",
+							"value": {
+								"A": "A",
+								"AAAA": "AAAA",
+								"CNAME": "CNAME",
+								"MX": "MX",
+								"NS": "NS",
+								"TXT": "TXT"
+							}
+						}
+					},
+					"title": "General settings",
+					"description": {
+						"http": "Enter the URL or IP to monitor (e.g., https://example.com/ or 192.168.1.100) and add a clear display name that appears on the dashboard.  Set an optional proxy server to connect through.",
+						"ping": "Enter the IP address or hostname to ping (e.g., 192.168.1.100 or example.com) and add a clear display name that appears on the dashboard.",
+						"port": "Enter the URL or IP of the server, the port number and a clear display name that appears on the dashboard.",
+						"docker": "Enter a Docker socket such as unix:///var/run/docker.sock, a remote daemon such as tcp://host:2376 with TLS client certificates, or a Capture Docker endpoint such as http://<capture-host>:59232/api/v1/metrics/docker. This is different from the hardware endpoint /api/v1/metric. Enter the Capture authorization secret as well (paste only the token, not 'Bearer'). Every container on the host is monitored.",
+						"game": "Enter the IP address or hostname and the port number to ping (e.g., 192.168.1.100 or example.com) and choose game type. Some games require enabling server queries in their config file — check your game server's documentation. See the <gamedigLink>supported games list</gamedigLink> for protocol details.",
+						"pagespeed": "Track page load performance, Core Web Vitals, and optimization scores for your website.",
+						"grpc": "Enter the hostname and port of the gRPC server, optionally specify a service name for the health check, and add a display name.",
+						"websocket": "Enter the WebSocket URL to monitor (e.g., wss://example.com/socket) and add a display name.",
+						"hardware": "Monitor CPU, memory, disk usage, and temperature for your infrastructure. The Capture endpoint URL must include the full path /api/v1/metrics (e.g. http://192.168.1.10:5001/api/v1/metrics). For the authorization secret, paste only the token string — don't include 'Bearer'.",
+						"dns": "Monitor if a specific DNS server is responding.",
+						"heartbeat": "Add a clear display name that appears on the dashboard. The ping URL is shown on the monitor's details page after you save."
+					},
+					"heartbeatAutoCreate": "Jobs can also create heartbeat monitors themselves: add <code>?create=true</code> to the ping URL."
+				},
+				"headers": {
+					"title": "Request headers",
+					"description": "Custom headers sent with every request for this monitor. They are dropped if the request is redirected to a different origin, so use the final URL.",
+					"option": {
+						"name": {
+							"placeholder": "Header name"
+						},
+						"value": {
+							"placeholder": "Header value",
+							"stored": "Stored, leave blank to keep"
+						},
+						"addButton": "Add header",
+						"removeAriaLabel": "Remove header"
+					}
+				},
+				"ignoreTls": {
+					"description": "Configure TLS/SSL certificate validation for HTTPS connections.",
+					"option": {
+						"tls": {
+							"label": "Ignore TLS/SSL errors"
+						}
+					},
+					"title": "TLS/SSL settings"
+				},
+				"incidents": {
+					"description": "A sliding window is used to determine when a monitor goes down. The status of a monitor will only change when the percentage of checks in the sliding window meet the specified value.",
+					"option": {
+						"checks": {
+							"label": "Number of checks in sliding window"
+						},
+						"percentage": {
+							"label": "What percentage of checks in the sliding window fail/succeed before monitor status changes?"
+						}
+					},
+					"title": "Incidents"
+				},
+				"notifications": {
+					"description": "Select the notification channels you want to use",
+					"title": "Notifications"
+				},
+				"tags": {
+					"description": "Select the tags you want to apply to this monitor",
+					"title": "Tags"
+				},
+				"type": {
+					"description": "Select the type of check to perform",
+					"optionDockerDescription": "Monitor a Docker host and every container running on it.",
+					"optionGameDescription": "Monitor if a specific game server is online.",
+					"optionGrpcDescription": "Monitor gRPC services using the standard Health Checking Protocol.",
+					"optionWebSocketDescription": "Monitor WebSocket endpoints for connection health and response time.",
+					"optionHttpDescription": "Use HTTP(S) to monitor your website or API endpoint.",
+					"optionPingDescription": "Use ICMP Ping to monitor if a server is online.",
+					"optionPortDescription": "Monitor if a specific port on a server is open.",
+					"optionDnsDescription": "Monitor if a specific DNS server is responding.",
+					"optionHeartbeatDescription": "Get alerted when a cron job or scheduled task stops checking in.",
+					"title": "Type"
+				},
+				"thresholds": {
+					"title": "Alert thresholds",
+					"description": "Define the thresholds at which alerts should be triggered for this hardware monitor.",
+					"option": {
+						"cpuThreshold": {
+							"label": "CPU alert threshold (%)"
+						},
+						"memoryThreshold": {
+							"label": "Memory alert threshold (%)"
+						},
+						"diskThreshold": {
+							"label": "Disk alert threshold (%)"
+						},
+						"tempThreshold": {
+							"label": "Temperature alert threshold (°C)"
+						}
+					}
+				},
+				"geoChecks": {
+					"title": "Geo-distributed checks",
+					"description": "Run checks from multiple geographic locations to monitor global availability and performance.",
+					"option": {
+						"enabled": {
+							"label": "Enable geo-distributed checks"
+						},
+						"locations": {
+							"label": "Locations",
+							"placeholder": "Select locations",
+							"options": {
+								"EU": "Europe",
+								"NA": "North America",
+								"AS": "Asia",
+								"SA": "South America",
+								"AF": "Africa",
+								"OC": "Oceania"
+							}
+						},
+						"interval": {
+							"label": "Check interval",
+							"value": {
+								"fiveMinutes": "5 minutes",
+								"tenMinutes": "10 minutes",
+								"fifteenMinutes": "15 minutes",
+								"thirtyMinutes": "30 minutes"
+							}
+						}
+					}
+				},
+				"dockerLogs": {
+					"title": "Container logs",
+					"description": "Collect the most recent log lines from every container on this host on each check. Logs are kept for 7 days. Leave this off for hosts with chatty containers to save database space.",
+					"option": {
+						"enabled": {
+							"label": "Collect container logs"
+						}
+					}
+				},
+				"dockerAlerts": {
+					"title": "Container alerts",
+					"description": "Mark this host as breached while any container on it is stopped or failing its health check, and notify on the change. Containers that exit with code 0 do not count as stopped. Capture does not report exit codes, so on Capture hosts every stopped container counts.",
+					"option": {
+						"onStopped": {
+							"label": "Alert when a container is stopped"
+						},
+						"onUnhealthy": {
+							"label": "Alert when a container is unhealthy"
+						}
+					}
+				},
+				"stats": {
+					"title": "Monitor history",
+					"description": "Clear all monitoring history and statistics for your team. This action is irreversible.",
+					"buttonText": "Clear all stats",
+					"dialog": {
+						"title": "Clear all monitoring history?",
+						"description": "This will permanently delete all monitoring history, statistics, and check data for your team. This action cannot be undone.",
+						"confirm": "Yes, clear all stats"
+					}
+				},
+				"dockerTls": {
+					"title": "TLS credentials",
+					"description": "Connect to a remote Docker daemon over mutual TLS. Paste the PEM files you would pass to docker --tlsverify. The client key is encrypted before it is stored and is never shown again.",
+					"option": {
+						"ca": {
+							"label": "CA certificate",
+							"placeholder": "-----BEGIN CERTIFICATE-----"
+						},
+						"cert": {
+							"label": "Client certificate",
+							"placeholder": "-----BEGIN CERTIFICATE-----"
+						},
+						"key": {
+							"label": "Client key",
+							"placeholder": "-----BEGIN PRIVATE KEY-----"
+						},
+						"ignoreTls": {
+							"label": "Ignore TLS/SSL errors",
+							"description": "Skips verifying the daemon's certificate, so the CA certificate becomes optional. The client certificate and key are still required because the daemon verifies them."
+						},
+						"useTls": {
+							"label": "Use TLS",
+							"plainWarning": "Without TLS, Checkmate connects over plain TCP (default port 2375). The connection is unencrypted and unauthenticated, so only use it on a trusted network."
+						}
+					}
+				},
+				"heartbeatSlug": {
+					"label": "Slug",
+					"hint": "Identifies this monitor in the ping URL. Lowercase letters, numbers and hyphens.",
+					"editAlert": "Changing the slug changes the ping URL. Jobs using the current URL stop working."
+				},
+				"group": {
+					"title": "Group",
+					"description": "Put this monitor in a group to show it in its own section of the monitor list. Groups are created in Settings. Leave empty for no group.",
+					"option": {
+						"name": {
+							"label": "Group",
+							"placeholder": "Choose a group"
+						}
+					}
+				}
+			}
+		},
+		"editUser": {
+			"form": {
+				"roles": {
+					"title": "Roles",
+					"description": "Assign roles to the user. Multiple roles can be selected."
+				}
+			},
+			"dialog": {
+				"removeUser": {
+					"title": "Remove user",
+					"content": "Are you sure you want to remove {{name}} from your team? This action cannot be undone."
+				}
+			}
+		},
+		"incidents": {
+			"fallback": {
+				"title": "No incidents — all systems healthy",
+				"description": "When a monitor goes down or recovers, the incident will appear here with timing, monitor details, and resolution history."
+			},
+			"dialog": {
+				"resolveIncident": {
+					"title": "Resolve incident",
+					"option": {
+						"comment": {
+							"label": "Comment (optional)",
+							"placeholder": "Add a comment about the resolution..."
+						}
+					}
+				},
+				"details": {
+					"analysis": "Incident analysis",
+					"comment": "Comment:",
+					"detailsLabel": "Details",
+					"downtime": "Downtime:",
+					"message": "Message:",
+					"monitor": "Monitor:",
+					"overview": "Overview",
+					"resolutionDetails": "Resolution details",
+					"resolutionType": "Type:",
+					"resolutionTypes": {
+						"automatic": "Automatic",
+						"manual": "Manual"
+					},
+					"resolve": "Resolve incident",
+					"resolvedAt": "Resolved at:",
+					"resolvedBy": "Resolved by:",
+					"startedAt": "Started at:",
+					"status": "Status:",
+					"statusCode": "Status code:",
+					"timeline": "Timeline",
+					"title": "Incident details",
+					"url": "URL:"
+				}
+			},
+			"filters": {
+				"allMonitors": "All monitors",
+				"monitor": "Monitor",
+				"resolutionType": "Resolution type",
+				"resolutionTypes": {
+					"manual": "Manual",
+					"automatic": "Automatic",
+					"all": "All"
+				}
+			},
+			"summaryCard": {
+				"activeIncidents": {
+					"title": "Active incidents",
+					"active_zero": "No active incidents",
+					"active_one": "{{count}} active incident",
+					"active_other": "{{count}} active incidents"
+				},
+				"incidentStats": {
+					"avgResolutionTime": "Avg resolution time",
+					"mostAffectedMonitor": "Most affected monitor",
+					"title": "Incident statistics",
+					"totalIncidents": "Total incidents"
+				},
+				"latestIncidents": {
+					"title": "Latest incidents"
+				}
+			},
+			"table": {
+				"actions": {
+					"details": "Details",
+					"goToMonitor": "Go to monitor",
+					"resolveManually": "Resolve manually"
+				},
+				"activeIncidents": "Active incidents",
+				"headers": {
+					"endTime": "End time",
+					"resolutionType": "Resolution type",
+					"startTime": "Start time",
+					"statusCode": "Status code"
+				},
+				"resolvedIncidents": "Resolved incidents",
+				"status": {
+					"active": "Active",
+					"resolved": "Resolved"
+				}
+			},
+			"header": {
+				"title": "Incidents",
+				"description": "When monitors go down or recover, incidents appear here with timing, monitor details and resolution history."
+			}
+		},
+		"docker": {
+			"header": {
+				"title": "Docker monitors",
+				"description": "Monitor your Docker hosts and every container running on them."
+			},
+			"fallback": {
+				"title": "No Docker monitors yet",
+				"description": "Add a Docker host to monitor its containers.",
+				"actionButton": "Create a monitor"
+			},
+			"table": {
+				"headers": {
+					"host": "Host",
+					"containers": "Containers"
+				},
+				"containersRunning": "{{running}} of {{total}} running"
+			},
+			"container": {
+				"header": {
+					"title": "Container details",
+					"description": "State, resource usage, and logs for this container."
+				},
+				"tabs": {
+					"overview": "Overview",
+					"logs": "Logs"
+				},
+				"logs": {
+					"recentLines": "{{count}} recent lines",
+					"loading": "Loading...",
+					"updatedSecondsAgo": "Updated {{count}}s ago",
+					"updatedMinutesAgo": "Updated {{count}}m ago",
+					"skipped": "Some log entries were skipped",
+					"loadOlder": "Load older logs",
+					"loadingOlder": "Loading...",
+					"noOlder": "Beginning of retained logs",
+					"loadError": "Could not load logs",
+					"loadOlderError": "Could not load older logs",
+					"empty": {
+						"title": "No logs collected yet",
+						"description": "Lines will appear here after the next check. Only output written since collection was turned on is stored."
+					},
+					"disabled": {
+						"title": "Log collection is off for this host",
+						"description": "Turn on container logs in the monitor settings to start collecting.",
+						"action": "Configure monitor"
+					},
+					"forbidden": {
+						"title": "You don't have access to container logs",
+						"description": "Only administrators can view logs. Ask an administrator for access if you need to see them."
+					}
+				}
+			},
+			"host": {
+				"statBoxes": {
+					"containers": "Containers",
+					"running": "Running",
+					"stopped": "Stopped",
+					"unhealthy": "Unhealthy"
+				},
+				"table": {
+					"headers": {
+						"container": "Containers",
+						"cpu": "CPU",
+						"memory": "Memory"
+					}
+				}
+			}
+		},
+		"infrastructure": {
+			"charts": {
+				"labels": {
+					"disk": "Disk usage",
+					"loopbackOnlyNotice": "Capture is only seeing container network interfaces, and none of them are carrying real traffic. This is normal when Capture runs inside a container that can only observe its own network namespace — interfaces with host-like names (eth0, ens3) are the container's virtual interfaces, not the host's. Run Capture directly on the host to see real network activity.",
+					"temp": "CPU temperature",
+					"sensor": "Sensor {{number}}",
+					"available": "Available"
+				}
+			},
+			"disks": {
+				"inodeUsage": "Inode usage",
+				"space": "Space",
+				"inodes": "Inodes",
+				"throughput": "Read and write rate",
+				"queueDepth": "I/O queue depth",
+				"read": "Read",
+				"write": "Write"
+			},
+			"network": {
+				"throughput": "Throughput",
+				"packets": "Packets per second",
+				"errors": "Errors and drops",
+				"sent": "Sent",
+				"received": "Received",
+				"errIn": "Errors in",
+				"errOut": "Errors out",
+				"dropIn": "Drops in",
+				"dropOut": "Drops out",
+				"fifoIn": "FIFO errors in",
+				"fifoOut": "FIFO errors out"
+			},
+			"raid": {
+				"state": "State",
+				"level": "Level",
+				"disks": "Disks",
+				"degradedDisks": "Degraded disks",
+				"syncAction": "Sync action",
+				"syncProgress": "Sync progress",
+				"member": "Member",
+				"time": "Time"
+			},
+			"agentErrors": {
+				"title": "Values the agent could not read"
+			},
+			"gauges": {
+				"cpu": {
+					"lowerLabel": "Max frequency",
+					"title": "CPU usage",
+					"upperLabel": "Current frequency"
+				},
+				"disk": {
+					"lowerLabel": "Free",
+					"upperLabel": "Used"
+				},
+				"memory": {
+					"title": "Memory usage",
+					"upperLabel": "Used"
+				}
+			},
+			"statBoxes": {
+				"cpuFrequency": "CPU frequency",
+				"cpuLogical": "CPU (Logical)",
+				"cpuPhysical": "CPU (Physical)",
+				"memory": "Memory",
+				"os": "OS",
+				"host": "Host",
+				"kernel": "Kernel",
+				"agent": "Agent",
+				"maxFrequency": "Max frequency"
+			},
+			"table": {
+				"headers": {
+					"cpu": "CPU",
+					"disk": "Disk",
+					"memory": "Memory"
+				}
+			},
+			"tabs": {
+				"labels": {
+					"network": "Network",
+					"overview": "Overview",
+					"disks": "Disks",
+					"raid": "RAID"
+				}
+			},
+			"fallback": {
+				"actionButton": "Create a monitor",
+				"description": "Track server performance, identify bottlenecks, and ensure reliability with real-time infrastructure monitoring.",
+				"title": "No infrastructure monitors yet"
+			},
+			"header": {
+				"title": "Infrastructure monitors",
+				"description": "Track server performance, identify bottlenecks, and ensure reliability with real-time infrastructure monitoring."
+			}
+		},
+		"apiKeys": {
+			"fallback": {
+				"title": "No API keys yet",
+				"description": "Create an API key to let another tool, such as Home Assistant, read from or manage this Checkmate.",
+				"actionButton": "Create an API key"
+			},
+			"table": {
+				"headers": {
+					"access": "Access",
+					"created": "Created",
+					"lastUsed": "Last used",
+					"expires": "Expires"
+				},
+				"never": "Never"
+			},
+			"access": {
+				"read": {
+					"label": "Read-only",
+					"description": "Can view, and change nothing."
+				},
+				"readWrite": {
+					"label": "Read and write",
+					"description": "Can also create, change and delete."
+				}
+			},
+			"role": {
+				"user": {
+					"description": "Sees what any team member sees: monitors, checks, incidents, maintenance windows, notification channels, status pages and tags."
+				},
+				"admin": {
+					"description": "Also sees what only admins see: server diagnostics, Docker container logs and the monitor export, which contains monitor secrets. Needed to change anything."
+				}
+			},
+			"form": {
+				"name": {
+					"title": "Name",
+					"description": "A name to recognise this key by, such as the tool that uses it.",
+					"optionName": "Name",
+					"placeholder": "Home Assistant"
+				},
+				"access": {
+					"title": "Scope",
+					"description": "Whether this key may only read, or also change things."
+				},
+				"role": {
+					"title": "Role",
+					"description": "Whose view this key has."
+				}
+			},
+			"created": {
+				"title": "Your new API key",
+				"description": "Use this key as the bearer token in requests to the Checkmate API.",
+				"keyLabel": "API key",
+				"copyNow": "Copy this key now. It is shown once and cannot be read again.",
+				"done": "Done"
+			},
+			"mcp": {
+				"title": "Connect an AI agent",
+				"descriptionWithKey": "You can connect an AI agent via our MCP server. Copy the setup for your agent; it already includes this key.",
+				"descriptionWithoutKey": "You can connect an AI agent via our MCP server. Copy the setup for your agent. If you did not save your API key, create a new one.",
+				"urlLabel": "MCP server URL",
+				"claudeCodeLabel": "Claude Code: run this command",
+				"codexLabel": "Codex: add this to ~/.codex/config.toml",
+				"enable": {
+					"title": "MCP server",
+					"description": "Let AI agents such as Claude read and manage your monitors. Each agent connects with an API key."
+				}
+			},
+			"delete": {
+				"description": "Anything using this key will stop working straight away. This cannot be undone."
+			}
+		},
+		"tags": {
+			"header": {
+				"title": "Tags",
+				"description": "Organize your monitors with tags"
+			},
+			"fallback": {
+				"title": "No tags yet",
+				"description": "Organize your monitors with tags. Once you create a tag and assign it to a monitor, you'll be able to filter by that tag across the app and see tag details here.",
+				"actionButton": "Create a tag"
+			},
+			"table": {
+				"headers": {
+					"color": "Color",
+					"appearance": "Appearance"
+				}
+			},
+			"form": {
+				"name": {
+					"title": "Tag name",
+					"description": "Choose a name for your tag",
+					"optionName": "Tag name",
+					"placeholder": "e.g. Group 1"
+				},
+				"color": {
+					"title": "Tag color",
+					"description": "Choose a color for your tag",
+					"optionName": "Tag color",
+					"placeholder": "e.g. #13715B"
+				}
+			}
+		},
+		"groups": {
+			"fallback": {
+				"title": "No groups yet",
+				"description": "Groups show related monitors together on the monitor lists, each group as its own card. Create a group here, then choose it on a monitor.",
+				"actionButton": "Create a group"
+			},
+			"actions": {
+				"rename": "Rename"
+			},
+			"form": {
+				"name": {
+					"title": "Group name",
+					"description": "Choose a name for your group. A monitor can be in one group.",
+					"optionName": "Group name",
+					"placeholder": "e.g. Websites"
+				}
+			},
+			"delete": {
+				"title": "Delete the group {{name}}?",
+				"description": "Its monitors are kept and are no longer in a group. This cannot be undone."
+			}
+		},
+		"logs": {
+			"fallback": {
+				"title": "No logs yet",
+				"description": "Server activity, warnings, and errors will appear here as Checkmate runs."
+			},
+			"queueFallback": {
+				"title": "No jobs in the queue",
+				"description": "Monitor checks that are scheduled or running will appear here. An empty queue means everything is up to date."
+			},
+			"tabs": {
+				"diagnostics": "Diagnostics",
+				"logs": "Logs",
+				"queue": "Job queue"
+			},
+			"logLevelSelect": {
+				"label": "Log level"
+			},
+			"workers": "Workers",
+			"workersExplainers": "Shows worker processes.  Worker IDs are truncated, hover for full ID",
+			"jobQueue": "Job queue",
+			"jobQueueExplainer": "<highlight>Highlighted rows</highlight> are jobs currently being processed by a worker.",
+			"failedJobs": "Failed jobs",
+			"failedJobsExplainer": "Recent failures by monitor — last failure time, fail count, and the reason.",
+			"noLogs": "No logs found",
+			"metrics": {
+				"jobs": "Jobs",
+				"activeJobs": "Active jobs",
+				"failingJobs": "Failing jobs",
+				"totalRuns": "Total runs",
+				"totalFailures": "Total failures"
+			},
+			"diagnostics": {
+				"sections": {
+					"runtimeStats": {
+						"title": "Runtime stats",
+						"description": "Snapshot of the Node.js process and host machine. Updates every 5 seconds."
+					},
+					"memoryCpu": {
+						"title": "Memory & CPU",
+						"description": "How the process is using its allocated memory and host CPU."
+					},
+					"mongoDBStats": {
+						"title": "MongoDB stats",
+						"description": "Snapshot of MongoDB metrics"
+					},
+					"mongoDBCollectionStats": {
+						"title": "MongoDB collection stats",
+						"description": "Stats for MongoDB collections"
+					}
+				},
+				"stats": {
+					"eventLoopDelay": "Event loop delay",
+					"uptime": "Uptime",
+					"usedHeapSize": "Used heap size",
+					"totalHeapSize": "Total heap size",
+					"osMemoryLimit": "OS memory limit"
+				},
+				"mongoDBStats": {
+					"readyState": "Ready state",
+					"readsPerSecond": "Reads/s",
+					"insertsPerSecond": "Inserts/s",
+					"updatesPerSecond": "Updates/s",
+					"deletesPerSecond": "Deletes/s",
+					"writesPerSecond": "Total writes/s",
+					"host": "Host",
+					"port": "Port",
+					"dbName": "Database name",
+					"storageSize": "Storage size"
+				},
+				"mongoDBCollectionStats": {
+					"documents": "Documents: {{count}}",
+					"bucketCount": "Bucket count: {{count}}",
+					"storageSize": "Storage size: {{size}}",
+					"indexSize": "Index size: {{size}}",
+					"totalSize": "Total size: {{size}}",
+					"dbUsageTooltip": "{{percentage}}% of DB storage"
+				},
+				"gauges": {
+					"heapAllocation": "Heap allocation",
+					"heapUsage": "Heap usage",
+					"heapUtilization": "Heap utilization",
+					"instantCpuUsage": "CPU usage",
+					"availableMemoryPercentage": "% of available memory",
+					"allocatedPercentage": "% allocated",
+					"usedSPercentage": "% of one CPU core",
+					"total": "Total",
+					"used": "Used"
+				}
+			},
+			"table": {
+				"headers": {
+					"host": "Host",
+					"processId": "Process ID",
+					"workerId": "Worker ID",
+					"workerMode": "Worker mode",
+					"lastSeenAt": "Last seen at",
+					"state": "State",
+					"timestamp": "Timestamp",
+					"level": "Level",
+					"service": "Service",
+					"monitorId": "Monitor ID",
+					"runCount": "Run count",
+					"failCount": "Count",
+					"nextScheduledAt": "Next run at",
+					"lockedBy": "Locked by",
+					"lastFinishedAt": "Last finished at",
+					"lastFailedAt": "Last failed",
+					"failReason": "Fail reason"
+				}
+			},
+			"header": {
+				"title": "Logs & queue",
+				"description": "Inspect server logs, the monitor job queue, and runtime diagnostics in one place."
+			},
+			"details": {
+				"fields": "Fields",
+				"stack": "Stack"
+			}
+		},
+		"maintenanceWindow": {
+			"fallback": {
+				"actionButton": "Create a maintenance window",
+				"description": "Schedule planned downtime so alerts are suppressed and your team and users know what to expect.",
+				"title": "No maintenance windows scheduled"
+			},
+			"table": {
+				"headers": {
+					"nextWindow": "Next window",
+					"repeat": "Repeat"
+				}
+			},
+			"form": {
+				"general": {
+					"title": "General settings",
+					"description": "Set a name and repeat option for your maintenance window.",
+					"option": {
+						"name": {
+							"label": "Name",
+							"placeholder": "e.g. Weekly Maintenance"
+						},
+						"repeat": {
+							"label": "Repeat"
+						}
+					}
+				},
+				"startDate": {
+					"title": "Start date",
+					"description": "Select the start date for your maintenance window.",
+					"option": {
+						"startDate": {
+							"label": "Start date"
+						}
+					}
+				},
+				"startTime": {
+					"title": "Start time",
+					"description": "Set the start time and duration for your maintenance window. All values are in your local time zone.",
+					"option": {
+						"duration": {
+							"label": "Duration"
+						},
+						"startTime": {
+							"label": "Start time"
+						}
+					},
+					"monitors": {
+						"title": "Monitors",
+						"description": "Monitors that the maintenance window should apply to",
+						"option": {
+							"addMonitors": {
+								"label": "Add monitors"
+							}
+						}
+					}
+				}
+			},
+			"header": {
+				"title": "Maintenance windows",
+				"description": "Schedule planned downtime so alerts are suppressed and your team and users know what to expect."
+			}
+		},
+		"notifications": {
+			"fallback": {
+				"actionButton": "Create a channel",
+				"description": "Connect Slack, Discord, email, webhooks and more so the right people hear about incidents the moment they happen.",
+				"title": "No notification channels yet"
+			},
+			"form": {
+				"accessToken": {
+					"optionAccessToken": "Access token",
+					"placeholder": "syt_YWxleF9ob2xsaWRheQ_VmtScmV0U2VjcmV0S2V5_abc123"
+				},
+				"address": {
+					"description": "The address where notifications will be sent.",
+					"optionAddress": "Address",
+					"placeholderEmail": "example@example.com",
+					"placeholderWebhook": "https://your-server.com/webhook",
+					"title": "Address"
+				},
+				"homeServer": {
+					"optionHomeServer": "Home server",
+					"placeholder": "example.com"
+				},
+				"matrix": {
+					"description": "Configure your Matrix homeserver connection for notifications.",
+					"title": "Matrix configuration"
+				},
+				"notificationName": {
+					"description": "A descriptive name for the notification channel",
+					"optionName": "Channel name",
+					"placeholder": "e.g. Production Alerts",
+					"title": "Channel name"
+				},
+				"pagerDuty": {
+					"description": "Your PagerDuty integration key for receiving alerts.",
+					"optionIntegrationKey": "Integration key",
+					"placeholder": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6",
+					"title": "Integration key"
+				},
+				"roomId": {
+					"optionRoomId": "Room ID",
+					"placeholder": "!abcdefg:matrix.org"
+				},
+				"type": {
+					"description": "Select the type of notification channel to create.",
+					"optionType": "Type",
+					"title": "Channel type",
+					"value": {
+						"email": "Email",
+						"slack": "Slack",
+						"discord": "Discord",
+						"webhook": "Webhook",
+						"rocket_chat": "Rocket.Chat",
+						"mattermost": "Mattermost",
+						"pager_duty": "PagerDuty",
+						"matrix": "Matrix",
+						"teams": "Teams",
+						"telegram": "Telegram",
+						"pushover": "Pushover",
+						"signalgrid": "Signalgrid",
+						"twilio": "Twilio",
+						"ntfy": "ntfy"
+					}
+				},
+				"telegram": {
+					"title": "Telegram configuration",
+					"description": "Configure your Telegram bot to send notifications.",
+					"optionBotToken": "Bot token",
+					"placeholderBotToken": "123456789:ABCdefGhIJKlmNoPQRsTUVwxyZ",
+					"optionChatId": "Chat ID",
+					"placeholderChatId": "-1001234567890",
+					"optionThreadId": "Topic ID (optional)",
+					"placeholderThreadId": "42"
+				},
+				"pushover": {
+					"title": "Pushover configuration",
+					"description": "Configure Pushover to receive push notifications on your devices.",
+					"optionAppToken": "Application API token",
+					"placeholderAppToken": "azGDORePK8gMaC0QOYAMyEEuzJnyUi",
+					"optionUserKey": "User key",
+					"placeholderUserKey": "uQiRzpo4DXghDmr9QzzfQu27cmVRsG"
+				},
+				"signalgrid": {
+					"title": "Signalgrid configuration",
+					"description": "Configure Signalgrid to receive push notifications on your devices.",
+					"optionClientKey": "Client key",
+					"placeholderClientKey": "Your Signalgrid client key",
+					"optionChannel": "Channel",
+					"placeholderChannel": "Your Signalgrid channel"
+				},
+				"twilio": {
+					"title": "Twilio SMS configuration",
+					"description": "Configure Twilio to send SMS notifications to a phone number.",
+					"optionAccountSid": "Account SID",
+					"placeholderAccountSid": "ACxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+					"optionAuthToken": "Auth token",
+					"placeholderAuthToken": "your_auth_token",
+					"optionFromNumber": "From number (Twilio)",
+					"placeholderFromNumber": "+15551234567",
+					"optionToNumber": "To number (recipient)",
+					"placeholderToNumber": "+15559876543"
+				},
+				"ntfy": {
+					"title": "ntfy configuration",
+					"description": "Configure an ntfy server and topic for push notifications.",
+					"optionServerUrl": "Server URL",
+					"placeholderServerUrl": "https://ntfy.sh",
+					"optionTopic": "Topic",
+					"placeholderTopic": "checkmate-alerts"
+				}
+			},
+			"table": {
+				"headers": {
+					"destination": "Destination"
+				}
+			},
+			"header": {
+				"title": "Notifications",
+				"description": "Connect Slack, Discord, email, webhooks and more so the right people hear about incidents the moment they happen."
+			}
+		},
+		"pageSpeed": {
+			"strategy": {
+				"desktop": "Desktop",
+				"mobile": "Mobile"
+			},
+			"charts": {
+				"common": {
+					"cls": "Cumulative Layout Shift (CLS)",
+					"fcp": "First Contentful Paint (FCP)",
+					"lcp": "Largest Contentful Paint (LCP)",
+					"si": "Speed Index (SI)",
+					"tbt": "Total Blocking Time (TBT)"
+				},
+				"legend": {
+					"title": "PageSpeed report",
+					"weight": "Weight"
+				},
+				"pie": {
+					"title": "Performance report"
+				}
+			},
+			"table": {
+				"headers": {
+					"pageSpeedScore": "PageSpeed score"
+				}
+			},
+			"fallback": {
+				"actionButton": "Create a monitor",
+				"description": "Track Core Web Vitals and Lighthouse scores over time so you can spot regressions before users do.",
+				"title": "No PageSpeed monitors yet"
+			},
+			"header": {
+				"title": "PageSpeed monitors",
+				"description": "Track Core Web Vitals and Lighthouse scores over time so you can spot regressions before users do."
+			}
+		},
+		"settings": {
+			"tabs": {
+				"general": "General",
+				"monitoring": "Monitoring",
+				"email": "Email",
+				"integrations": "Integrations",
+				"tags": "Tags",
+				"groups": "Groups",
+				"proxies": "Proxies",
+				"apiKeys": "API keys",
+				"data": "Data",
+				"connect": "Checkmate Connect"
+			},
+			"form": {
+				"timezone": {
+					"title": "Date and time",
+					"description": "Choose the timezone and clock format used to display dates and times throughout the application.",
+					"option": {
+						"timezone": {
+							"label": "Display timezone",
+							"browserDefault": "Browser default ({{timezone}})"
+						},
+						"timeFormat": {
+							"label": "Time format",
+							"24h": "24-hour",
+							"12h": "12-hour"
+						}
+					}
+				},
+				"ui": {
+					"title": "Appearance",
+					"description": "Switch between light and dark mode, change language, or customize chart display type.",
+					"option": {
+						"theme": {
+							"label": "Theme mode",
+							"light": "Light",
+							"dark": "Dark"
+						},
+						"language": {
+							"label": "Language"
+						},
+						"chartType": {
+							"label": "Chart type",
+							"histogram": "Histogram",
+							"heatmap": "Heatmap"
+						}
+					}
+				},
+				"globalProxy": {
+					"title": "Global proxy",
+					"description": "Route monitoring checks through a proxy by default. Applies to all HTTP monitors whose proxy setting is \"Default\"; monitors set to \"Never use a proxy\" or a custom proxy are unaffected.",
+					"option": {
+						"enabled": {
+							"label": "Use global proxy"
+						},
+						"proxy": {
+							"label": "Choose a global proxy"
+						},
+						"empty": {
+							"text": "No proxies configured yet.",
+							"link": "Create one first"
+						}
+					}
+				},
+				"pagespeed": {
+					"title": "Google PageSpeed API key",
+					"description": "Enter your Google PageSpeed API key to enable Google PageSpeed monitoring.",
+					"option": {
+						"apiKey": {
+							"label": "PageSpeed API key",
+							"placeholder": "Enter your Google PageSpeed API key"
+						}
+					}
+				},
+				"url": {
+					"title": "Monitor IP/URL on status page",
+					"description": "Display the IP address or URL of monitor on the public Status page. If it's disabled, only the monitor name will be shown to protect sensitive information.",
+					"option": {
+						"showURL": {
+							"label": "Display IP/URL on status page"
+						}
+					}
+				},
+				"stats": {
+					"title": "Monitor history",
+					"description": "Clear all monitoring history and statistics for your team. This action is irreversible.",
+					"option": {
+						"clear": {
+							"label": "Clear all stats. This is irreversible."
+						}
+					},
+					"dialog": {
+						"title": "Clear all monitoring history?",
+						"description": "This cannot be undone"
+					}
+				},
+				"retention": {
+					"title": "Data retention",
+					"description": "Check retention is how long individual checks are kept, for recent charts, the checks list and status pages. Long-term history is how long daily averages are kept, for the week, month, year and all-time charts.",
+					"option": {
+						"days": {
+							"label": "Check retention (days)",
+							"unlimited": "Unlimited"
+						},
+						"summaryDays": {
+							"label": "Long-term history (days)",
+							"validation": {
+								"belowChecks": "Long-term history cannot be shorter than check retention"
+							}
+						}
+					}
+				},
+				"thresholds": {
+					"title": "Global thresholds",
+					"description": "Set global CPU, Memory, Disk, and Temperature thresholds for infrastructure monitoring. These apply to all hardware monitors unless overridden.",
+					"option": {
+						"cpu": {
+							"label": "CPU threshold (%)",
+							"placeholder": "1 - 100"
+						},
+						"memory": {
+							"label": "Memory threshold (%)",
+							"placeholder": "1 - 100"
+						},
+						"disk": {
+							"label": "Disk threshold (%)",
+							"placeholder": "1 - 100"
+						},
+						"temperature": {
+							"label": "Temperature threshold (°C)",
+							"placeholder": "1 - 150"
+						}
+					}
+				},
+				"email": {
+					"title": "Email settings",
+					"description": "Configure the email settings for your system. This is used to send notifications and alerts.",
+					"descriptionTransport": "This builds an SMTP transport for NodeMailer",
+					"descriptionTransportLink": "See specifications here",
+					"option": {
+						"host": {
+							"label": "Email host - hostname or IP address to connect to",
+							"placeholder": "smtp.gmail.com"
+						},
+						"port": {
+							"label": "Email port - Port to connect to",
+							"placeholder": "587"
+						},
+						"address": {
+							"label": "Email address - used for authentication",
+							"placeholder": "you@example.com"
+						},
+						"displayName": {
+							"label": "Sender name (optional) - Friendly name shown in the From field",
+							"placeholder": "Checkmate notifications"
+						},
+						"user": {
+							"label": "Email user - Username for authentication, overrides email address if specified",
+							"placeholder": "Leave empty if not required"
+						},
+						"password": {
+							"label": "Email password - password for authentication",
+							"placeholder": "Enter your password"
+						},
+						"tlsServername": {
+							"label": "TLS Servername - Optional Hostname for TLS Validation when host is an IP",
+							"placeholder": "example.com"
+						},
+						"connectionHost": {
+							"label": "Email connection host - Hostname to use in the HELO/EHLO greeting",
+							"placeholder": "localhost"
+						},
+						"secure": {
+							"label": "Use SSL (recommended): Encrypt the connection using SSL/TLS"
+						},
+						"pool": {
+							"label": "Enable connection pooling: Reuse existing connections to improve performance"
+						},
+						"ignoreTLS": {
+							"label": "Disable STARTTLS: Don't use TLS even if the server supports it"
+						},
+						"requireTLS": {
+							"label": "Force STARTTLS: Require TLS upgrade, fail if not supported"
+						},
+						"rejectUnauthorized": {
+							"label": "Reject invalid certificates: Reject connections with self-signed or untrusted certificates"
+						}
+					}
+				},
+				"egress": {
+					"title": "Egress self-check",
+					"description": "Periodically probe a set of reliability targets from this instance. While none of them can be reached, outbound connectivity is treated as down and monitor failures are not recorded as incidents.",
+					"option": {
+						"enabled": {
+							"label": "Enable egress self-check"
+						},
+						"targets": {
+							"label": "Reliability targets",
+							"placeholder": "https://example.com\ndns.google:53\n1.1.1.1",
+							"helper": "One per line, up to {{max}}. Leave empty to use the defaults (https://www.google.com/generate_204, https://www.cloudflare.com/cdn-cgi/trace). A bare host or IP is pinged (ICMP), host:port opens a TCP connection, and an http:// or https:// URL is requested over HTTP.",
+							"validation": {
+								"max": "Maximum {{max}} targets",
+								"length": "Each target must be {{max}} characters or fewer",
+								"invalid": "\"{{target}}\" is not a hostname or IP address, host:port, or http(s) URL"
+							}
+						}
+					}
+				},
+				"demoMonitors": {
+					"title": "Demo monitors",
+					"description": "Add sample monitors for demonstration purposes."
+				},
+				"removeMonitors": {
+					"title": "System reset",
+					"description": "Remove all monitors from your system.",
+					"dialog": {
+						"title": "Remove all monitors?",
+						"description": "This cannot be undone.",
+						"paragraph": "All check history, incidents, scheduled maintenance windows, and any status pages that referenced these monitors will be removed too. Export your monitors first to keep a backup of their data."
+					}
+				},
+				"exportMonitors": {
+					"title": "Export monitors"
+				},
+				"importExportMonitors": {
+					"title": "Import / export monitors",
+					"description": "Import or export your monitors data as a JSON file for backup or transfer.",
+					"backupNotice": "This JSON file only contains your monitors, so it isn't a full backup. To back up or restore your Checkmate data, use Checkmate Connect.",
+					"connectTabLink": "Open the Checkmate Connect tab",
+					"connectSiteLink": "Visit the Checkmate Connect website"
+				},
+				"connect": {
+					"superadminOnly": "Only a superadmin can enroll this server, change remote access, run or restore backups, or remove its enrollment. Sign out and back in if your role changed recently.",
+					"clickToConfirm": "Click again to confirm",
+					"status": {
+						"title": "Status",
+						"description": "Connection state of this installation.",
+						"enrolled": "Enrolled",
+						"notEnrolled": "Not enrolled",
+						"connected": "Tunnel connected",
+						"disconnected": "Tunnel disconnected",
+						"connecting": "Tunnel connecting",
+						"remoteAccessOff": "Remote access off",
+						"agentId": "Agent ID",
+						"lastConnected": "Last connected",
+						"siteLink": "Open {{site}}"
+					},
+					"getStarted": {
+						"title": "Get started",
+						"description": "Checkmate Connect lets you reach this installation from anywhere and keeps encrypted backups of it in the cloud.",
+						"steps": {
+							"account": {
+								"title": "Create a Connect account",
+								"body": "Sign up at {{site}} with an email address and a password."
+							},
+							"server": {
+								"title": "Add your server",
+								"body": "Name it on the Connect dashboard to get a credential block. It's shown once, so copy it right away."
+							},
+							"paste": {
+								"title": "Paste it here",
+								"body": "Paste the credential block in the box below and click Enroll."
+							},
+							"remoteAccess": {
+								"title": "Turn on remote access",
+								"body": "Your Connect address goes live once the tunnel connects."
+							}
+						},
+						"button": "Go to {{site}}"
+					},
+					"enroll": {
+						"title": "Enroll installation",
+						"description": "Paste the credential block from your Checkmate Connect dashboard. The credential is stored encrypted in this installation's database and only leaves it to authenticate with Checkmate Connect.",
+						"button": "Enroll"
+					},
+					"remoteAccess": {
+						"title": "Remote access",
+						"description": "Keep an outbound tunnel open so you can reach this installation from your Connect address. No inbound ports are opened."
+					},
+					"tooltips": {
+						"enroll": "Connect this server to your account",
+						"unenroll": "Disconnect this server from Connect",
+						"generateKey": "Create the key that unlocks your backups",
+						"lostKey": "Start again with a new key",
+						"runFull": "Back up the whole database now",
+						"runConfig": "Back up everything except check history",
+						"importKey": "Use the key from your original server",
+						"useKey": "Check this key against your backups",
+						"replaceKey": "Switch to another recovery key",
+						"restore": "Replace this server's data with this backup"
+					},
+					"backup": {
+						"title": "Cloud backups",
+						"description": "Encrypted backups of this installation's database, uploaded to Checkmate Connect. Data is encrypted here before upload; the cloud only ever stores ciphertext.",
+						"needsKey": "Set up a recovery key below to start backing up.",
+						"generateKey": "Generate recovery key",
+						"existingBackups": "This account already has cloud backups. Enter the recovery key from your original server to restore them.",
+						"lostKey": "I lost my key",
+						"lostKeyWarning": "Your existing cloud backups can't be restored without the original key. They're kept for 30 days after your first backup with a new key, so you can switch back if you find the original.",
+						"importKey": "I already have a recovery key",
+						"importKeyHelp": "Paste the 64-character key from your original server. Checkmate decrypts one of your cloud backups to check the key before saving it.",
+						"replaceKey": "Use a different recovery key",
+						"replaceKeyHelp": "Paste the 64-character key you want to use instead. Checkmate decrypts your cloud backups to check the key, and keeps your current key if none of them open.",
+						"replaceKeyWarning": "Backups made with your current key can't be restored after you switch.",
+						"importKeyConfirm": "Use this key",
+						"verifyOutcome": {
+							"ok": "Recovery key saved",
+							"wrong-key": "This key does not decrypt your cloud backups",
+							"no-backups": "No cloud backups to check this key against",
+							"failed": "The key couldn't be checked: {{error}}"
+						},
+						"keyTitle": "Recovery key",
+						"keyWarning": "Store this key somewhere safe, away from this server. It is shown only once. If you lose it, your cloud backups can't be restored and nobody can recover it for you.",
+						"keyCopy": "Copy key",
+						"keyLabel": "Your recovery key",
+						"keyContinue": "I have saved it",
+						"keyDone": "I have stored the key",
+						"keyShowAgain": "Show the key again",
+						"keyVerifyHelp": "Open the place you saved the key and paste it here to confirm you have a working copy.",
+						"keyPlaceholder": "Recovery key",
+						"keyAcknowledge": "I understand that if I lose this key, I can't restore my cloud backups.",
+						"keyMismatch": "That doesn't match your recovery key. Show the key again and save a new copy.",
+						"keyAckRequired": "Tick the box to confirm you understand.",
+						"toolsMissing": "Cloud backups need mongodump and mongorestore, which weren't found on this server.",
+						"toolsMac": "On macOS, run: brew install mongodb/brew/mongodb-database-tools",
+						"toolsLink": "Download MongoDB Database Tools for Linux",
+						"toolsPath": "If they're installed elsewhere, set CONNECT_MONGODUMP_BIN and CONNECT_MONGORESTORE_BIN. This message clears within a minute of the tools being found.",
+						"runFull": "Back up now",
+						"runConfig": "Back up configuration only",
+						"kind": {
+							"full": "Full database",
+							"config": "Configuration only"
+						},
+						"progress": {
+							"idle": "Idle",
+							"finished": {
+								"backup": {
+									"ok": "Backup completed",
+									"failed": "Backup failed"
+								},
+								"restore": {
+									"ok": "Restore completed",
+									"failed": "Restore failed"
+								},
+								"verify": {
+									"ok": "Recovery key saved",
+									"failed": "Key check failed"
+								}
+							},
+							"queued": {
+								"backup": "Backup job enqueued",
+								"restore": "Restore job enqueued"
+							},
+							"checking": "Checking your key…",
+							"restore": {
+								"downloading": "Step 1 of 3: downloading the backup",
+								"decrypting": "Step 2 of 3: decrypting the backup",
+								"restoring": "Step 3 of 3: restoring your database"
+							},
+							"verify": {
+								"downloading": "Checking your key: downloading backup {{attempt}} of {{attempts}}",
+								"decrypting": "Checking your key: decrypting backup {{attempt}} of {{attempts}}"
+							},
+							"backup": {
+								"dumping": "Step 1 of 3: reading and encrypting your database",
+								"uploading": "Step 2 of 3: uploading the encrypted backup",
+								"saving": "Step 3 of 3: saving the backup to your account"
+							}
+						},
+						"progressWithPercent": "{{step}} ({{percent}}%)",
+						"progressWithSize": "{{step}} ({{size}})",
+						"lastBackupSucceeded": "Last backup ({{date}}): succeeded",
+						"lastBackupSucceededSize": "Last backup ({{date}}): succeeded · {{size}}",
+						"lastBackupFailed": "Last backup ({{date}}): failed — {{error}}",
+						"lastRestoreSucceeded": "Last restore ({{date}}): succeeded",
+						"lastRestoreFailed": "Last restore ({{date}}): failed — {{error}}",
+						"restore": {
+							"title": "Restore a backup",
+							"description": "Downloads the selected backup, verifies and decrypts it on this server, then replaces the current database.",
+							"empty": "No verified cloud backups yet.",
+							"button": "Restore",
+							"confirmTitle": "Restore the backup from {{date}} ({{kind}})?",
+							"confirmBody": "This replaces the current database and cannot be undone. User accounts are replaced too, so log in with an account from the backup afterwards.",
+							"differentKey": "Different key",
+							"expires": "Removed after {{date}}"
+						}
+					},
+					"schedule": {
+						"title": "Scheduled backups",
+						"description": "Run an encrypted cloud backup automatically. The first one starts as soon as you turn this on, and a scheduled backup that comes due while another backup or restore is running is skipped until the next interval.",
+						"interval": "Back up every",
+						"kind": "Backup type"
+					},
+					"recoveryKey": {
+						"title": "Recovery key",
+						"description": "Encrypts your cloud backups on this server. It never leaves this server, and without it your backups can't be restored.",
+						"set": "A recovery key is set on this server."
+					},
+					"unenroll": {
+						"title": "Remove enrollment",
+						"description": "Disconnects this installation from Checkmate Connect and deletes the local credential. Local monitoring is not affected.",
+						"button": "Remove enrollment"
+					}
+				},
+				"about": {
+					"title": "About",
+					"developedBy": "Developed by Bluewave Labs"
+				},
+				"validation": {
+					"errorMessage": "Please fix the following validation errors:"
+				},
+				"heartbeatKey": {
+					"title": "Heartbeat ping key",
+					"description": "Key used to ping heartbeat monitors.",
+					"noKey": "No key yet. Generate one to start sending heartbeat pings.",
+					"keySet": "A key is set. Rotate it to get a new key you can copy.",
+					"generate": "Generate key",
+					"rotate": "Rotate key",
+					"rotateConfirmTitle": "Rotate the heartbeat ping key?",
+					"rotateConfirmBody": "The current key stops working immediately. Every job that pings a heartbeat monitor in this team must be updated.",
+					"keyLabel": "Ping key",
+					"copyNow": "Copy this key now. It won't be shown again."
+				}
+			},
+			"header": {
+				"title": "Settings",
+				"description": "Configure SMTP, integrations, retention, and global app behavior."
+			}
+		},
+		"statusPages": {
+			"deleteSuccess": "Status page deleted successfully",
+			"documentTitle": "{{health}} · {{companyName}}",
+			"rangeSelectorAria": "History range",
+			"range": {
+				"latest": "Latest",
+				"30d": "30 days",
+				"60d": "60 days",
+				"90d": "90 days"
+			},
+			"fallback": {
+				"title": "No status pages yet",
+				"description": "Publish a public page that shows real-time uptime and incident history to your customers and stakeholders.",
+				"actionButton": "Create a status page"
+			},
+			"monitorsList": {
+				"chartTypeHeatmap": "Heatmap",
+				"chartTypeHistogram": "Histogram",
+				"noData": "No data available",
+				"status": {
+					"up": "Operational",
+					"down": "Down",
+					"breached": "Alert",
+					"maintenance": "Maintenance",
+					"paused": "Paused",
+					"initializing": "Initializing"
+				},
+				"chart": {
+					"avg": "avg {{value}}",
+					"max": "max {{value}}",
+					"downTooltip": "Down",
+					"heatmapAria": "Response time heatmap",
+					"dayAria": "{{date}}, {{uptime}} uptime",
+					"dayUptime": "Uptime: {{uptime}} ({{upChecks}}/{{totalChecks}} checks)",
+					"dayAvgResponse": "Avg response: {{value}}"
+				},
+				"infrastructure": {
+					"title": "Infrastructure",
+					"cpu": "CPU",
+					"memory": "RAM",
+					"memoryText": "Memory",
+					"disk": "Disk",
+					"usage": "Usage",
+					"used": "Used",
+					"total": "Total"
+				},
+				"uptime": {
+					"title": "Uptime",
+					"responseTime": "Response time"
+				},
+				"incidents": {
+					"modalTitle": "Incidents for {{date}}",
+					"loading": "Loading...",
+					"noIncidents": "No incidents reported for this day.",
+					"ongoing": "Ongoing",
+					"errorLoading": "Failed to load incidents."
+				}
+			},
+			"statusBar": {
+				"monitoringSummary": "Monitoring {{count}} service · Updates every 10 seconds",
+				"monitoringSummary_other": "Monitoring {{count}} services · Updates every 10 seconds",
+				"allUp": "All systems operational",
+				"allBreached": "All systems have active alerts",
+				"allMaintenance": "All systems are under maintenance",
+				"allDown": "All systems are down",
+				"allPaused": "All systems are paused",
+				"allInitializing": "All systems are initializing",
+				"breachedAndDown": "Some systems have active alerts and some are down",
+				"breached": "Some systems have active alerts",
+				"degraded": "Some systems are experiencing issues",
+				"maintenanceAndDown": "Some systems are down during maintenance",
+				"maintenance": "Some systems are under maintenance",
+				"partiallyPaused": "Some systems are paused",
+				"initializing": "Some systems are initializing",
+				"noMonitors": "No monitors have been configured",
+				"unknown": "Unable to determine system status"
+			},
+			"table": {
+				"headers": {
+					"name": "Status page name",
+					"url": "Public URL"
+				},
+				"published": "Published",
+				"unpublished": "Unpublished"
+			},
+			"title": "Status pages",
+			"details": {
+				"empty": {
+					"title": "There's nothing here yet",
+					"addMonitor": "Add a monitor to get started"
+				},
+				"notFound": {
+					"title": "Status page not found",
+					"description": "This page does not exist or is not published."
+				}
+			},
+			"footer": {
+				"poweredBy": "Powered by"
+			},
+			"editorial": {
+				"reportTitle": "Service report",
+				"allUp": "All systems are operating normally."
+			},
+			"form": {
+				"access": {
+					"title": "Access",
+					"description": "If your status page is ready, you can mark it as published.",
+					"option": {
+						"published": {
+							"name": "Published and visible to the public"
+						}
+					}
+				},
+				"basicInfo": {
+					"title": "Basic information",
+					"description": "Define company name and the subdomain that your status page points to.",
+					"option": {
+						"name": {
+							"label": "Company name",
+							"placeholder": "Acme Inc."
+						},
+						"url": {
+							"label": "Your status page address",
+							"placeholder": "my-status-page"
+						},
+						"customDomain": {
+							"label": "Custom domain",
+							"placeholder": "status.example.com",
+							"helper": "Optional. Point a DNS record to this Checkmate instance to serve the status page at your own domain."
+						}
+					}
+				},
+				"monitors": {
+					"title": "Monitors",
+					"description": "Select the monitors to display on your status page.",
+					"noMonitors": "No monitors selected",
+					"option": {
+						"monitors": {
+							"label": "Select monitors",
+							"placeholder": "Search and select monitors..."
+						}
+					}
+				},
+				"timezone": {
+					"title": "Timezone",
+					"description": "Select the timezone that your status page will be displayed in.",
+					"option": {
+						"timezone": {
+							"label": "Timezone",
+							"placeholder": "Select timezone..."
+						}
+					}
+				},
+				"appearance": {
+					"title": "Appearance",
+					"description": "Define the default look and feel of your public status page.",
+					"option": {
+						"logo": {
+							"label": "Logo"
+						},
+						"color": {
+							"label": "Brand color"
+						}
+					}
+				},
+				"theme": {
+					"title": "Page theme",
+					"description": "Choose the visual style for your public status page.",
+					"label": "Theme",
+					"options": {
+						"refined": {
+							"name": "Refined",
+							"description": "Clean, professional, close to the classic Checkmate look."
+						},
+						"modern": {
+							"name": "Modern",
+							"description": "SaaS-grade with a pulsing status dot and softly fading cards."
+						},
+						"bold": {
+							"name": "Bold",
+							"description": "Large type and confident spacing. Great for brand-forward pages."
+						},
+						"editorial": {
+							"name": "Editorial",
+							"description": "Serif headings and hairline dividers. Distinctive and calm."
+						},
+						"minimal": {
+							"name": "Minimal",
+							"description": "Flat, focused, and compact with only the essentials."
+						}
+					}
+				},
+				"themeMode": {
+					"label": "Theme mode",
+					"auto": "Auto (follow visitor's device)",
+					"light": "Light only",
+					"dark": "Dark only"
+				},
+				"customCSS": {
+					"title": "Custom CSS",
+					"description": "Add custom CSS to fine-tune the look of your public status page.",
+					"option": {
+						"customCSS": {
+							"label": "Custom CSS",
+							"placeholder": "footer { display: none; }"
+						}
+					}
+				},
+				"features": {
+					"title": "Features",
+					"description": "Configure what information is displayed on your status page.",
+					"option": {
+						"showCharts": {
+							"label": "Show response time charts"
+						},
+						"showUptimePercentage": {
+							"label": "Show uptime percentage"
+						},
+						"showAdminLoginLink": {
+							"label": "Show admin login link"
+						},
+						"showInfrastructure": {
+							"label": "Show infrastructure metrics"
+						}
+					}
+				}
+			},
+			"header": {
+				"title": "Status pages",
+				"description": "Publish public pages that show real-time uptime and incident history to your customers and stakeholders."
+			},
+			"preview": {
+				"title": "Status page preview"
+			}
+		},
+		"uptime": {
+			"filters": {
+				"search": {
+					"placeholder": "Search monitors..."
+				},
+				"activeTags": "Active tags"
+			},
+			"table": {
+				"headers": {
+					"responseTime": "Response time",
+					"uptime": "Uptime %"
+				}
+			},
+			"fallback": {
+				"actionButton": "Create a monitor",
+				"description": "Watch HTTP endpoints, pings, containers, and ports — and get alerted the moment something goes down.",
+				"title": "No uptime monitors yet"
+			},
+			"header": {
+				"title": "Uptime monitors",
+				"description": "Watch HTTP endpoints, pings, containers, and ports — and get alerted the moment something goes down."
+			},
+			"details": {
+				"heartbeat": {
+					"title": "Heartbeat URL",
+					"description": "Have your job request this URL every time it runs. If no request arrives within the alert window, the monitor goes down.",
+					"pingUrl": "Ping URL",
+					"examplesTitle": "Ways to send a ping",
+					"examplesDescription": "Pick the one that fits your job. Each example is a complete command, so you only need one.",
+					"examples": {
+						"post": "Ping on success",
+						"cron": "Ping after a cron job succeeds",
+						"exitCode": "Report the job's exit code (0 is up, anything else is down)",
+						"fail": "Report a failure",
+						"duration": "Report the exit code and how long the job took"
+					},
+					"options": {
+						"title": "Building the ping URL",
+						"description": "Add any of these to the end of the ping URL:",
+						"fail": "records a failure",
+						"exitCode": "records an exit code: 0 is up, anything else is down",
+						"duration": "records how long the job ran, in milliseconds",
+						"msg": "attaches a message to the check",
+						"combine": "Use /fail or an exit code, not both. Query parameters work on any URL and can be joined with &, for example /1?duration=5000&msg=disk%20full."
+					},
+					"keyHint": "Replace <pingKey> with your team's ping key.",
+					"keyLink": "Manage it in Settings → Monitoring"
+				}
+			}
+		},
+		"dashboard": {
+			"noData": "No data available at this moment.",
+			"monitorStatus": {
+				"ofUp": "of {{total}} up"
+			},
+			"cards": {
+				"monitorStatus": "Monitor status",
+				"currentlyDown": "Currently down",
+				"uptime": "Monitor uptime",
+				"monitorsByType": "Monitors by type",
+				"diagnostic": "Checkmate diagnostics",
+				"queue": "Queue"
+			},
+			"uptimeCard": {
+				"toggleSortOrder": "Toggle sort order"
+			},
+			"currentlyDown": {
+				"empty": "No monitors are down at this moment."
+			},
+			"diagnostic": {
+				"version": "Version",
+				"updateAvailable": "{{version}} available",
+				"heapUsage": "Heap usage",
+				"cpuUsage": "CPU usage",
+				"eventLoopDelay": "Event loop delay",
+				"dbSize": "Database size",
+				"dbOperations": "Database operations",
+				"dbOperationsSummary": "{{reads}} reads/s · {{writes}} writes/s"
+			},
+			"queue": {
+				"jobs": "Jobs",
+				"activeJobs": "Active jobs",
+				"failingJobs": "Failing jobs",
+				"workers": "Workers",
+				"overdueChecks": "Overdue checks"
+			},
+			"header": {
+				"title": "Dashboard",
+				"description": "See every monitor type in one place and spot what needs attention."
+			},
+			"editCards": "Edit cards",
+			"editCardsModal": {
+				"title": "Dashboard cards",
+				"description": "Select the cards to display on your dashboard.",
+				"groups": {
+					"uptime": "Uptime"
+				},
+				"done": "Done"
+			},
+			"arrange": {
+				"start": "Arrange",
+				"done": "Done",
+				"reset": "Reset order",
+				"handle": "Drag to move {{card}}"
+			}
+		}
+	}
+}

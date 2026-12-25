@@ -1,0 +1,2661 @@
+{
+	"common": {
+		"auth": {
+			"roles": {
+				"admin": "Administrador",
+				"demo": "Demo",
+				"superadmin": "Superadministrador",
+				"user": "Usuari"
+			}
+		},
+		"alerts": {
+			"pageSpeedApiKey": {
+				"content": "Avís: Encara no heu afegit una clau API de Google PageSpeed. Aneu a <settingsLink>Configuració</settingsLink> per afegir-ne una. Sense ella, el monitor PageSpeed no funcionarà."
+			}
+		},
+		"appName": "Checkmate",
+		"breadcrumbs": {
+			"details": "Detalls",
+			"home": "Inici"
+		},
+		"buttons": {
+			"addMember": "Afegir membre",
+			"cancel": "Cancel·lar",
+			"close": "Tancar",
+			"configure": "Configurar",
+			"confirm": "Confirmar",
+			"create": "Crear",
+			"delete": "Eliminar",
+			"generateToken": "Generar token",
+			"incidents": "Incidents",
+			"inviteMember": "Convidar membre",
+			"pause": "Pausar",
+			"resume": "Reprendre",
+			"save": "Desar",
+			"next": "Següent",
+			"back": "Enrere",
+			"sendInvite": "Enviar convit",
+			"test": "Provar",
+			"testNotifications": "Provar notificacions",
+			"toggleTheme": "Canviar tema clar/fosc",
+			"flushQueue": "Buidar cua",
+			"notFound": "Anar al tauler principal",
+			"resetPassword": "Restablir contrasenya",
+			"clear": "Netejar",
+			"addDemo": "Afegir monitors de demostració",
+			"removeMonitors": "Eliminar monitors",
+			"sendTestEmail": "Enviar correu de prova",
+			"exportToJSON": "Exportar a JSON",
+			"importFromJSON": "Importar des de JSON",
+			"clearFilters": "Netejar filtres",
+			"removeUser": "Eliminar usuari",
+			"removeItem": "Treu {{item}}"
+		},
+		"charts": {
+			"labels": {
+				"averageResponseTime": "Temps de resposta mitjà",
+				"checkCount": "Comprovacions",
+				"cpuUsage": "Ús de CPU",
+				"downtime": "Temps d'inactivitat",
+				"high": "Alt",
+				"low": "Baix",
+				"memoryUsage": "Ús de memòria",
+				"responseTime": "Temps de resposta",
+				"timingPhases": "Fases de la sol·licitud",
+				"totalResponseTime": "Temps de resposta total",
+				"uptime": "Temps en línia"
+			},
+			"histogram": {
+				"avg": "Mitjana: {{value}}",
+				"max": "Màx: {{value}}",
+				"responseTime": "Temps de resposta: {{value}}",
+				"total": "Total: {{value}}",
+				"avgCpuUsage": "Ús mitjà de CPU: {{value}}",
+				"avgMemoryUsage": "Ús mitjà de memòria: {{value}}"
+			},
+			"phases": {
+				"dns": "DNS",
+				"tcp": "TCP",
+				"tls": "TLS",
+				"request": "Sol·licitud",
+				"firstByte": "Primer byte",
+				"download": "Baixada"
+			}
+		},
+		"dialogs": {
+			"delete": {
+				"description": "Aquesta acció no es pot desfer.",
+				"title": "Esteu segur que voleu eliminar això?"
+			}
+		},
+		"labels": {
+			"active": "Actiu",
+			"paused": "pausat",
+			"na": "N/D",
+			"resolved": "Resolt",
+			"responseTime": "Temps de resposta",
+			"state": "Estat",
+			"uptime": "Temps en funcionament",
+			"health": "Salut",
+			"restarts": "Reinicis",
+			"idle": "Inactiu",
+			"running": "En execució"
+		},
+		"form": {
+			"autocomplete": {
+				"placeholder": "Escriu per cercar"
+			},
+			"role": {
+				"option": {
+					"role": {
+						"label": "Rols"
+					}
+				}
+			},
+			"name": {
+				"option": {
+					"firstName": {
+						"label": "Nom",
+						"placeholder": "Introduïu el vostre nom"
+					},
+					"lastName": {
+						"label": "Cognoms",
+						"placeholder": "Introduïu els vostres cognoms"
+					}
+				}
+			},
+			"email": {
+				"option": {
+					"email": {
+						"label": "Correu electrònic",
+						"placeholder": "vosaltres@exemple.com"
+					}
+				}
+			}
+		},
+		"table": {
+			"empty": "Encara no hi ha res per mostrar",
+			"headers": {
+				"actions": "Accions",
+				"dateTime": "Data i hora",
+				"message": "Missatge",
+				"monitor": "Monitor",
+				"monitorId": "ID del monitor",
+				"name": "Nom",
+				"status": "Estat",
+				"type": "Tipus",
+				"url": "URL",
+				"interval": "Interval",
+				"active": "Actiu",
+				"responseTime": "Temps de resposta",
+				"tags": "Etiquetes"
+			}
+		},
+		"statusCode": {
+			"down": "Inactiu",
+			"networkError": {
+				"dns": "No s'ha pogut resoldre el nom d'amfitrió (la cerca DNS ha fallat).",
+				"refused": "El servidor ha rebutjat la connexió (port tancat o servei no actiu).",
+				"reset": "La connexió s'ha reiniciat abans de rebre una resposta.",
+				"timeout": "El servidor no ha respost a temps (s'ha esgotat el temps d'espera).",
+				"tls": "Ha fallat la negociació TLS o SSL (problema de certificat o xifratge).",
+				"unknown": "No s'ha rebut cap resposta HTTP de l'objectiu."
+			}
+		},
+		"copy": {
+			"copy": "Copia al porta-retalls",
+			"copied": "Copiat al porta-retalls",
+			"copyFailed": "No s'ha pogut copiar. Selecciona el text i copia'l manualment."
+		},
+		"filters": {
+			"any": "Qualsevol",
+			"state": "Estat"
+		},
+		"fallback": {
+			"error": {
+				"title": "Alguna cosa ha anat malament",
+				"description": "Torna-ho a provar més tard",
+				"action": "Torna a carregar"
+			}
+		},
+		"secret": {
+			"stored": "Hi ha un valor desat.",
+			"replace": "Substitueix",
+			"remove": "Elimina",
+			"keep": "Conserva el valor desat",
+			"willBeRemoved": "S'eliminarà quan desis.",
+			"undo": "Desfés"
+		}
+	},
+	"components": {
+		"pageHeader": {
+			"links": {
+				"support": "Suport",
+				"discussions": "Discussions",
+				"docs": "Documentació",
+				"changelog": "Registre de canvis"
+			},
+			"update": {
+				"available": "{{version}} disponible",
+				"tooltip": "Hi ha disponible una versió més recent de Checkmate. Consulta les notes de la versió."
+			}
+		},
+		"imageUpload": {
+			"clickToUpload": "Feu clic per pujar",
+			"dragAndDrop": "o arrossegueu i deixeu anar",
+			"supportedFormats": "Formats admesos",
+			"maxSize": "Mida màxima",
+			"orDragAndDrop": "o arrossegueu i deixeu anar",
+			"errors": {
+				"invalidFileSize": "La mida del fitxer és massa gran!",
+				"invalidFileFormat": "Format de fitxer no admès!"
+			}
+		},
+		"multiSelect": {
+			"selectedCount_one": "{{count}} seleccionat",
+			"selectedCount_other": "{{count}} seleccionats"
+		},
+		"headerStatusPageControls": {
+			"publicLink": "Enllaç públic"
+		},
+		"headerTimeRange": {
+			"labels": {
+				"day": "Dia",
+				"month": "Mes",
+				"recent": "Recent",
+				"week": "Setmana",
+				"year": "Any",
+				"all": "Tot"
+			},
+			"description": {
+				"recent": "Mostrant estadístiques de les darreres 2 hores.",
+				"day": "Mostrant estadístiques de les darreres 24 hores.",
+				"week": "Mostrant estadístiques dels darrers 7 dies.",
+				"month": "Mostrant estadístiques dels darrers 30 dies.",
+				"year": "Mostrant estadístiques dels darrers 365 dies.",
+				"all": "Mostrant estadístiques de tot el període."
+			},
+			"rangeExceedsRetention": "L'historial es conserva durant {{days}} dies, de manera que aquest interval mostra com a màxim els darrers {{days}} dies.",
+			"retentionSettingsLink": "Canvia la retenció"
+		},
+		"offlineBanner": {
+			"serverUnreachable": "No es pot arribar al servidor",
+			"retry": "Tornar a intentar",
+			"retrying": "Reintentant...",
+			"reconnected": "Connexió restablerta"
+		},
+		"egressBanner": {
+			"degraded": "Checkmate no pot arribar als seus destins de fiabilitat. La connectivitat sortint sembla caiguda des de {{time}}; les fallades dels monitors no s'estan notificant com a incidents fins que es recuperi.",
+			"degradedNoTime": "Checkmate no pot arribar als seus destins de fiabilitat. La connectivitat sortint sembla caiguda; les fallades dels monitors no s'estan notificant com a incidents fins que es recuperi.",
+			"degradedWorkers": "{{degraded}} de {{total}} workers han perdut la connectivitat sortint des de {{time}}. Les seves fallades de monitors no s'estan notificant com a incidents fins que es recuperi.",
+			"degradedWorkersNoTime": "{{degraded}} de {{total}} workers han perdut la connectivitat sortint. Les seves fallades de monitors no s'estan notificant com a incidents fins que es recuperi."
+		},
+		"sidebar": {
+			"menu": {
+				"uptime": "Temps en línia",
+				"pagespeed": "Velocitat de pàgina",
+				"infrastructure": "Infraestructura",
+				"docker": "Docker",
+				"notifications": "Notificacions",
+				"checks": "Comprovacions",
+				"incidents": "Incidents",
+				"statusPages": "Pàgines d'estat",
+				"maintenance": "Manteniment",
+				"logs": "Registres",
+				"settings": "Configuració",
+				"groups": {
+					"monitoring": "Monitoratge",
+					"alerting": "Alertes",
+					"reporting": "Informes",
+					"configuration": "Configuració"
+				},
+				"dashboard": "Tauler"
+			},
+			"bottomMenu": {
+				"support": "Suport",
+				"discussions": "Discussions",
+				"docs": "Docs",
+				"changelog": "Novetats"
+			},
+			"accountMenu": {
+				"profile": "Perfil",
+				"password": "Contrasenya",
+				"team": "Equip"
+			},
+			"starPrompt": {
+				"title": "Dona una estrella a Checkmate",
+				"description": "Veu les darreres versions i ajuda a fer créixer la comunitat a GitHub"
+			},
+			"authFooter": {
+				"navControls": "Controls",
+				"logOut": "Tancar sessió",
+				"roles": {
+					"superAdmin": "Superadministrador",
+					"admin": "Administrador",
+					"user": "Usuari",
+					"demoUser": "Usuari de demostració"
+				}
+			},
+			"toggle": {
+				"collapse": "Replega la barra lateral",
+				"expand": "Desplega la barra lateral"
+			},
+			"cards": {
+				"forExample": "Per exemple",
+				"readDocs": "Llegeix la documentació",
+				"dashboard": {
+					"description": "La teva pàgina d'inici. Les targetes mostren l'estat dels monitors, quins estan caiguts ara mateix i el temps en línia dels teus monitors.",
+					"examples": {
+						"first": "Obre-la a primera hora per veure si hi ha res caigut.",
+						"second": "Arrossega les targetes a l'ordre que vulguis i amaga les que no necessitis."
+					}
+				},
+				"uptime": {
+					"description": "Monitors que comproven periòdicament si un servei és accessible. Els tipus inclouen HTTP, ping, port, DNS, heartbeat, WebSocket, gRPC i servidors de jocs.",
+					"examples": {
+						"first": "Un monitor HTTP que comprova el teu lloc web cada minut i t'avisa quan deixa de respondre.",
+						"second": "Un monitor heartbeat al qual la teva còpia de seguretat nocturna fa ping en acabar, perquè sàpigues si la tasca no s'executa."
+					}
+				},
+				"docker": {
+					"description": "Un monitor per amfitrió Docker. Checkmate segueix cada contenidor de l'amfitrió, cadascun amb els seus gràfics de recursos i registres.",
+					"examples": {
+						"first": "Connecta el dimoni Docker del teu servidor domèstic i obre qualsevol contenidor per veure'n la CPU, la memòria i els registres.",
+						"second": "Veu d'un cop d'ull quins contenidors d'un amfitrió s'han aturat."
+					}
+				},
+				"infrastructure": {
+					"description": "Mètriques de CPU, memòria, disc i xarxa dels teus servidors, recollides per l'agent Capture que instal·les a cadascun.",
+					"examples": {
+						"first": "Rep una alerta quan el disc d'un servidor superi el 90 % d'ocupació.",
+						"second": "Mostra en un gràfic la temperatura de la CPU d'un petit servidor domèstic."
+					}
+				},
+				"pagespeed": {
+					"description": "Executa Google Lighthouse sobre una pàgina de manera programada i desa les puntuacions de Rendiment, Accessibilitat, Pràctiques recomanades i SEO.",
+					"examples": {
+						"first": "Segueix la puntuació de Rendiment de la teva pàgina principal per detectar la versió que la va alentir.",
+						"second": "Audita la teva pàgina de destinació com a visitant mòbil per veure quina puntuació treu als telèfons."
+					}
+				},
+				"incidents": {
+					"description": "Períodes en què un monitor estava caigut. Un incident s'obre quan un monitor cau i es tanca quan es recupera o algú el resol.",
+					"examples": {
+						"first": "Consulta quan va caure la teva API ahir a la nit, quant va durar i quan es va recuperar.",
+						"second": "Resol un incident a mà i deixa un comentari sobre què el va solucionar."
+					}
+				},
+				"notifications": {
+					"description": "On van les alertes: correu, Slack, Discord, Telegram, PagerDuty, webhooks i més. Configura un canal un cop i assigna'l a tants monitors com vulguis.",
+					"examples": {
+						"first": "Configura una notificació de Slack i assigna-la a tots els monitors de producció.",
+						"second": "Envia un missatge de prova per comprovar el token d'un bot de Telegram abans d'assignar-lo a un monitor."
+					}
+				},
+				"maintenance": {
+					"description": "Períodes planificats en què els monitors triats no es comproven, perquè les aturades previstes no generin incidents ni alertes. S'executen un cop o es repeteixen cada dia o cada setmana.",
+					"examples": {
+						"first": "Una finestra setmanal cada diumenge a les 2:00 mentre es fa la còpia de seguretat de la base de dades.",
+						"second": "Una finestra puntual de dues hores dissabte a la nit per migrar un servidor."
+					}
+				},
+				"status": {
+					"description": "Pàgines públiques que mostren l'estat dels monitors que triïs. Els que no hi afegeixis continuen sent privats.",
+					"examples": {
+						"first": "Una pàgina que els teus clients poden consultar durant una caiguda en lloc d'escriure al suport.",
+						"second": "Afegeix el teu logotip i el color de la marca perquè la pàgina sembli part del teu lloc."
+					}
+				},
+				"checks": {
+					"description": "Cada resultat registrat pels teus monitors: si la comprovació ha passat, quant ha trigat i qualsevol error. Les comprovacions alimenten el temps en línia, els gràfics i els incidents.",
+					"examples": {
+						"first": "Filtra les comprovacions d'un monitor per errors de l'última setmana per veure l'error de cadascuna.",
+						"second": "Limita la llista a un monitor i a l'últim dia per veure exactament quan va començar a fallar."
+					}
+				},
+				"logs": {
+					"description": "L'estat del mateix Checkmate: registres de l'aplicació, la cua de tasques i diagnòstics del servidor. Només per a administradors.",
+					"examples": {
+						"first": "Quan els monitors deixen d'actualitzar-se, comprova si la cua de tasques encara processa comprovacions.",
+						"second": "Filtra els registres de l'aplicació per errors per esbrinar per què ha fallat alguna cosa."
+					}
+				},
+				"settings": {
+					"description": "Les teves preferències i la configuració de tota la instància, com els llindars d'alerta per defecte, la retenció de comprovacions, el correu i les integracions.",
+					"examples": {
+						"first": "Canvia quant de temps es conserva l'historial de comprovacions o afegeix una clau d'API de Google PageSpeed perquè les auditories no es limitin.",
+						"second": "Introdueix el servidor SMTP que Checkmate fa servir per enviar alertes per correu."
+					}
+				}
+			}
+		},
+		"starPrompt": {
+			"title": "Dona una estrella a Checkmate",
+			"description": "Veu les darreres versions i ajuda a fer créixer la comunitat a GitHub"
+		},
+		"whatsNew": {
+			"eyebrow": "Novetats a Checkmate {{version}}",
+			"stepCount": "{{current}} de {{total}}",
+			"goToStep": "Ves al pas {{step}}",
+			"skip": "Omet",
+			"done": "Fet",
+			"connectTag": "Checkmate Connect",
+			"connectHint": "Un superadmin registra aquest servidor a {{settings}}.",
+			"connectAskSuperadmin": "Demana a un superadmin que ho configuri a {{settings}}.",
+			"connectCta": "Configura Checkmate Connect",
+			"steps": {
+				"dashboard": {
+					"title": "El tauler és la teva nova pàgina d'inici",
+					"description": "Checkmate s'obre amb un tauler que mostra l'estat dels monitors, quins estan caiguts i la disponibilitat de cadascun. Els admins també veuen la cua de tasques i el diagnòstic de Checkmate. Ordena les targetes com vulguis amb {{arrange}}. Amaga les que no necessitis amb {{editCards}}."
+				},
+				"heartbeat": {
+					"title": "Monitors heartbeat per a tasques programades",
+					"description": "Les tasques cron, còpies de seguretat i scripts envien un ping a Checkmate cada vegada que s'executen. Si no arriba cap ping dins la finestra d'alerta, el monitor queda caigut i s'envien les teves notificacions."
+				},
+				"remoteAccess": {
+					"title": "Obre Checkmate des de qualsevol lloc sense obrir ports",
+					"description": "Amb Checkmate Connect, aquest servidor manté obert un túnel de sortida. Hi pots accedir des de la seva adreça de Connect sense obrir ports d'entrada ni configurar una VPN."
+				},
+				"backups": {
+					"title": "Programa còpies de seguretat xifrades al núvol",
+					"description": "Fes còpies a Checkmate Connect cada 1, 3 o 7 dies, de la base de dades completa o només de la configuració. Aquest servidor xifra les dades abans de pujar-les. Pots restaurar una còpia des de {{settings}}."
+				},
+				"intervals": {
+					"title": "Comprova els monitors cada hora o un cop al dia",
+					"description": "Ara un monitor es pot executar cada 1, 2, 6 o 12 hores, o un cop al dia. Si l'interval que vols no és a la llista, escriu-lo. Els intervals llargs van bé per a monitors que no necessiten una comprovació cada minut, com PageSpeed."
+				}
+			},
+			"scene": {
+				"heartbeat": {
+					"monitorName": "Còpia nocturna",
+					"subtitle": "{{type}} · finestra d'alerta {{window}}",
+					"downTitle": "{{name}} està caigut",
+					"pingNotReceived": "Ping no rebut"
+				},
+				"remote": {
+					"network": "La teva xarxa",
+					"server": "Servidor de Checkmate",
+					"tunnel": "Túnel de sortida",
+					"noInbound": "Cap port d'entrada obert",
+					"laptop": "El teu portàtil"
+				},
+				"backup": {
+					"encrypted": "Xifrat aquí abans de pujar-lo. El núvol només desa text xifrat.",
+					"database": "Base de dades",
+					"connect": "Connect"
+				},
+				"interval": {
+					"createMonitor": "Crea un monitor",
+					"checksInADay": "Comprovacions al dia",
+					"checksPerDay_one": "{{formatted}} comprovació al dia",
+					"checksPerDay_many": "{{formatted}} comprovacions al dia",
+					"checksPerDay_other": "{{formatted}} comprovacions al dia",
+					"nextCheck": "Propera comprovació d'aquí a {{interval}}"
+				}
+			}
+		},
+		"notifications": {
+			"title": "Notificacions",
+			"empty": "Estàs al dia",
+			"showRecent": "Mostra l'última setmana",
+			"emptyRecent": "Cap incident en l'última setmana",
+			"newIncidents": "Incidents nous: {{count}}"
+		}
+	},
+	"pages": {
+		"proxies": {
+			"header": {
+				"title": "Proxies",
+				"description": "Gestiona els teus servidors proxy per encaminar el trànsit de monitoratge HTTP."
+			},
+			"fallback": {
+				"title": "Encara no hi ha cap proxy",
+				"description": "Encamina les comprovacions dels monitors HTTP a través d'un servidor proxy. Un cop creat un proxy, el pots seleccionar en monitors concrets o definir-lo com a predeterminat global a Configuració.",
+				"actionButton": "Crear un proxy"
+			},
+			"form": {
+				"name": {
+					"title": "Nom del proxy",
+					"description": "Un nom descriptiu per identificar aquest proxy",
+					"optionName": "Nom del proxy",
+					"placeholder": "El meu proxy"
+				},
+				"server": {
+					"title": "Servidor proxy",
+					"description": "On es pot accedir al servidor proxy. Indica el protocol que fa servir Checkmate per connectar-s'hi, el seu nom d'host o adreça IP i el port on escolta.",
+					"option": {
+						"protocol": {
+							"label": "Protocol"
+						},
+						"host": {
+							"label": "Nom d'host / adreça IP",
+							"placeholder": "proxy.example.com"
+						},
+						"port": {
+							"label": "Port"
+						}
+					}
+				},
+				"auth": {
+					"title": "Autenticació",
+					"description": "Opcional. Només cal si el servidor proxy requereix autenticació bàsica.",
+					"option": {
+						"username": {
+							"label": "Nom d'usuari",
+							"placeholder": "Usuari del proxy"
+						},
+						"password": {
+							"label": "Contrasenya"
+						}
+					}
+				}
+			},
+			"table": {
+				"headers": {
+					"protocol": "Protocol",
+					"host": "Host",
+					"port": "Port"
+				}
+			}
+		},
+		"notFound": {
+			"title": "Oh no! Has deixat caure el teu sushi!",
+			"subtitle": "O bé la URL no existeix, o bé no tens accés."
+		},
+		"account": {
+			"tabs": {
+				"profile": "Perfil",
+				"password": "Contrasenya",
+				"team": "Equip"
+			},
+			"form": {
+				"name": {
+					"title": "Nom",
+					"description": "Actualitza la teva informació personal"
+				},
+				"photo": {
+					"title": "Foto de perfil",
+					"description": "Puja una foto de perfil"
+				},
+				"currentPassword": {
+					"title": "Contrasenya actual",
+					"description": "Introdueix la teva contrasenya actual per verificar la teva identitat",
+					"option": {
+						"label": "Contrasenya actual",
+						"placeholder": "Introdueix la contrasenya actual"
+					}
+				},
+				"newPassword": {
+					"title": "Nova contrasenya",
+					"description": "Tria una contrasenya forta amb almenys 8 caràcters",
+					"option": {
+						"newPassword": {
+							"label": "Nova contrasenya",
+							"placeholder": "Introdueix la nova contrasenya"
+						},
+						"confirm": {
+							"label": "Confirmar contrasenya",
+							"placeholder": "Confirma la nova contrasenya"
+						}
+					}
+				},
+				"deleteAccount": {
+					"title": "Eliminar compte",
+					"description": "Aquesta acció és permanent i no es pot desfer"
+				}
+			},
+			"team": {
+				"fallback": {
+					"title": "Encara no hi ha membres a l'equip",
+					"description": "Convida companys per correu electrònic o afegeix-los directament. Un cop s'uneixin, apareixeran aquí amb el seu rol."
+				},
+				"filter": {
+					"placeholder": "Filtrar per rol",
+					"all": "Tots els rols",
+					"admin": "Administrador",
+					"member": "Membre"
+				},
+				"table": {
+					"headers": {
+						"email": "Correu electrònic",
+						"role": "Rol",
+						"created": "Creat el"
+					}
+				},
+				"addMember": {
+					"title": "Registrar nou membre de l'equip",
+					"description": "Crea un nou compte d'usuari. Comparteix les credencials de forma segura després de la creació."
+				},
+				"invite": {
+					"title": "Convidar membre a l'equip",
+					"description": "Envia una invitació per unir-se al teu equip",
+					"email": {
+						"label": "Adreça de correu electrònic",
+						"placeholder": "Introdueix l'adreça de correu"
+					},
+					"role": {
+						"label": "Rol",
+						"placeholder": "Selecciona un rol"
+					},
+					"linkLabel": "Enllaç d'invitació"
+				}
+			},
+			"header": {
+				"title": "Compte",
+				"description": "Gestiona el teu perfil, contrasenya, equip i preferències de l'espai de treball."
+			}
+		},
+		"auth": {
+			"brandPanel": {
+				"eyebrow": "Monitoratge d'infraestructura de codi obert",
+				"tagline": "Vigila cada moviment dels teus servidors.",
+				"description": "Seguiment en temps real del temps en línia, temps de resposta i incidents — allotjat per tu i sempre teu."
+			},
+			"common": {
+				"passwordRules": {
+					"length": {
+						"beginning": "Ha de tenir almenys",
+						"highlighted": "8 caràcters"
+					},
+					"lowercase": {
+						"beginning": "Ha de contenir almenys",
+						"highlighted": "una lletra minúscula"
+					},
+					"match": {
+						"beginning": "Les contrasenyes",
+						"highlighted": "han de coincidir"
+					},
+					"number": {
+						"beginning": "Ha de contenir almenys",
+						"highlighted": "un número"
+					},
+					"special": {
+						"beginning": "Ha de contenir almenys",
+						"highlighted": "un caràcter especial (!?@#$%^&*()-_=+[]{}|;:'\",./\\~`)"
+					},
+					"uppercase": {
+						"beginning": "Ha de contenir almenys",
+						"highlighted": "una lletra majúscula"
+					}
+				},
+				"form": {
+					"option": {
+						"email": {
+							"label": "Correu electrònic",
+							"placeholder": "jo@exemple.com"
+						},
+						"password": {
+							"label": "Contrasenya",
+							"placeholder": "********"
+						},
+						"confirmPassword": {
+							"label": "Confirmar contrasenya"
+						}
+					}
+				}
+			},
+			"login": {
+				"title": "Benvingut de nou a Checkmate!",
+				"subtitle": "Inicia sessió per continuar",
+				"submit": "Iniciar sessió",
+				"links": {
+					"forgotPassword": {
+						"text": "Has oblidat la contrasenya?",
+						"linkText": "Restablir contrasenya"
+					},
+					"register": {
+						"text": "No tens un compte?",
+						"linkText": "Registra't aquí"
+					}
+				}
+			},
+			"register": {
+				"title": "Benvingut a Checkmate!",
+				"subtitle": "Registra't per començar",
+				"form": {
+					"option": {
+						"setupToken": {
+							"label": "Testimoni de configuració",
+							"placeholder": "El valor de SETUP_TOKEN definit al servidor"
+						}
+					}
+				},
+				"setupNotice": "Aquesta pàgina només és accessible durant la configuració inicial. Un cop registrat el superadministrador, els usuaris addicionals es poden convidar des de la configuració de l'equip.",
+				"submit": "Registrar"
+			},
+			"forgotPassword": {
+				"title": "Has oblidat la teva contrasenya?",
+				"subtitle": "No et preocupis, t'enviarem instruccions per restablir-la.",
+				"submit": "Sol·licitar recuperació",
+				"links": {
+					"login": {
+						"text": "Torna a",
+						"linkText": "iniciar sessió"
+					}
+				}
+			},
+			"setNewPassword": {
+				"title": "Restableix la teva contrasenya",
+				"subtitle": "La teva nova contrasenya ha de ser diferent de les contrasenyes usades anteriorment."
+			}
+		},
+		"checks": {
+			"fallback": {
+				"title": "Encara no hi ha comprovacions",
+				"description": "Un cop creïs un monitor, cada sonda d'estat i temps de resposta apareixerà aquí com a comprovació."
+			},
+			"selects": {
+				"monitor": {
+					"all": "Tots els monitors"
+				},
+				"status": {
+					"all": "Tots",
+					"down": "Caigut",
+					"up": "En línia",
+					"degraded": "Sortida degradada"
+				}
+			},
+			"table": {
+				"empty": "Cap comprovació caiguda en aquest interval de temps",
+				"egressDegraded": "Sortida degradada",
+				"headers": {
+					"statusCode": "Codi d'estat",
+					"location": "Ubicació"
+				}
+			},
+			"header": {
+				"title": "Comprovacions",
+				"description": "Cada sonda que Checkmate executa contra els teus monitors apareix aquí, amb codi d'estat i temps de resposta."
+			}
+		},
+		"common": {
+			"monitors": {
+				"actions": {
+					"configure": "Configurar",
+					"delete": "Eliminar",
+					"generateToken": "Generar token",
+					"details": "Detalls",
+					"incidents": "Incidents",
+					"inviteMember": "Convidar membre",
+					"openSite": "Obrir lloc",
+					"pause": "Pausar",
+					"resume": "Reprendre",
+					"addToGroup": "Afegeix al grup",
+					"moveToGroup": "Mou al grup",
+					"removeFromGroup": "Treu del grup",
+					"bulkSelected_one": "{{count}} monitor seleccionat",
+					"bulkSelected_other": "{{count}} monitors seleccionats",
+					"selectAll": "Selecciona tots els monitors",
+					"selectMonitor": "Selecciona {{name}}"
+				},
+				"statBoxes": {
+					"activeFor": "Actiu des de",
+					"checkingEvery": "Comprovació cada {{interval}}",
+					"certificateExpiry": "Caducitat del certificat",
+					"domainExpiry": "Caducitat del domini",
+					"lastCheck": "Última comprovació",
+					"lastResponseTime": "Últim temps de resposta",
+					"serviceIsDown": "El servei és caigut"
+				},
+				"status": {
+					"down": "caigut",
+					"breached": "llindar superat",
+					"initializing": "inicialitzant",
+					"maintenance": "manteniment",
+					"paused": "pausat",
+					"total": "total",
+					"up": "en línia",
+					"degraded": "sortida degradada"
+				},
+				"monitorTypes": {
+					"optionDocker": "Docker",
+					"optionGame": "Joc",
+					"optionHttp": "HTTP(S)",
+					"optionPing": "Ping",
+					"optionPort": "Port",
+					"optionPagespeed": "PageSpeed",
+					"optionHardware": "Infraestructura",
+					"optionGrpc": "gRPC",
+					"optionWebSocket": "WebSocket",
+					"optionDns": "DNS",
+					"optionHeartbeat": "Heartbeat"
+				},
+				"bulkPause": {
+					"alreadyPaused_one": "El monitor seleccionat ja està pausat",
+					"alreadyPaused_other": "Tots els monitors seleccionats ja estan pausats",
+					"alreadyRunning_one": "El monitor seleccionat ja s'està executant",
+					"alreadyRunning_other": "Tots els monitors seleccionats ja s'estan executant",
+					"paused_one": "{{count}} monitor pausat",
+					"paused_other": "{{count}} monitors pausats",
+					"resumed_one": "{{count}} monitor reprès",
+					"resumed_other": "{{count}} monitors represos",
+					"partialFailure": "S'han actualitzat {{successCount}} monitors, però {{failedCount}} han fallat en sincronitzar-se amb la cua de tasques"
+				},
+				"groups": {
+					"ungrouped": "Sense grup",
+					"monitorCount_one": "{{count}} monitor",
+					"monitorCount_other": "{{count}} monitors",
+					"headline": {
+						"allUp": "Tots actius",
+						"down": "{{count}} caiguts",
+						"breached": "{{count}} amb llindar superat",
+						"checking": "Comprovant",
+						"maintenance": "En manteniment",
+						"paused": "En pausa",
+						"partlyPaused": "Parcialment en pausa"
+					},
+					"counts": {
+						"up": "actius",
+						"down": "caiguts",
+						"breached": "llindar superat",
+						"paused": "en pausa",
+						"initializing": "inicialitzant",
+						"maintenance": "en manteniment"
+					}
+				}
+			}
+		},
+		"createMonitor": {
+			"form": {
+				"advanced": {
+					"description": "Configuració opcional per a casos d'ús avançats",
+					"option": {
+						"method": {
+							"label": "Mètode de sol·licitud",
+							"description": {
+								"GET": "GET obté la resposta completa, inclòs el cos. Admet completament la coincidència avançada",
+								"HEAD": "HEAD només obté les capçaleres de la resposta per reduir la càrrega a la destinació. Admet la coincidència per codi d'estat, però no la coincidència avançada, ja que no hi ha cos."
+							}
+						},
+						"advancedMatching": {
+							"label": "Usar coincidència avançada"
+						},
+						"expectedValue": {
+							"label": "Valor esperat"
+						},
+						"jsonPath": {
+							"description": "Aquesta expressió s'avaluarà contra les dades JSON de resposta i el resultat s'usarà per coincidir amb el valor esperat. Vegeu <jmesLink>jmespath.org</jmesLink> per a la documentació del llenguatge de consulta.",
+							"label": "Expressió JSONPath"
+						},
+						"matchMethod": {
+							"label": "Mètode de coincidència",
+							"equal": "Igual",
+							"include": "Inclou",
+							"regex": "Regex"
+						},
+						"customUpCodes": {
+							"label": "Codis d'estat acceptats",
+							"description": "Afegeix els codis que no siguin 2xx i que també s'hagin de considerar correctes."
+						}
+					},
+					"title": "Configuració avançada"
+				},
+				"frequency": {
+					"description": "Amb quina freqüència voleu comprovar l'estat d'aquest monitor?",
+					"customHint": "No és a la llista? Escriu qualsevol número i tria segons, minuts, hores o dies.",
+					"option": {
+						"frequency": {
+							"label": "Freqüència de comprovació",
+							"value": {
+								"fifteenMinutes": "15 minuts",
+								"fifteenSeconds": "15 segons",
+								"fiveMinutes": "5 minuts",
+								"fourMinutes": "4 minuts",
+								"oneMinute": "1 minut",
+								"tenMinutes": "10 minuts",
+								"thirtyMinutes": "30 minuts",
+								"thirtySeconds": "30 segons",
+								"threeMinutes": "3 minuts",
+								"twoMinutes": "2 minuts"
+							}
+						}
+					},
+					"heartbeat": {
+						"title": "Finestra d'alerta",
+						"description": "Quant de temps cal esperar un ping abans de marcar aquest monitor com a caigut?",
+						"label": "Alerta si no hi ha ping durant",
+						"hint": "Tria la planificació de la tasca més un marge, p. ex. 65 minuts per a una tasca horària."
+					},
+					"title": "Freqüència de comprovació"
+				},
+				"general": {
+					"url": {
+						"alert": "Les properes comprovacions faran servir la nova URL. Les dades històriques d'aquest monitor es conserven, però es van recollir amb la URL anterior."
+					},
+					"option": {
+						"host": {
+							"label": "Host",
+							"placeholder": "192.168.1.100 o example.com"
+						},
+						"name": {
+							"label": "Nom de visualització",
+							"placeholder": "p. ex. El meu lloc web"
+						},
+						"secret": {
+							"label": "Secret d'autorització",
+							"placeholder": "Introdueix la teva clau secreta"
+						},
+						"url": {
+							"label": "URL",
+							"placeholder": "https://www.google.com"
+						},
+						"proxyMode": {
+							"label": "Proxy",
+							"value": {
+								"inheritDirect": "Predeterminat (connexió directa)",
+								"inheritGlobal": "Predeterminat ({{name}})",
+								"none": "No fer servir mai un proxy",
+								"custom": "Proxy personalitzat"
+							},
+							"description": {
+								"inheritDirect": "No hi ha cap proxy global configurat, es connecta directament. Si més endavant es configura un proxy global, aquest monitor el farà servir.",
+								"inheritGlobal": "Fes servir la configuració de proxy global",
+								"none": "Sempre es connecta directament, encara que més endavant s'activi un proxy global.",
+								"custom": "Encamina les comprovacions d'aquest monitor a través d'un proxy concret. Substitueix el proxy global"
+							}
+						},
+						"proxy": {
+							"label": "Servidor proxy"
+						},
+						"game": {
+							"label": "Escull el joc",
+							"placeholder": "Selecciona un joc"
+						},
+						"port": {
+							"label": "Port a monitorar",
+							"placeholder": 80
+						},
+						"grpcServiceName": {
+							"label": "Nom del servei",
+							"placeholder": "p. ex. my.service.v1 (deixeu buit per a la salut general)"
+						},
+						"wsUrl": {
+							"label": "URL de WebSocket",
+							"placeholder": "wss://example.com/socket"
+						},
+						"captureUrl": {
+							"label": "Endpoint de captura",
+							"placeholder": "http://192.168.1.10:5001/api/v1/metrics"
+						},
+						"dnsRecordType": {
+							"label": "Tipus de registre DNS",
+							"value": {
+								"A": "A",
+								"AAAA": "AAAA",
+								"CNAME": "CNAME",
+								"MX": "MX",
+								"NS": "NS",
+								"TXT": "TXT"
+							}
+						},
+						"dnsServer": {
+							"label": "Servidor DNS",
+							"placeholder": "8.8.8.8"
+						},
+						"strategy": {
+							"desktop": "Escriptori",
+							"label": "Estratègia",
+							"mobile": "Mòbil"
+						},
+						"dockerHost": {
+							"label": "Amfitrió Docker",
+							"placeholder": "unix:///var/run/docker.sock"
+						}
+					},
+					"title": "Configuració general",
+					"description": {
+						"http": "Introdueix la URL o IP a monitorar (p. ex., https://example.com/ o 192.168.1.100) i afegeix un nom de visualització clar que aparegui al tauler.",
+						"ping": "Introdueix l'adreça IP o el nom d'host per fer ping (p. ex., 192.168.1.100 o example.com) i afegeix un nom de visualització clar que aparegui al tauler.",
+						"port": "Introdueix la URL o IP del servidor, el número de port i un nom de visualització clar que aparegui al tauler.",
+						"docker": "Introdueix el nom o ID del contenidor Docker. Pots usar el nom del contenidor (p. ex., my-app) o l'ID del contenidor (ID complet de 64 caràcters o ID curt).",
+						"game": "Introdueix l'adreça IP o el nom d'host i el número de port per fer ping (p. ex., 192.168.1.100 o example.com) i escull el tipus de joc. Alguns jocs requereixen activar les consultes del servidor al seu fitxer de configuració — consulta la documentació del teu servidor de joc. Consulta la <gamedigLink>llista de jocs admesos</gamedigLink> per obtenir detalls del protocol.",
+						"pagespeed": "Fes un seguiment del rendiment de càrrega de pàgina, Core Web Vitals i puntuacions d'optimització del teu lloc web.",
+						"grpc": "Introdueix el nom d'host i el port del servidor gRPC, opcionalment especifica un nom de servei per a la comprovació de salut, i afegeix un nom de visualització.",
+						"websocket": "Introdueix la URL de WebSocket a monitorar (p. ex., wss://example.com/socket) i afegeix un nom de visualització.",
+						"hardware": "Monitoritza l'ús de CPU, memòria, disc i temperatura per a la teva infraestructura. La URL de l'endpoint de captura ha d'incloure la ruta completa /api/v1/metrics (p. ex., http://192.168.1.10:5001/api/v1/metrics). Per al secret d'autorització, enganxa només la cadena del token — no incloguis 'Bearer'.",
+						"dns": "Monitoritza si un servidor DNS específic respon.",
+						"heartbeat": "Afegeix un nom visible clar que aparegui al tauler. L'URL de ping es mostra a la pàgina de detalls del monitor després de desar."
+					},
+					"heartbeatAutoCreate": "Les tasques també poden crear monitors de heartbeat per si soles: afegeix <code>?create=true</code> a l'URL de ping."
+				},
+				"headers": {
+					"title": "Capçaleres de la sol·licitud",
+					"description": "Capçaleres personalitzades que s'envien amb cada sol·licitud d'aquest monitor. Es descarten si la sol·licitud es redirigeix a un origen diferent, així que utilitzeu l'URL final.",
+					"option": {
+						"name": {
+							"placeholder": "Nom de la capçalera"
+						},
+						"value": {
+							"placeholder": "Valor de la capçalera",
+							"stored": "Desat, deixa-ho en blanc per mantenir-lo"
+						},
+						"addButton": "Afegeix una capçalera",
+						"removeAriaLabel": "Elimina la capçalera"
+					}
+				},
+				"ignoreTls": {
+					"description": "Configura la validació del certificat TLS/SSL per a connexions HTTPS.",
+					"option": {
+						"tls": {
+							"label": "Ignorar errors TLS/SSL"
+						}
+					},
+					"title": "Configuració TLS/SSL"
+				},
+				"incidents": {
+					"description": "S'usa una finestra lliscant per determinar quan un monitor cau. L'estat d'un monitor només canviarà quan el percentatge de comprovacions a la finestra lliscant arribi al valor especificat.",
+					"option": {
+						"checks": {
+							"label": "Nombre de comprovacions a la finestra lliscant"
+						},
+						"percentage": {
+							"label": "Quin percentatge de comprovacions a la finestra lliscant fallen/réïxen abans que canviï l'estat del monitor?"
+						}
+					},
+					"title": "Incidents"
+				},
+				"notifications": {
+					"description": "Selecciona els canals de notificació que vols usar",
+					"title": "Notificacions"
+				},
+				"tags": {
+					"description": "Selecciona les etiquetes que vols aplicar a aquest monitor",
+					"title": "Etiquetes"
+				},
+				"type": {
+					"description": "Selecciona el tipus de comprovació a realitzar",
+					"optionDockerDescription": "Usa Docker per monitorar si un contenidor s'executa.",
+					"optionGameDescription": "Monitoritza si un servidor de joc específic està en línia.",
+					"optionGrpcDescription": "Monitoritza serveis gRPC usant el protocol estàndard de comprovació de salut.",
+					"optionWebSocketDescription": "Monitoritza endpoints de WebSocket per a la salut de la connexió i el temps de resposta.",
+					"optionHttpDescription": "Usa HTTP(S) per monitorar el teu lloc web o endpoint d'API.",
+					"optionPingDescription": "Usa ICMP Ping per monitorar si un servidor és en línia.",
+					"optionPortDescription": "Monitoritza si un port específic d'un servidor és obert.",
+					"title": "Tipus",
+					"optionDnsDescription": "Monitoritza si un servidor DNS específic respon.",
+					"optionHeartbeatDescription": "Rep una alerta quan una tasca cron o programada deixi de donar senyals."
+				},
+				"thresholds": {
+					"title": "Llindars d'alerta",
+					"description": "Defineix els llindars als quals s'han de desencadenar alertes per a aquest monitor de maquinari.",
+					"option": {
+						"cpuThreshold": {
+							"label": "Llindar d'alerta de CPU (%)"
+						},
+						"memoryThreshold": {
+							"label": "Llindar d'alerta de memòria (%)"
+						},
+						"diskThreshold": {
+							"label": "Llindar d'alerta de disc (%)"
+						},
+						"tempThreshold": {
+							"label": "Llindar d'alerta de temperatura (°C)"
+						}
+					}
+				},
+				"geoChecks": {
+					"title": "Comprovacions geodistribuïdes",
+					"description": "Executa comprovacions des de múltiples ubicacions geogràfiques per monitorar la disponibilitat i el rendiment globals.",
+					"option": {
+						"enabled": {
+							"label": "Activar comprovacions geodistribuïdes"
+						},
+						"locations": {
+							"label": "Ubicacions",
+							"placeholder": "Selecciona ubicacions",
+							"options": {
+								"EU": "Europa",
+								"NA": "Amèrica del Nord",
+								"AS": "Àsia",
+								"SA": "Amèrica del Sud",
+								"AF": "Àfrica",
+								"OC": "Oceania"
+							}
+						},
+						"interval": {
+							"label": "Interval de comprovació",
+							"value": {
+								"fiveMinutes": "5 minuts",
+								"tenMinutes": "10 minuts",
+								"fifteenMinutes": "15 minuts",
+								"thirtyMinutes": "30 minuts"
+							}
+						}
+					}
+				},
+				"stats": {
+					"title": "Historial del monitor",
+					"description": "Neteja tot l'historial de monitoratge i les estadístiques del teu equip. Aquesta acció és irreversible.",
+					"buttonText": "Netejar totes les estadístiques",
+					"dialog": {
+						"title": "Netejar tot l'historial de monitoratge?",
+						"description": "Això eliminarà permanentment tot l'historial de monitoratge, les estadístiques i les dades de comprovació del teu equip. Aquesta acció no es pot desfer.",
+						"confirm": "Sí, netejar totes les estadístiques"
+					}
+				},
+				"dockerLogs": {
+					"title": "Registres dels contenidors",
+					"description": "Recull a cada comprovació les línies de registre més recents de tots els contenidors d'aquest amfitrió. Els registres es conserven 7 dies. Deixeu aquesta opció desactivada en amfitrions amb contenidors molt xerraires per estalviar espai a la base de dades.",
+					"option": {
+						"enabled": {
+							"label": "Recull els registres dels contenidors"
+						}
+					}
+				},
+				"dockerAlerts": {
+					"title": "Alertes dels contenidors",
+					"description": "Marca aquest amfitrió com a degradat mentre algun dels seus contenidors estigui aturat o falli la comprovació de salut, i notifica el canvi. Els contenidors que acaben amb el codi 0 no compten com aturats. Capture no informa dels codis de sortida, així que en amfitrions amb Capture compta qualsevol contenidor aturat.",
+					"option": {
+						"onStopped": {
+							"label": "Avisa quan un contenidor estigui aturat"
+						},
+						"onUnhealthy": {
+							"label": "Avisa quan un contenidor no estigui sa"
+						}
+					}
+				},
+				"dockerTls": {
+					"title": "Credencials TLS",
+					"description": "Es connecta a un dimoni de Docker remot mitjançant TLS mutu. Enganxeu els fitxers PEM que passaríeu a docker --tlsverify. La clau del client es xifra abans de desar-se i no es torna a mostrar.",
+					"option": {
+						"ca": {
+							"label": "Certificat de la CA",
+							"placeholder": "-----BEGIN CERTIFICATE-----"
+						},
+						"cert": {
+							"label": "Certificat del client",
+							"placeholder": "-----BEGIN CERTIFICATE-----"
+						},
+						"key": {
+							"label": "Clau del client",
+							"placeholder": "-----BEGIN PRIVATE KEY-----"
+						},
+						"ignoreTls": {
+							"label": "Ignora els errors de TLS/SSL",
+							"description": "Omet la verificació del certificat del dimoni, de manera que el certificat de la CA passa a ser opcional. El certificat i la clau del client continuen sent obligatoris perquè el dimoni els verifica."
+						},
+						"useTls": {
+							"label": "Utilitza TLS",
+							"plainWarning": "Sense TLS, Checkmate es connecta per TCP sense xifrar (port per defecte 2375). La connexió no està xifrada ni autenticada, així que utilitza-la només en una xarxa de confiança."
+						}
+					}
+				},
+				"heartbeatSlug": {
+					"label": "Slug",
+					"hint": "Identifica aquest monitor a l'URL de ping. Lletres minúscules, números i guions.",
+					"editAlert": "Canviar l'slug canvia l'URL de ping. Les tasques que fan servir l'URL actual deixaran de funcionar."
+				},
+				"group": {
+					"title": "Grup",
+					"description": "Posa aquest monitor en un grup per mostrar-lo en una secció pròpia de la llista de monitors. Els grups es creen a Configuració. Deixa-ho buit per no assignar cap grup.",
+					"option": {
+						"name": {
+							"label": "Grup",
+							"placeholder": "Tria un grup"
+						}
+					}
+				}
+			}
+		},
+		"editUser": {
+			"form": {
+				"roles": {
+					"title": "Rols",
+					"description": "Assigna rols a l'usuari. Es poden seleccionar múltiples rols."
+				}
+			},
+			"dialog": {
+				"removeUser": {
+					"title": "Eliminar usuari",
+					"content": "Esteu segur que voleu eliminar {{name}} del vostre equip? Aquesta acció no es pot desfer."
+				}
+			}
+		},
+		"incidents": {
+			"fallback": {
+				"title": "Cap incident — tots els sistemes sans",
+				"description": "Quan un monitor cau o es recupera, l'incident apareixerà aquí amb el moment, els detalls del monitor i l'historial de resolució."
+			},
+			"dialog": {
+				"resolveIncident": {
+					"title": "Resoldre incident",
+					"option": {
+						"comment": {
+							"label": "Comentari (opcional)",
+							"placeholder": "Afegeix un comentari sobre la resolució..."
+						}
+					}
+				},
+				"details": {
+					"analysis": "Anàlisi de l'incident",
+					"comment": "Comentari:",
+					"detailsLabel": "Detalls",
+					"downtime": "Temps d'inactivitat:",
+					"message": "Missatge:",
+					"monitor": "Monitor:",
+					"overview": "Visió general",
+					"resolutionDetails": "Detalls de la resolució",
+					"resolutionType": "Tipus:",
+					"resolutionTypes": {
+						"automatic": "Automàtica",
+						"manual": "Manual"
+					},
+					"resolve": "Resoldre incident",
+					"resolvedAt": "Resolt el:",
+					"resolvedBy": "Resolt per:",
+					"startedAt": "Iniciat el:",
+					"status": "Estat:",
+					"statusCode": "Codi d'estat:",
+					"timeline": "Línia de temps",
+					"title": "Detalls de l'incident",
+					"url": "URL:"
+				}
+			},
+			"filters": {
+				"allMonitors": "Tots els monitors",
+				"monitor": "Monitor",
+				"resolutionType": "Tipus de resolució",
+				"resolutionTypes": {
+					"manual": "Manual",
+					"automatic": "Automàtica",
+					"all": "Tots"
+				}
+			},
+			"summaryCard": {
+				"activeIncidents": {
+					"title": "Incidents actius",
+					"active_zero": "Cap incident actiu",
+					"active_one": "{{count}} incident actiu",
+					"active_other": "{{count}} incidents actius"
+				},
+				"incidentStats": {
+					"avgResolutionTime": "Temps de resolució mitjà",
+					"mostAffectedMonitor": "Monitor més afectat",
+					"title": "Estadístiques d'incidents",
+					"totalIncidents": "Total d'incidents"
+				},
+				"latestIncidents": {
+					"title": "Darrers incidents"
+				}
+			},
+			"table": {
+				"actions": {
+					"details": "Detalls",
+					"goToMonitor": "Anar al monitor",
+					"resolveManually": "Resoldre manualment"
+				},
+				"activeIncidents": "Incidents actius",
+				"headers": {
+					"endTime": "Hora de fi",
+					"resolutionType": "Tipus de resolució",
+					"startTime": "Hora d'inici",
+					"statusCode": "Codi d'estat"
+				},
+				"resolvedIncidents": "Incidents resolts",
+				"status": {
+					"active": "Actiu",
+					"resolved": "Resolt"
+				}
+			},
+			"header": {
+				"title": "Incidents",
+				"description": "Quan els monitors cauen o es recuperen, els incidents apareixen aquí amb el moment, els detalls del monitor i l'historial de resolució."
+			}
+		},
+		"infrastructure": {
+			"charts": {
+				"labels": {
+					"disk": "Ús de disc",
+					"loopbackOnlyNotice": "Capture només veu interfícies de xarxa del contenidor i cap no transporta trànsit real. És normal quan Capture s'executa dins d'un contenidor que només pot observar el seu propi espai de noms de xarxa — les interfícies amb noms de tipus host (eth0, ens3) són les interfícies virtuals del contenidor, no les de l'amfitrió. Executa Capture directament a l'amfitrió per veure l'activitat de xarxa real.",
+					"temp": "Temperatura",
+					"sensor": "Sensor {{number}}",
+					"available": "Disponible"
+				}
+			},
+			"disks": {
+				"inodeUsage": "Ús d'inodes",
+				"space": "Espai",
+				"inodes": "Inodes",
+				"throughput": "Velocitat de lectura i escriptura",
+				"queueDepth": "Profunditat de la cua d'E/S",
+				"read": "Lectura",
+				"write": "Escriptura"
+			},
+			"network": {
+				"throughput": "Rendiment",
+				"packets": "Paquets per segon",
+				"errors": "Errors i descarts",
+				"sent": "Enviat",
+				"received": "Rebut",
+				"errIn": "Errors d'entrada",
+				"errOut": "Errors de sortida",
+				"dropIn": "Descarts d'entrada",
+				"dropOut": "Descarts de sortida",
+				"fifoIn": "Errors FIFO d'entrada",
+				"fifoOut": "Errors FIFO de sortida"
+			},
+			"raid": {
+				"state": "Estat",
+				"level": "Nivell",
+				"disks": "Discs",
+				"degradedDisks": "Discs degradats",
+				"syncAction": "Acció de sincronització",
+				"syncProgress": "Progrés de la sincronització",
+				"member": "Membre",
+				"time": "Hora"
+			},
+			"agentErrors": {
+				"title": "Valors que l'agent no ha pogut llegir"
+			},
+			"gauges": {
+				"cpu": {
+					"lowerLabel": "Freqüència màxima",
+					"title": "Ús de CPU",
+					"upperLabel": "Freqüència actual"
+				},
+				"disk": {
+					"lowerLabel": "Lliure",
+					"upperLabel": "Usat"
+				},
+				"memory": {
+					"title": "Ús de memòria",
+					"upperLabel": "Usada"
+				}
+			},
+			"statBoxes": {
+				"cpuFrequency": "Freqüència de CPU",
+				"cpuLogical": "CPU (lògica)",
+				"cpuPhysical": "CPU (física)",
+				"memory": "Memòria",
+				"os": "SO",
+				"host": "Amfitrió",
+				"kernel": "Nucli",
+				"agent": "Agent",
+				"maxFrequency": "Freqüència màxima"
+			},
+			"table": {
+				"headers": {
+					"cpu": "CPU",
+					"disk": "Disc",
+					"memory": "Memòria"
+				}
+			},
+			"tabs": {
+				"labels": {
+					"network": "Xarxa",
+					"overview": "Visió general",
+					"disks": "Discs",
+					"raid": "RAID"
+				}
+			},
+			"fallback": {
+				"actionButton": "Crear un monitor",
+				"description": "Fes un seguiment del rendiment del servidor, identifica colls d'ampolla i garanteix la fiabilitat amb monitoratge d'infraestructura en temps real.",
+				"title": "Encara no hi ha monitors d'infraestructura"
+			},
+			"header": {
+				"title": "Monitors d'infraestructura",
+				"description": "Fes un seguiment del rendiment del servidor, identifica colls d'ampolla i garanteix la fiabilitat amb monitoratge d'infraestructura en temps real."
+			}
+		},
+		"apiKeys": {
+			"fallback": {
+				"title": "Encara no hi ha claus d'API",
+				"description": "Creeu una clau d'API perquè una altra eina, com ara Home Assistant, pugui llegir o gestionar aquest Checkmate.",
+				"actionButton": "Crea una clau d'API"
+			},
+			"table": {
+				"headers": {
+					"access": "Accés",
+					"created": "Creada",
+					"lastUsed": "Últim ús",
+					"expires": "Caduca"
+				},
+				"never": "Mai"
+			},
+			"access": {
+				"read": {
+					"label": "Només lectura",
+					"description": "Pot veure i no canvia res."
+				},
+				"readWrite": {
+					"label": "Lectura i escriptura",
+					"description": "També pot crear, canviar i eliminar."
+				}
+			},
+			"role": {
+				"user": {
+					"description": "Veu el que veu qualsevol membre de l'equip: monitors, comprovacions, incidents, finestres de manteniment, canals de notificació, pàgines d'estat i etiquetes."
+				},
+				"admin": {
+					"description": "També veu el que només veuen els administradors: diagnòstics del servidor, registres de contenidors Docker i l'exportació de monitors, que conté secrets dels monitors. Cal per canviar qualsevol cosa."
+				}
+			},
+			"form": {
+				"name": {
+					"title": "Nom",
+					"description": "Un nom per reconèixer aquesta clau, com ara l'eina que la fa servir.",
+					"optionName": "Nom",
+					"placeholder": "Home Assistant"
+				},
+				"access": {
+					"title": "Abast",
+					"description": "Si aquesta clau només pot llegir o també pot fer canvis."
+				},
+				"role": {
+					"title": "Rol",
+					"description": "La vista que té aquesta clau."
+				}
+			},
+			"created": {
+				"title": "La vostra nova clau d'API",
+				"description": "Feu servir aquesta clau com a token bearer en les peticions a l'API de Checkmate.",
+				"keyLabel": "Clau d'API",
+				"copyNow": "Copieu aquesta clau ara. Es mostra una sola vegada i no es pot tornar a llegir.",
+				"done": "Fet"
+			},
+			"mcp": {
+				"title": "Connecta un agent d'IA",
+				"descriptionWithKey": "Podeu connectar un agent d'IA mitjançant el nostre servidor MCP. Copieu la configuració per al vostre agent; ja inclou aquesta clau.",
+				"descriptionWithoutKey": "Podeu connectar un agent d'IA mitjançant el nostre servidor MCP. Copieu la configuració per al vostre agent. Si no vau desar la clau d'API, creeu-ne una de nova.",
+				"urlLabel": "URL del servidor MCP",
+				"claudeCodeLabel": "Claude Code: executeu aquesta ordre",
+				"codexLabel": "Codex: afegiu això a ~/.codex/config.toml",
+				"enable": {
+					"title": "Servidor MCP",
+					"description": "Permet que agents d'IA com Claude llegeixin i gestionin els teus monitors. Cada agent es connecta amb una clau API."
+				}
+			},
+			"delete": {
+				"description": "Tot el que faci servir aquesta clau deixarà de funcionar immediatament. Això no es pot desfer."
+			}
+		},
+		"tags": {
+			"header": {
+				"title": "Etiquetes",
+				"description": "Organitza els teus monitors amb etiquetes"
+			},
+			"fallback": {
+				"title": "Encara no hi ha etiquetes",
+				"description": "Organitza els teus monitors amb etiquetes. Un cop creïs una etiqueta i l'assignis a un monitor, podràs filtrar-hi a tota l'aplicació i veure'n els detalls aquí.",
+				"actionButton": "Crear una etiqueta"
+			},
+			"table": {
+				"headers": {
+					"color": "Color",
+					"appearance": "Aparença"
+				}
+			},
+			"form": {
+				"name": {
+					"title": "Nom de l'etiqueta",
+					"description": "Tria un nom per a l'etiqueta",
+					"optionName": "Nom de l'etiqueta",
+					"placeholder": "p. ex. Grup 1"
+				},
+				"color": {
+					"title": "Color de l'etiqueta",
+					"description": "Tria un color per a l'etiqueta",
+					"optionName": "Color de l'etiqueta",
+					"placeholder": "p. ex. #13715B"
+				}
+			}
+		},
+		"groups": {
+			"fallback": {
+				"title": "Encara no hi ha grups",
+				"description": "Els grups mostren junts els monitors relacionats a les llistes de monitors, cada grup en la seva pròpia targeta. Crea un grup aquí i després tria'l en un monitor.",
+				"actionButton": "Crea un grup"
+			},
+			"actions": {
+				"rename": "Canvia el nom"
+			},
+			"form": {
+				"name": {
+					"title": "Nom del grup",
+					"description": "Tria un nom per al grup. Un monitor pot estar en un sol grup.",
+					"optionName": "Nom del grup",
+					"placeholder": "p. ex. Llocs web"
+				}
+			},
+			"delete": {
+				"title": "Vols eliminar el grup {{name}}?",
+				"description": "Els seus monitors es conserven i deixen d'estar en un grup. Aquesta acció no es pot desfer."
+			}
+		},
+		"logs": {
+			"fallback": {
+				"title": "Encara no hi ha registres",
+				"description": "L'activitat del servidor, els avisos i els errors apareixeran aquí mentre s'executa Checkmate."
+			},
+			"queueFallback": {
+				"title": "Cap feina a la cua",
+				"description": "Les comprovacions de monitor que estan programades o en execució apareixeran aquí. Una cua buida significa que tot és al dia."
+			},
+			"tabs": {
+				"diagnostics": "Diagnòstics",
+				"logs": "Registres",
+				"queue": "Cua de feines"
+			},
+			"logLevelSelect": {
+				"label": "Nivell de registre"
+			},
+			"workers": "Treballadors",
+			"workersExplainers": "Mostra els processos treballadors. Els ID dels treballadors estan truncats; passa el cursor per sobre per veure l'ID complet",
+			"jobQueue": "Cua de feines",
+			"jobQueueExplainer": "<highlight>Les files ressaltades</highlight> són feines que s'estan processant per un treballador.",
+			"failedJobs": "Feines fallides",
+			"failedJobsExplainer": "Fallades recents per monitor — darrera vegada de fallada, recompte de fallades i el motiu.",
+			"noLogs": "No s'han trobat registres",
+			"metrics": {
+				"jobs": "Feines",
+				"activeJobs": "Feines actives",
+				"failingJobs": "Feines fallides",
+				"totalRuns": "Total d'execucions",
+				"totalFailures": "Total de fallades"
+			},
+			"diagnostics": {
+				"sections": {
+					"runtimeStats": {
+						"title": "Estadístiques d'execució",
+						"description": "Instantània del procés Node.js i de la màquina amfitriona. S'actualitza cada 5 segons."
+					},
+					"memoryCpu": {
+						"title": "Memòria i CPU",
+						"description": "Com el procés usa la seva memòria assignada i la CPU de l'amfitrió."
+					},
+					"mongoDBStats": {
+						"title": "Estadístiques de MongoDB",
+						"description": "Instantània de les mètriques de MongoDB"
+					},
+					"mongoDBCollectionStats": {
+						"title": "Estadístiques de col·leccions de MongoDB",
+						"description": "Estadístiques de les col·leccions de MongoDB"
+					}
+				},
+				"stats": {
+					"eventLoopDelay": "Retard del bucle d'esdeveniments",
+					"uptime": "Temps en funcionament",
+					"usedHeapSize": "Mida del heap usat",
+					"totalHeapSize": "Mida total del heap",
+					"osMemoryLimit": "Límit de memòria del SO"
+				},
+				"mongoDBStats": {
+					"readyState": "Estat de connexió",
+					"readsPerSecond": "Lectures/s",
+					"insertsPerSecond": "Insercions/s",
+					"updatesPerSecond": "Actualitzacions/s",
+					"deletesPerSecond": "Eliminacions/s",
+					"writesPerSecond": "Escriptures totals/s",
+					"host": "Host",
+					"port": "Port",
+					"dbName": "Nom de la base de dades",
+					"storageSize": "Mida d'emmagatzematge"
+				},
+				"mongoDBCollectionStats": {
+					"documents": "Documents: {{count}}",
+					"bucketCount": "Nombre de buckets: {{count}}",
+					"storageSize": "Mida d'emmagatzematge: {{size}}",
+					"indexSize": "Mida dels índexs: {{size}}",
+					"totalSize": "Mida total: {{size}}",
+					"dbUsageTooltip": "{{percentage}} % de l'emmagatzematge de la BD"
+				},
+				"gauges": {
+					"heapAllocation": "Assignació de heap",
+					"heapUsage": "Ús del heap",
+					"heapUtilization": "Utilització del heap",
+					"instantCpuUsage": "Ús de CPU",
+					"availableMemoryPercentage": "% de memòria disponible",
+					"allocatedPercentage": "% assignat",
+					"usedSPercentage": "% d'un nucli de CPU",
+					"total": "Total",
+					"used": "Usat"
+				}
+			},
+			"table": {
+				"headers": {
+					"host": "Host",
+					"processId": "ID del procés",
+					"workerId": "ID del treballador",
+					"workerMode": "Mode del treballador",
+					"lastSeenAt": "Vist per última vegada",
+					"timestamp": "Marca de temps",
+					"level": "Nivell",
+					"service": "Servei",
+					"monitorId": "ID del monitor",
+					"runCount": "Recompte d'execucions",
+					"failCount": "Recompte",
+					"nextScheduledAt": "Propera execució",
+					"lockedBy": "Bloquejat per",
+					"lastFinishedAt": "Darrera finalització",
+					"lastFailedAt": "Darrera fallada",
+					"failReason": "Motiu de la fallada",
+					"state": "Estat"
+				}
+			},
+			"header": {
+				"title": "Registres i cua",
+				"description": "Inspecciona els registres del servidor, la cua de feines del monitor i els diagnòstics d'execució en un sol lloc."
+			},
+			"details": {
+				"fields": "Camps",
+				"stack": "Traça de la pila"
+			}
+		},
+		"maintenanceWindow": {
+			"fallback": {
+				"actionButton": "Crear una finestra de manteniment",
+				"description": "Programa temps d'inactivitat planificat perquè les alertes s'evitin i el teu equip i usuaris sàpiguen què esperar.",
+				"title": "Cap finestra de manteniment programada"
+			},
+			"table": {
+				"headers": {
+					"nextWindow": "Propera finestra",
+					"repeat": "Repetició"
+				}
+			},
+			"form": {
+				"general": {
+					"title": "Configuració general",
+					"description": "Estableix un nom i opció de repetició per a la teva finestra de manteniment.",
+					"option": {
+						"name": {
+							"label": "Nom",
+							"placeholder": "p. ex. Manteniment setmanal"
+						},
+						"repeat": {
+							"label": "Repetició"
+						}
+					}
+				},
+				"startDate": {
+					"title": "Data d'inici",
+					"description": "Selecciona la data d'inici per a la teva finestra de manteniment.",
+					"option": {
+						"startDate": {
+							"label": "Data d'inici"
+						}
+					}
+				},
+				"startTime": {
+					"title": "Hora d'inici",
+					"description": "Estableix l'hora d'inici i la durada per a la teva finestra de manteniment. Tots els valors són en UTC.",
+					"option": {
+						"duration": {
+							"label": "Durada"
+						},
+						"startTime": {
+							"label": "Hora d'inici"
+						}
+					},
+					"monitors": {
+						"title": "Monitors",
+						"description": "Monitors als quals s'ha d'aplicar la finestra de manteniment",
+						"option": {
+							"addMonitors": {
+								"label": "Afegir monitors"
+							}
+						}
+					}
+				}
+			},
+			"header": {
+				"title": "Finestres de manteniment",
+				"description": "Programa temps d'inactivitat planificat perquè les alertes s'evitin i el teu equip i usuaris sàpiguen què esperar."
+			}
+		},
+		"notifications": {
+			"fallback": {
+				"actionButton": "Crear un canal",
+				"description": "Connecta Slack, Discord, correu electrònic, webhooks i més perquè les persones adequades s'assabentin dels incidents en el moment en què passen.",
+				"title": "Encara no hi ha canals de notificació"
+			},
+			"form": {
+				"accessToken": {
+					"optionAccessToken": "Token d'accés",
+					"placeholder": "syt_YWxleF9ob2xsaWRheQ_VmtScmV0U2VjcmV0S2V5_abc123"
+				},
+				"address": {
+					"description": "L'adreça on s'enviaran les notificacions.",
+					"optionAddress": "Adreça",
+					"placeholderEmail": "exemple@exemple.com",
+					"placeholderWebhook": "https://el-teu-servidor.com/webhook",
+					"title": "Adreça"
+				},
+				"homeServer": {
+					"optionHomeServer": "Servidor principal",
+					"placeholder": "example.com"
+				},
+				"matrix": {
+					"description": "Configura la connexió del teu servidor Matrix per a notificacions.",
+					"title": "Configuració de Matrix"
+				},
+				"notificationName": {
+					"description": "Un nom descriptiu per al canal de notificació",
+					"optionName": "Nom del canal",
+					"placeholder": "p. ex. Alertes de producció",
+					"title": "Nom del canal"
+				},
+				"pagerDuty": {
+					"description": "La teva clau d'integració PagerDuty per rebre alertes.",
+					"optionIntegrationKey": "Clau d'integració",
+					"placeholder": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6",
+					"title": "Clau d'integració"
+				},
+				"roomId": {
+					"optionRoomId": "ID de sala",
+					"placeholder": "!abcdefg:matrix.org"
+				},
+				"type": {
+					"description": "Selecciona el tipus de canal de notificació a crear.",
+					"optionType": "Tipus",
+					"title": "Tipus de canal",
+					"value": {
+						"email": "Correu electrònic",
+						"slack": "Slack",
+						"discord": "Discord",
+						"webhook": "Webhook",
+						"rocket_chat": "Rocket.Chat",
+						"mattermost": "Mattermost",
+						"pager_duty": "PagerDuty",
+						"matrix": "Matrix",
+						"teams": "Teams",
+						"telegram": "Telegram",
+						"pushover": "Pushover",
+						"signalgrid": "Signalgrid",
+						"twilio": "Twilio",
+						"ntfy": "ntfy"
+					}
+				},
+				"telegram": {
+					"title": "Configuració de Telegram",
+					"description": "Configura el teu bot de Telegram per enviar notificacions.",
+					"optionBotToken": "Token del bot",
+					"placeholderBotToken": "123456789:ABCdefGhIJKlmNoPQRsTUVwxyZ",
+					"optionChatId": "ID del xat",
+					"placeholderChatId": "-1001234567890",
+					"optionThreadId": "ID del tema (opcional)",
+					"placeholderThreadId": "42"
+				},
+				"pushover": {
+					"title": "Configuració de Pushover",
+					"description": "Configura Pushover per rebre notificacions push als teus dispositius.",
+					"optionAppToken": "Token de l'API de l'aplicació",
+					"placeholderAppToken": "azGDORePK8gMaC0QOYAMyEEuzJnyUi",
+					"optionUserKey": "Clau d'usuari",
+					"placeholderUserKey": "uQiRzpo4DXghDmr9QzzfQu27cmVRsG"
+				},
+				"signalgrid": {
+					"title": "Configuració de Signalgrid",
+					"description": "Configura Signalgrid per rebre notificacions push als teus dispositius.",
+					"optionClientKey": "Clau del client",
+					"placeholderClientKey": "La teva clau de client de Signalgrid",
+					"optionChannel": "Canal",
+					"placeholderChannel": "El teu canal de Signalgrid"
+				},
+				"twilio": {
+					"title": "Configuració de SMS de Twilio",
+					"description": "Configura Twilio per enviar notificacions SMS a un número de telèfon.",
+					"optionAccountSid": "SID del compte",
+					"placeholderAccountSid": "ACxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+					"optionAuthToken": "Token d'autenticació",
+					"placeholderAuthToken": "el_teu_token_auth",
+					"optionFromNumber": "Número d'origen (Twilio)",
+					"placeholderFromNumber": "+34931234567",
+					"optionToNumber": "Número de destinació (receptor)",
+					"placeholderToNumber": "+34939876543"
+				},
+				"ntfy": {
+					"title": "Configuració de ntfy",
+					"description": "Configura un servidor i un tema de ntfy per a les notificacions push.",
+					"optionServerUrl": "URL del servidor",
+					"placeholderServerUrl": "https://ntfy.sh",
+					"optionTopic": "Tema",
+					"placeholderTopic": "checkmate-alerts"
+				}
+			},
+			"table": {
+				"headers": {
+					"destination": "Destinació"
+				}
+			},
+			"header": {
+				"title": "Notificacions",
+				"description": "Connecta Slack, Discord, correu electrònic, webhooks i més perquè les persones adequades s'assabentin dels incidents en el moment en què passen."
+			}
+		},
+		"pageSpeed": {
+			"charts": {
+				"common": {
+					"cls": "Canvi acumulat de maquetació (CLS)",
+					"fcp": "Primera pintura amb contingut (FCP)",
+					"lcp": "Pintura amb contingut més gran (LCP)",
+					"si": "Índex de velocitat (SI)",
+					"tbt": "Temps total de bloqueig (TBT)"
+				},
+				"legend": {
+					"title": "Informe de PageSpeed",
+					"weight": "Pes"
+				},
+				"pie": {
+					"title": "Informe de rendiment"
+				}
+			},
+			"table": {
+				"headers": {
+					"pageSpeedScore": "Puntuació de PageSpeed"
+				}
+			},
+			"fallback": {
+				"actionButton": "Crear un monitor",
+				"description": "Fes un seguiment de les Core Web Vitals i les puntuacions de Lighthouse al llarg del temps per detectar regressions abans que els usuaris ho facin.",
+				"title": "Encara no hi ha monitors de PageSpeed"
+			},
+			"header": {
+				"title": "Monitors de PageSpeed",
+				"description": "Fes un seguiment de les Core Web Vitals i les puntuacions de Lighthouse al llarg del temps per detectar regressions abans que els usuaris ho facin."
+			},
+			"strategy": {
+				"desktop": "Escriptori",
+				"mobile": "Mòbil"
+			}
+		},
+		"settings": {
+			"tabs": {
+				"general": "General",
+				"monitoring": "Monitoratge",
+				"email": "Correu electrònic",
+				"integrations": "Integracions",
+				"tags": "Etiquetes",
+				"groups": "Grups",
+				"proxies": "Proxies",
+				"apiKeys": "Claus d'API",
+				"data": "Dades",
+				"connect": "Checkmate Connect"
+			},
+			"form": {
+				"timezone": {
+					"title": "Data i hora",
+					"description": "Trieu el fus horari i el format de rellotge que s'utilitzen per mostrar dates i hores a tota l'aplicació.",
+					"option": {
+						"timezone": {
+							"label": "Zona horària de visualització",
+							"browserDefault": "Predeterminat del navegador ({{timezone}})"
+						},
+						"timeFormat": {
+							"label": "Format d'hora",
+							"24h": "24 hores",
+							"12h": "12 hores"
+						}
+					}
+				},
+				"ui": {
+					"title": "Aparença",
+					"description": "Canvia entre el mode clar i fosc, canvia l'idioma o personalitza el tipus de gràfic.",
+					"option": {
+						"theme": {
+							"label": "Mode del tema",
+							"light": "Clar",
+							"dark": "Fosc"
+						},
+						"language": {
+							"label": "Idioma"
+						},
+						"chartType": {
+							"label": "Tipus de gràfic",
+							"histogram": "Histograma",
+							"heatmap": "Mapa de calor"
+						}
+					}
+				},
+				"globalProxy": {
+					"title": "Proxy global",
+					"description": "Encamina per defecte les comprovacions de monitoratge a través d'un proxy. S'aplica a tots els monitors HTTP amb la configuració de proxy \"Predeterminat\"; els monitors configurats amb \"No fer servir mai un proxy\" o amb un proxy personalitzat no es veuen afectats.",
+					"option": {
+						"enabled": {
+							"label": "Fes servir el proxy global"
+						},
+						"proxy": {
+							"label": "Tria un proxy global"
+						},
+						"empty": {
+							"text": "Encara no hi ha cap proxy configurat.",
+							"link": "Crea'n un primer"
+						}
+					}
+				},
+				"pagespeed": {
+					"title": "Clau API de Google PageSpeed",
+					"description": "Introdueix la teva clau API de Google PageSpeed per activar el monitoratge de Google PageSpeed.",
+					"option": {
+						"apiKey": {
+							"label": "Clau API de PageSpeed",
+							"placeholder": "Introdueix la teva clau API de Google PageSpeed"
+						}
+					}
+				},
+				"url": {
+					"title": "IP/URL del monitor a la pàgina d'estat",
+					"description": "Mostra l'adreça IP o URL del monitor a la pàgina d'estat pública. Si està desactivat, només es mostrarà el nom del monitor per protegir informació sensible.",
+					"option": {
+						"showURL": {
+							"label": "Mostrar IP/URL a la pàgina d'estat"
+						}
+					}
+				},
+				"stats": {
+					"title": "Historial del monitor",
+					"description": "Neteja tot l'historial de monitoratge i les estadístiques del teu equip. Aquesta acció és irreversible.",
+					"option": {
+						"clear": {
+							"label": "Netejar totes les estadístiques. Això és irreversible."
+						}
+					},
+					"dialog": {
+						"title": "Netejar tot l'historial de monitoratge?",
+						"description": "Això no es pot desfer"
+					}
+				},
+				"retention": {
+					"title": "Retenció de dades",
+					"description": "La retenció de comprovacions és el temps que es conserven les comprovacions individuals, per als gràfics recents, la llista de comprovacions i les pàgines d'estat. L'historial a llarg termini és el temps que es conserven les mitjanes diàries, per als gràfics de setmana, mes, any i tot l'historial.",
+					"option": {
+						"days": {
+							"label": "Retenció de comprovacions (dies)",
+							"unlimited": "Il·limitat"
+						},
+						"summaryDays": {
+							"label": "Historial a llarg termini (dies)",
+							"validation": {
+								"belowChecks": "L'historial a llarg termini no pot ser més curt que la retenció de comprovacions"
+							}
+						}
+					}
+				},
+				"thresholds": {
+					"title": "Llindars globals",
+					"description": "Estableix llindars globals de CPU, memòria, disc i temperatura per al monitoratge d'infraestructura. S'apliquen a tots els monitors de maquinari tret que se substitueixin.",
+					"option": {
+						"cpu": {
+							"label": "Llindar de CPU (%)",
+							"placeholder": "1 - 100"
+						},
+						"memory": {
+							"label": "Llindar de memòria (%)",
+							"placeholder": "1 - 100"
+						},
+						"disk": {
+							"label": "Llindar de disc (%)",
+							"placeholder": "1 - 100"
+						},
+						"temperature": {
+							"label": "Llindar de temperatura (°C)",
+							"placeholder": "1 - 150"
+						}
+					}
+				},
+				"email": {
+					"title": "Configuració de correu electrònic",
+					"description": "Configura els paràmetres de correu electrònic del teu sistema. S'usa per enviar notificacions i alertes.",
+					"descriptionTransport": "Això crea un transport SMTP per a NodeMailer",
+					"descriptionTransportLink": "Veu les especificacions aquí",
+					"option": {
+						"host": {
+							"label": "Servidor de correu — Nom d'host o adreça IP per connectar",
+							"placeholder": "smtp.gmail.com"
+						},
+						"port": {
+							"label": "Port de correu — Port per connectar",
+							"placeholder": "587"
+						},
+						"address": {
+							"label": "Adreça de correu — Usada per a l'autenticació",
+							"placeholder": "tu@exemple.com"
+						},
+						"displayName": {
+							"label": "Nom del remitent (opcional) — Nom amigable que apareix al camp De",
+							"placeholder": "Notificacions de Checkmate"
+						},
+						"user": {
+							"label": "Usuari de correu — Nom d'usuari per a l'autenticació, substitueix l'adreça de correu si s'especifica",
+							"placeholder": "Deixa buit si no és necessari"
+						},
+						"password": {
+							"label": "Contrasenya de correu — Contrasenya per a l'autenticació",
+							"placeholder": "Introdueix la teva contrasenya"
+						},
+						"tlsServername": {
+							"label": "Nom de servidor TLS — Nom d'host opcional per a la validació TLS quan el host és una IP",
+							"placeholder": "example.com"
+						},
+						"connectionHost": {
+							"label": "Host de connexió de correu — Nom d'host per usar a la salutació HELO/EHLO",
+							"placeholder": "localhost"
+						},
+						"secure": {
+							"label": "Usar SSL (recomanat): Xifrar la connexió usant SSL/TLS"
+						},
+						"pool": {
+							"label": "Activar agrupació de connexions: Reutilitzar connexions existents per millorar el rendiment"
+						},
+						"ignoreTLS": {
+							"label": "Deshabilitar STARTTLS: No usar TLS encara que el servidor ho admeti"
+						},
+						"requireTLS": {
+							"label": "Forçar STARTTLS: Requerir l'actualització TLS, fallar si no s'admet"
+						},
+						"rejectUnauthorized": {
+							"label": "Rebutjar certificats no vàlids: Rebutjar connexions amb certificats autofirmats o no de confiança"
+						}
+					}
+				},
+				"egress": {
+					"title": "Autocomprovació de sortida",
+					"description": "Comprova periòdicament un conjunt de destins de fiabilitat des d'aquesta instància. Mentre no se'n pugui arribar a cap, la connectivitat sortint es considera caiguda i les fallades dels monitors no es registren com a incidents.",
+					"option": {
+						"enabled": {
+							"label": "Activa l'autocomprovació de sortida"
+						},
+						"targets": {
+							"label": "Destins de fiabilitat",
+							"placeholder": "https://example.com\ndns.google:53\n1.1.1.1",
+							"helper": "Un per línia, fins a {{max}}. Deixa-ho buit per utilitzar els valors per defecte (https://www.google.com/generate_204, https://www.cloudflare.com/cdn-cgi/trace). Un host o IP sol es comprova amb ping (ICMP), host:port obre una connexió TCP i una URL http:// o https:// se sol·licita per HTTP.",
+							"validation": {
+								"max": "Màxim {{max}} destins",
+								"length": "Cada destí ha de tenir {{max}} caràcters o menys",
+								"invalid": "\"{{target}}\" no és un nom d'amfitrió o adreça IP, host:port ni una URL http(s)"
+							}
+						}
+					}
+				},
+				"demoMonitors": {
+					"title": "Monitors de demostració",
+					"description": "Afegeix monitors de mostra amb finalitats de demostració."
+				},
+				"removeMonitors": {
+					"title": "Restabliment del sistema",
+					"description": "Elimina tots els monitors del teu sistema.",
+					"dialog": {
+						"title": "Eliminar tots els monitors?",
+						"description": "Això no es pot desfer.",
+						"paragraph": "Tot l'historial de comprovacions, incidents, finestres de manteniment programades i qualsevol pàgina d'estat que referenciés aquests monitors també s'eliminarà. Exporta els teus monitors primer per conservar una còpia de seguretat de les seves dades."
+					}
+				},
+				"exportMonitors": {
+					"title": "Exportar monitors"
+				},
+				"importExportMonitors": {
+					"title": "Importar / Exportar monitors",
+					"description": "Importa o exporta les dades dels teus monitors com a fitxer JSON per a còpia de seguretat o transferència.",
+					"backupNotice": "Aquest fitxer JSON només conté els teus monitors, així que no és una còpia de seguretat completa. Per fer una còpia de seguretat de les teves dades de Checkmate o restaurar-les, utilitza Checkmate Connect.",
+					"connectTabLink": "Obre la pestanya Checkmate Connect",
+					"connectSiteLink": "Visita el lloc web de Checkmate Connect"
+				},
+				"connect": {
+					"superadminOnly": "Només un superadmin pot registrar aquest servidor, canviar l'accés remot, executar o restaurar còpies de seguretat o eliminar-ne el registre. Tanca la sessió i torna a iniciar-la si el teu rol ha canviat fa poc.",
+					"clickToConfirm": "Fes clic de nou per confirmar",
+					"status": {
+						"title": "Estat",
+						"description": "Estat de connexió d'aquesta instal·lació.",
+						"enrolled": "Registrada",
+						"notEnrolled": "No registrada",
+						"connected": "Túnel connectat",
+						"disconnected": "Túnel desconnectat",
+						"connecting": "Connectant el túnel",
+						"remoteAccessOff": "Accés remot desactivat",
+						"agentId": "ID de l'agent",
+						"lastConnected": "Darrera connexió",
+						"siteLink": "Obre {{site}}"
+					},
+					"getStarted": {
+						"title": "Comença",
+						"description": "Checkmate Connect et permet accedir a aquesta instal·lació des de qualsevol lloc i en guarda còpies de seguretat xifrades al núvol.",
+						"steps": {
+							"account": {
+								"title": "Crea un compte de Connect",
+								"body": "Registra't a {{site}} amb una adreça de correu i una contrasenya."
+							},
+							"server": {
+								"title": "Afegeix el servidor",
+								"body": "Posa-li un nom al tauler de Connect per obtenir un bloc de credencials. Només es mostra una vegada, així que copia'l de seguida."
+							},
+							"paste": {
+								"title": "Enganxa'l aquí",
+								"body": "Enganxa el bloc de credencials al quadre de sota i fes clic a Registra."
+							},
+							"remoteAccess": {
+								"title": "Activa l'accés remot",
+								"body": "La teva adreça de Connect s'activa quan el túnel es connecta."
+							}
+						},
+						"button": "Ves a {{site}}"
+					},
+					"enroll": {
+						"title": "Registra la instal·lació",
+						"description": "Enganxa el bloc de credencials del teu tauler de Checkmate Connect. La credencial es desa xifrada a la base de dades d'aquesta instal·lació i només en surt per autenticar-se amb Checkmate Connect.",
+						"button": "Registra"
+					},
+					"remoteAccess": {
+						"title": "Accés remot",
+						"description": "Manté obert un túnel sortint perquè puguis accedir a aquesta instal·lació des de la teva adreça de Connect. No s'obre cap port entrant."
+					},
+					"tooltips": {
+						"enroll": "Connecta aquest servidor al teu compte",
+						"unenroll": "Desconnecta aquest servidor de Connect",
+						"generateKey": "Crea la clau que desbloqueja les teves còpies de seguretat",
+						"lostKey": "Torna a començar amb una clau nova",
+						"runFull": "Fes ara una còpia de tota la base de dades",
+						"runConfig": "Copia-ho tot excepte l'historial de comprovacions",
+						"importKey": "Utilitza la clau del teu servidor original",
+						"useKey": "Prova aquesta clau amb les teves còpies de seguretat",
+						"replaceKey": "Canvia a una altra clau de recuperació",
+						"restore": "Substitueix les dades d'aquest servidor per aquesta còpia"
+					},
+					"backup": {
+						"title": "Còpies de seguretat al núvol",
+						"description": "Còpies de seguretat xifrades de la base de dades d'aquesta instal·lació, pujades a Checkmate Connect. Les dades es xifren aquí abans de pujar-les; el núvol només emmagatzema text xifrat.",
+						"needsKey": "Configura una clau de recuperació a continuació per començar a fer còpies de seguretat.",
+						"generateKey": "Genera una clau de recuperació",
+						"existingBackups": "Aquest compte ja té còpies de seguretat al núvol. Introdueix la clau de recuperació del teu servidor original per restaurar-les.",
+						"lostKey": "He perdut la clau",
+						"lostKeyWarning": "Les teves còpies de seguretat al núvol existents no es poden restaurar sense la clau original. Es conserven 30 dies després de la teva primera còpia amb una clau nova, perquè puguis tornar enrere si trobes l'original.",
+						"importKey": "Ja tinc una clau de recuperació",
+						"importKeyHelp": "Enganxa la clau de 64 caràcters del teu servidor original. Checkmate desxifra una de les teves còpies de seguretat al núvol per comprovar la clau abans de desar-la.",
+						"replaceKey": "Utilitza una altra clau de recuperació",
+						"replaceKeyHelp": "Enganxa la clau de 64 caràcters que vols utilitzar en lloc de l'actual. Checkmate desxifra les teves còpies de seguretat al núvol per comprovar la clau i manté l'actual si no se n'obre cap.",
+						"replaceKeyWarning": "Les còpies de seguretat fetes amb la clau actual no es podran restaurar després del canvi.",
+						"importKeyConfirm": "Utilitza aquesta clau",
+						"verifyOutcome": {
+							"ok": "Clau de recuperació desada",
+							"wrong-key": "Aquesta clau no desxifra les teves còpies de seguretat al núvol",
+							"no-backups": "No hi ha còpies de seguretat al núvol amb què comprovar aquesta clau",
+							"failed": "No s'ha pogut comprovar la clau: {{error}}"
+						},
+						"keyTitle": "Clau de recuperació",
+						"keyWarning": "Desa aquesta clau en un lloc segur, fora d'aquest servidor. Només es mostra una vegada. Si la perds, les teves còpies de seguretat al núvol no es podran restaurar i ningú no la podrà recuperar per tu.",
+						"keyCopy": "Copia la clau",
+						"keyLabel": "La teva clau de recuperació",
+						"keyContinue": "L'he desada",
+						"keyDone": "He desat la clau",
+						"keyShowAgain": "Torna a mostrar la clau",
+						"keyVerifyHelp": "Obre el lloc on has desat la clau i enganxa-la aquí per confirmar que en tens una còpia vàlida.",
+						"keyPlaceholder": "Clau de recuperació",
+						"keyAcknowledge": "Entenc que, si perdo aquesta clau, no podré restaurar les meves còpies de seguretat al núvol.",
+						"keyMismatch": "No coincideix amb la teva clau de recuperació. Torna a mostrar la clau i desa'n una còpia nova.",
+						"keyAckRequired": "Marca la casella per confirmar que ho entens.",
+						"toolsMissing": "Les còpies de seguretat al núvol necessiten mongodump i mongorestore, que no s'han trobat en aquest servidor.",
+						"toolsMac": "A macOS, executa: brew install mongodb/brew/mongodb-database-tools",
+						"toolsLink": "Baixa MongoDB Database Tools per a Linux",
+						"toolsPath": "Si estan instal·lades en un altre lloc, defineix CONNECT_MONGODUMP_BIN i CONNECT_MONGORESTORE_BIN. Aquest missatge desapareix en menys d'un minut quan es troben les eines.",
+						"runFull": "Fes una còpia ara",
+						"runConfig": "Copia només la configuració",
+						"kind": {
+							"full": "Base de dades completa",
+							"config": "Només configuració"
+						},
+						"progress": {
+							"idle": "Inactiu",
+							"finished": {
+								"backup": {
+									"ok": "Còpia de seguretat completada",
+									"failed": "La còpia de seguretat ha fallat"
+								},
+								"restore": {
+									"ok": "Restauració completada",
+									"failed": "La restauració ha fallat"
+								},
+								"verify": {
+									"ok": "Clau de recuperació desada",
+									"failed": "La comprovació de la clau ha fallat"
+								}
+							},
+							"queued": {
+								"backup": "Tasca de còpia de seguretat a la cua",
+								"restore": "Tasca de restauració a la cua"
+							},
+							"checking": "Comprovant la teva clau…",
+							"restore": {
+								"downloading": "Pas 1 de 3: baixant la còpia de seguretat",
+								"decrypting": "Pas 2 de 3: desxifrant la còpia de seguretat",
+								"restoring": "Pas 3 de 3: restaurant la teva base de dades"
+							},
+							"verify": {
+								"downloading": "Comprovant la teva clau: baixant la còpia {{attempt}} de {{attempts}}",
+								"decrypting": "Comprovant la teva clau: desxifrant la còpia {{attempt}} de {{attempts}}"
+							},
+							"backup": {
+								"dumping": "Pas 1 de 3: llegint i xifrant la teva base de dades",
+								"uploading": "Pas 2 de 3: pujant la còpia de seguretat xifrada",
+								"saving": "Pas 3 de 3: desant la còpia de seguretat al teu compte"
+							}
+						},
+						"progressWithPercent": "{{step}} ({{percent}} %)",
+						"progressWithSize": "{{step}} ({{size}})",
+						"lastBackupSucceeded": "Darrera còpia de seguretat ({{date}}): correcta",
+						"lastBackupSucceededSize": "Darrera còpia de seguretat ({{date}}): correcta · {{size}}",
+						"lastBackupFailed": "Darrera còpia de seguretat ({{date}}): ha fallat — {{error}}",
+						"lastRestoreSucceeded": "Darrera restauració ({{date}}): correcta",
+						"lastRestoreFailed": "Darrera restauració ({{date}}): ha fallat — {{error}}",
+						"restore": {
+							"title": "Restaura una còpia de seguretat",
+							"description": "Baixa la còpia de seguretat seleccionada, la verifica i la desxifra en aquest servidor i, després, substitueix la base de dades actual.",
+							"empty": "Encara no hi ha còpies de seguretat verificades al núvol.",
+							"button": "Restaura",
+							"confirmTitle": "Vols restaurar la còpia de seguretat del {{date}} ({{kind}})?",
+							"confirmBody": "Això substitueix la base de dades actual i no es pot desfer. També se substitueixen els comptes d'usuari, així que després inicia la sessió amb un compte de la còpia de seguretat.",
+							"differentKey": "Una altra clau",
+							"expires": "S'elimina després del {{date}}"
+						}
+					},
+					"schedule": {
+						"title": "Còpies de seguretat programades",
+						"description": "Executa automàticament una còpia de seguretat xifrada al núvol. La primera comença tan bon punt activis aquesta opció, i una còpia programada que venç mentre s'executa una altra còpia o restauració s'omet fins al següent interval.",
+						"interval": "Fes una còpia cada",
+						"kind": "Tipus de còpia de seguretat"
+					},
+					"recoveryKey": {
+						"title": "Clau de recuperació",
+						"description": "Xifra les teves còpies de seguretat al núvol en aquest servidor. Mai no surt d'aquest servidor i, sense ella, les teves còpies de seguretat no es poden restaurar.",
+						"set": "Hi ha una clau de recuperació definida en aquest servidor."
+					},
+					"unenroll": {
+						"title": "Elimina el registre",
+						"description": "Desconnecta aquesta instal·lació de Checkmate Connect i elimina la credencial local. El monitoratge local no es veu afectat.",
+						"button": "Elimina el registre"
+					}
+				},
+				"about": {
+					"title": "Quant a",
+					"developedBy": "Desenvolupat per Bluewave Labs"
+				},
+				"validation": {
+					"errorMessage": "Si us plau, corregiu els errors de validació següents:"
+				},
+				"heartbeatKey": {
+					"title": "Clau de ping del heartbeat",
+					"description": "Clau per fer ping als monitors de heartbeat.",
+					"noKey": "Encara no hi ha cap clau. Genera'n una per començar a enviar pings de heartbeat.",
+					"keySet": "Hi ha una clau definida. Rota-la per obtenir-ne una de nova que puguis copiar.",
+					"generate": "Genera una clau",
+					"rotate": "Rota la clau",
+					"rotateConfirmTitle": "Vols rotar la clau de ping del heartbeat?",
+					"rotateConfirmBody": "La clau actual deixa de funcionar immediatament. Cal actualitzar totes les tasques que fan ping a un monitor de heartbeat d'aquest equip.",
+					"keyLabel": "Clau de ping",
+					"copyNow": "Copia aquesta clau ara. No es tornarà a mostrar."
+				}
+			},
+			"header": {
+				"title": "Configuració",
+				"description": "Configura SMTP, integracions, retenció i el comportament general de l'aplicació."
+			}
+		},
+		"statusPages": {
+			"deleteSuccess": "Pàgina d'estat eliminada correctament",
+			"rangeSelectorAria": "Interval de l'historial",
+			"range": {
+				"latest": "Recent",
+				"30d": "30 dies",
+				"60d": "60 dies",
+				"90d": "90 dies"
+			},
+			"fallback": {
+				"title": "Encara no hi ha pàgines d'estat",
+				"description": "Publica una pàgina pública que mostri el temps en línia en temps real i l'historial d'incidents als teus clients i parts interessades.",
+				"actionButton": "Crear una pàgina d'estat"
+			},
+			"monitorsList": {
+				"chartTypeHeatmap": "Mapa de calor",
+				"chartTypeHistogram": "Histograma",
+				"noData": "No hi ha dades disponibles",
+				"status": {
+					"up": "Operatiu",
+					"down": "Caigut",
+					"breached": "Llindar superat",
+					"maintenance": "Manteniment",
+					"paused": "Pausat",
+					"initializing": "Inicialitzant"
+				},
+				"chart": {
+					"avg": "mitj {{value}}",
+					"max": "màx {{value}}",
+					"downTooltip": "Caigut",
+					"heatmapAria": "Mapa de calor del temps de resposta",
+					"dayAria": "{{date}}, {{uptime}} de temps en línia",
+					"dayUptime": "Temps en línia: {{uptime}} ({{upChecks}}/{{totalChecks}} comprovacions)",
+					"dayAvgResponse": "Resposta mitjana: {{value}}"
+				},
+				"infrastructure": {
+					"title": "Infraestructura",
+					"cpu": "CPU",
+					"memory": "RAM",
+					"memoryText": "Memòria",
+					"disk": "Disc",
+					"usage": "Ús",
+					"used": "Usat",
+					"total": "Total"
+				},
+				"uptime": {
+					"title": "Temps en línia",
+					"responseTime": "Temps de resposta"
+				},
+				"incidents": {
+					"modalTitle": "Incidents del {{date}}",
+					"loading": "S'està carregant...",
+					"noIncidents": "No s'han registrat incidents aquest dia.",
+					"ongoing": "En curs",
+					"errorLoading": "No s'han pogut carregar les incidències."
+				}
+			},
+			"statusBar": {
+				"monitoringSummary": "Monitorant {{count}} servei · S'actualitza cada 10 segons",
+				"monitoringSummary_other": "Monitorant {{count}} serveis · S'actualitza cada 10 segons",
+				"allUp": "Tots els sistemes operatius",
+				"allBreached": "Tots els sistemes han superat els llindars",
+				"allMaintenance": "Tots els sistemes estan en manteniment",
+				"allDown": "Tots els sistemes estan caiguts",
+				"allPaused": "Tots els sistemes estan pausats",
+				"allInitializing": "Tots els sistemes s'estan inicialitzant",
+				"breachedAndDown": "Alguns sistemes han superat els llindars i estan caiguts",
+				"breached": "Alguns sistemes han superat els llindars",
+				"degraded": "Alguns sistemes estan experimentant problemes",
+				"maintenanceAndDown": "Alguns sistemes estan caiguts durant el manteniment",
+				"maintenance": "Alguns sistemes estan en manteniment",
+				"partiallyPaused": "Alguns sistemes estan pausats",
+				"initializing": "Alguns sistemes s'estan inicialitzant",
+				"noMonitors": "No s'han configurat monitors",
+				"unknown": "No es pot determinar l'estat del sistema"
+			},
+			"table": {
+				"headers": {
+					"name": "Nom de la pàgina d'estat",
+					"url": "URL pública"
+				},
+				"published": "Publicada",
+				"unpublished": "No publicada"
+			},
+			"title": "Pàgines d'estat",
+			"details": {
+				"empty": {
+					"title": "Encara no hi ha res aquí",
+					"addMonitor": "Afegeix un monitor per començar"
+				},
+				"notFound": {
+					"title": "No s'ha trobat la pàgina d'estat",
+					"description": "Aquesta pàgina no existeix o no està publicada."
+				}
+			},
+			"footer": {
+				"poweredBy": "Powered by"
+			},
+			"editorial": {
+				"reportTitle": "Informe del servei",
+				"allUp": "Tots els sistemes funcionen amb normalitat."
+			},
+			"form": {
+				"access": {
+					"title": "Accés",
+					"description": "Si la teva pàgina d'estat és llesta, pots marcar-la com a publicada.",
+					"option": {
+						"published": {
+							"name": "Publicada i visible al públic"
+						}
+					}
+				},
+				"basicInfo": {
+					"title": "Informació bàsica",
+					"description": "Defineix el nom de l'empresa i el subdomini al qual apunta la teva pàgina d'estat.",
+					"option": {
+						"name": {
+							"label": "Nom de l'empresa",
+							"placeholder": "Acme S.A."
+						},
+						"url": {
+							"label": "L'adreça de la teva pàgina d'estat",
+							"placeholder": "la-meva-pagina-destat"
+						},
+						"customDomain": {
+							"label": "Domini personalitzat",
+							"placeholder": "status.example.com",
+							"helper": "Opcional. Apunta un registre DNS a aquesta instància de Checkmate per servir la pàgina d'estat al teu propi domini."
+						}
+					}
+				},
+				"monitors": {
+					"title": "Monitors",
+					"description": "Selecciona els monitors que es mostraran a la teva pàgina d'estat.",
+					"noMonitors": "Cap monitor seleccionat",
+					"option": {
+						"monitors": {
+							"label": "Seleccionar monitors",
+							"placeholder": "Cerca i selecciona monitors..."
+						}
+					}
+				},
+				"timezone": {
+					"title": "Zona horària",
+					"description": "Selecciona la zona horària en què es mostrarà la teva pàgina d'estat.",
+					"option": {
+						"timezone": {
+							"label": "Zona horària",
+							"placeholder": "Selecciona la zona horària..."
+						}
+					}
+				},
+				"appearance": {
+					"title": "Aparença",
+					"description": "Defineix l'aspecte predeterminat de la teva pàgina d'estat pública.",
+					"option": {
+						"logo": {
+							"label": "Logotip"
+						},
+						"color": {
+							"label": "Color de marca"
+						}
+					}
+				},
+				"theme": {
+					"title": "Tema de la pàgina",
+					"description": "Tria l'estil visual per a la teva pàgina d'estat pública.",
+					"label": "Tema",
+					"options": {
+						"refined": {
+							"name": "Refinat",
+							"description": "Net, professional, proper a l'aspecte clàssic de Checkmate."
+						},
+						"modern": {
+							"name": "Modern",
+							"description": "De nivell SaaS amb un punt d'estat pulsant i targetes de desfosa suau."
+						},
+						"bold": {
+							"name": "Atrevit",
+							"description": "Tipografia gran i espaiat confident. Ideal per a pàgines orientades a la marca."
+						},
+						"editorial": {
+							"name": "Editorial",
+							"description": "Capçaleres amb serifa i separadors de línia fina. Distintiu i tranquil."
+						},
+						"minimal": {
+							"name": "Minimalista",
+							"description": "Pla, centrat i compacte, només amb l'essencial."
+						}
+					}
+				},
+				"themeMode": {
+					"label": "Mode del tema",
+					"auto": "Automàtic (segueix el dispositiu del visitant)",
+					"light": "Només clar",
+					"dark": "Només fosc"
+				},
+				"customCSS": {
+					"title": "CSS personalitzat",
+					"description": "Afegeix CSS personalitzat per ajustar l'aspecte de la teva pàgina d'estat pública.",
+					"option": {
+						"customCSS": {
+							"label": "CSS personalitzat",
+							"placeholder": "footer { display: none; }"
+						}
+					}
+				},
+				"features": {
+					"title": "Funcionalitats",
+					"description": "Configura quina informació es mostra a la teva pàgina d'estat.",
+					"option": {
+						"showCharts": {
+							"label": "Mostrar gràfics de temps de resposta"
+						},
+						"showUptimePercentage": {
+							"label": "Mostrar percentatge de temps en línia"
+						},
+						"showAdminLoginLink": {
+							"label": "Mostrar l'enllaç d'inici de sessió de l'administrador"
+						},
+						"showInfrastructure": {
+							"label": "Mostrar mètriques d'infraestructura"
+						}
+					}
+				}
+			},
+			"header": {
+				"title": "Pàgines d'estat",
+				"description": "Publica pàgines públiques que mostrin el temps en línia en temps real i l'historial d'incidents als teus clients i parts interessades."
+			},
+			"preview": {
+				"title": "Previsualització de la pàgina d'estat"
+			}
+		},
+		"uptime": {
+			"filters": {
+				"search": {
+					"placeholder": "Cerca monitors..."
+				},
+				"activeTags": "Etiquetes actives"
+			},
+			"table": {
+				"headers": {
+					"responseTime": "Temps de resposta",
+					"uptime": "Temps en línia %"
+				}
+			},
+			"fallback": {
+				"actionButton": "Crear un monitor",
+				"description": "Vigila endpoints HTTP, pings, contenidors i ports — i rep alertes en el moment en que alguna cosa cau.",
+				"title": "Encara no hi ha monitors de temps en línia"
+			},
+			"header": {
+				"title": "Monitors de temps en línia",
+				"description": "Vigila endpoints HTTP, pings, contenidors i ports — i rep alertes en el moment en que alguna cosa cau."
+			},
+			"details": {
+				"heartbeat": {
+					"title": "URL de heartbeat",
+					"description": "Fes que la teva tasca sol·liciti aquesta URL cada vegada que s'executi. Si no arriba cap sol·licitud dins la finestra d'alerta, el monitor cau.",
+					"pingUrl": "URL de ping",
+					"examplesTitle": "Maneres d'enviar un ping",
+					"examplesDescription": "Tria la que s'adapti a la teva tasca. Cada exemple és una ordre completa, així que només en necessites una.",
+					"examples": {
+						"post": "Ping en cas d'èxit",
+						"cron": "Ping després que una tasca cron acabi bé",
+						"exitCode": "Informa del codi de sortida de la tasca (0 és actiu, qualsevol altre és caigut)",
+						"fail": "Informa d'un error",
+						"duration": "Informa del codi de sortida i de quant ha durat la tasca"
+					},
+					"options": {
+						"title": "Com construir l'URL de ping",
+						"description": "Afegeix qualsevol d'aquests elements al final de l'URL de ping:",
+						"fail": "registra un error",
+						"exitCode": "registra un codi de sortida: 0 és actiu, qualsevol altre valor és inactiu",
+						"duration": "registra quant ha durat la tasca, en mil·lisegons",
+						"msg": "adjunta un missatge a la comprovació",
+						"combine": "Fes servir /fail o un codi de sortida, no tots dos. Els paràmetres de consulta funcionen amb qualsevol URL i es poden combinar amb &, per exemple /1?duration=5000&msg=disk%20full."
+					},
+					"keyHint": "Substitueix <pingKey> per la clau de ping del teu equip.",
+					"keyLink": "Gestiona-la a Configuració → Monitoratge"
+				}
+			}
+		},
+		"docker": {
+			"table": {
+				"headers": {
+					"host": "Amfitrió",
+					"containers": "Contenidors"
+				},
+				"containersRunning": "{{running}} de {{total}} en execució"
+			},
+			"header": {
+				"title": "Monitors de Docker",
+				"description": "Monitoritzeu els vostres amfitrions Docker i tots els contenidors que s'hi executen."
+			},
+			"fallback": {
+				"title": "Encara no hi ha monitors de Docker",
+				"description": "Afegiu un amfitrió Docker per monitoritzar els seus contenidors.",
+				"actionButton": "Crea un monitor"
+			},
+			"container": {
+				"header": {
+					"title": "Detalls del contenidor",
+					"description": "Estat, ús de recursos i registres d'aquest contenidor."
+				},
+				"tabs": {
+					"overview": "Resum",
+					"logs": "Registres"
+				},
+				"logs": {
+					"recentLines": "{{count}} línies recents",
+					"loading": "S'està carregant...",
+					"updatedSecondsAgo": "Actualitzat fa {{count}} s",
+					"updatedMinutesAgo": "Actualitzat fa {{count}} min",
+					"skipped": "S'han omès algunes entrades del registre",
+					"loadOlder": "Carrega registres anteriors",
+					"loadingOlder": "S'està carregant...",
+					"noOlder": "Inici dels registres conservats",
+					"loadError": "No s'han pogut carregar els registres",
+					"loadOlderError": "No s'han pogut carregar els registres anteriors",
+					"empty": {
+						"title": "Encara no s'ha recollit cap registre",
+						"description": "Les línies apareixeran aquí després de la propera comprovació. Només es desa la sortida escrita des que es va activar la recollida."
+					},
+					"disabled": {
+						"title": "La recollida de registres està desactivada per a aquest amfitrió",
+						"description": "Activeu els registres dels contenidors a la configuració del monitor per començar a recollir-los.",
+						"action": "Configura el monitor"
+					},
+					"forbidden": {
+						"title": "No teniu accés als registres dels contenidors",
+						"description": "Només els administradors poden veure els registres. Demaneu accés a un administrador si necessiteu consultar-los."
+					}
+				}
+			},
+			"host": {
+				"statBoxes": {
+					"containers": "Contenidors",
+					"running": "En execució",
+					"stopped": "Aturats",
+					"unhealthy": "No sans"
+				},
+				"table": {
+					"headers": {
+						"container": "Contenidors",
+						"cpu": "CPU",
+						"memory": "Memòria"
+					}
+				}
+			}
+		},
+		"dashboard": {
+			"noData": "No hi ha dades disponibles en aquest moment.",
+			"monitorStatus": {
+				"ofUp": "de {{total}} actius"
+			},
+			"cards": {
+				"monitorStatus": "Estat dels monitors",
+				"currentlyDown": "Actualment caiguts",
+				"uptime": "Disponibilitat dels monitors",
+				"monitorsByType": "Monitors per tipus",
+				"diagnostic": "Diagnòstic de Checkmate",
+				"queue": "Cua"
+			},
+			"uptimeCard": {
+				"toggleSortOrder": "Canvia l'ordre"
+			},
+			"currentlyDown": {
+				"empty": "Cap monitor no està caigut en aquest moment."
+			},
+			"diagnostic": {
+				"version": "Versió",
+				"updateAvailable": "{{version}} disponible",
+				"heapUsage": "Ús del heap",
+				"cpuUsage": "Ús de CPU",
+				"eventLoopDelay": "Retard del bucle d'esdeveniments",
+				"dbSize": "Mida de la base de dades",
+				"dbOperations": "Operacions de la base de dades",
+				"dbOperationsSummary": "{{reads}} lectures/s · {{writes}} escriptures/s"
+			},
+			"queue": {
+				"jobs": "Tasques",
+				"activeJobs": "Tasques actives",
+				"failingJobs": "Tasques fallides",
+				"workers": "Treballadors",
+				"overdueChecks": "Comprovacions endarrerides"
+			},
+			"header": {
+				"title": "Tauler",
+				"description": "Vegeu tots els tipus de monitor en un sol lloc i detecteu què necessita atenció."
+			},
+			"editCards": "Edita les targetes",
+			"editCardsModal": {
+				"title": "Targetes del tauler",
+				"description": "Seleccioneu les targetes que es mostraran al vostre tauler.",
+				"groups": {
+					"uptime": "Disponibilitat"
+				},
+				"done": "Fet"
+			},
+			"arrange": {
+				"start": "Organitza",
+				"done": "Fet",
+				"reset": "Restableix l'ordre",
+				"handle": "Arrossega per moure {{card}}"
+			}
+		}
+	}
+}

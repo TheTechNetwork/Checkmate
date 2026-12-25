@@ -1,0 +1,147 @@
+import type { FlatGeoChecksQueryResult, GeoCheck, GeoCheckResult, GeoContinent } from "@/domain/geo-checks/geo-check.type.js";
+import type { Monitor } from "@/domain/monitors/monitor.type.js";
+import { Types } from "mongoose";
+import type { IGeoChecksRepository } from "@/domain/geo-checks/geo-check.repository.interface.js";
+import type { IMonitorsRepository } from "@/domain/monitors/monitor.repository.interface.js";
+import type { IGlobalPingService } from "@/service/globalPingService.js";
+import type { ILogger } from "@/utils/logger/logger.js";
+import { AppError } from "@/utils/AppError.js";
+import { DateRange } from "@/types/query.js";
+import { monitorErrors } from "@/domain/monitors/monitor.errors.js";
+
+const SERVICE_NAME = "GeoChecksService";
+
+export interface IGeoChecksService {
+	buildGeoCheck(monitor: Monitor): Promise<GeoCheck | null>;
+	createGeoChecks(geoChecks: GeoCheck[]): Promise<GeoCheck[]>;
+	getGeoChecksByMonitor(args: {
+		monitorId: string;
+		teamId: string;
+		sortOrder: string;
+		dateRange: DateRange;
+		page?: number;
+		rowsPerPage?: number;
+		continent?: GeoContinent | GeoContinent[];
+	}): Promise<FlatGeoChecksQueryResult>;
+}
+
+export class GeoChecksService implements IGeoChecksService {
+	static SERVICE_NAME = SERVICE_NAME;
+
+	private logger: ILogger;
+	private geoChecksRepository: IGeoChecksRepository;
+	private globalPingService: IGlobalPingService;
+	private monitorsRepository: IMonitorsRepository;
+
+	constructor({
+		logger,
+		geoChecksRepository,
+		globalPingService,
+		monitorsRepository,
+	}: {
+		logger: ILogger;
+		geoChecksRepository: IGeoChecksRepository;
+		globalPingService: IGlobalPingService;
+		monitorsRepository: IMonitorsRepository;
+	}) {
+		this.logger = logger.child({ service: SERVICE_NAME });
+		this.geoChecksRepository = geoChecksRepository;
+		this.globalPingService = globalPingService;
+		this.monitorsRepository = monitorsRepository;
+	}
+
+	async buildGeoCheck(monitor: Monitor): Promise<GeoCheck | null> {
+		try {
+			if (!monitor.url) {
+				this.logger.warn({ monitorId: monitor.id }, "Monitor missing URL for geo check");
+				return null;
+			}
+
+			if (!monitor.geoCheckLocations || monitor.geoCheckLocations.length === 0) {
+				this.logger.warn({ monitorId: monitor.id }, "Monitor missing geo check locations");
+				return null;
+			}
+
+			// Step 1: Create measurement request
+			const measurementId = await this.globalPingService.createMeasurement(monitor.type, monitor.url, monitor.geoCheckLocations);
+
+			if (!measurementId) {
+				// GlobalPing API is down, skip this check
+				this.logger.debug("Skipping geo check due to API unavailability");
+				return null;
+			}
+
+			// Step 2: Poll for results
+			const results = await this.globalPingService.pollForResults(measurementId, undefined, monitor.customUpCodes ?? []);
+
+			if (results.length === 0) {
+				// No successful results (all locations timed out or failed)
+				this.logger.debug("No successful geo check results");
+				return null;
+			}
+
+			// Step 3: Build GeoCheck document
+			const geoCheck = this.createGeoCheckDocument(monitor, results);
+
+			this.logger.debug({ monitorId: monitor.id }, "Geo check completed for monitor");
+
+			return geoCheck;
+		} catch (error: unknown) {
+			this.logger.error({ err: error, monitorId: monitor.id }, "Error executing geo check");
+			return null;
+		}
+	}
+
+	private createGeoCheckDocument(monitor: Monitor, results: GeoCheckResult[]): GeoCheck {
+		const now = new Date();
+
+		return {
+			id: new Types.ObjectId().toString(),
+			metadata: {
+				monitorId: monitor.id,
+				teamId: monitor.teamId,
+				type: monitor.type,
+			},
+			results,
+			__v: 0,
+			createdAt: now.toISOString(),
+			updatedAt: now.toISOString(),
+		};
+	}
+
+	createGeoChecks = async (geoChecks: GeoCheck[]) => {
+		return this.geoChecksRepository.createGeoChecks(geoChecks);
+	};
+
+	getGeoChecksByMonitor = async ({
+		monitorId,
+		teamId,
+		sortOrder,
+		dateRange,
+		page,
+		rowsPerPage,
+		continent,
+	}: {
+		monitorId: string;
+		teamId: string;
+		sortOrder: string;
+		dateRange: DateRange;
+		page?: number;
+		rowsPerPage?: number;
+		continent: GeoContinent | GeoContinent[];
+	}) => {
+		const monitor = await this.monitorsRepository.findById(monitorId, teamId);
+		if (!monitor) {
+			throw new AppError(monitorErrors.notFound, {
+				message: `Monitor with ID ${monitorId} not found.`,
+				service: SERVICE_NAME,
+			});
+		}
+
+		const continents = continent ? (Array.isArray(continent) ? continent : [continent]) : undefined;
+		const parsedPage = page || 0;
+		const parsedRowsPerPage = rowsPerPage || 5;
+		const result = await this.geoChecksRepository.findByMonitorId(monitorId, sortOrder, dateRange, parsedPage, parsedRowsPerPage, continents);
+		return result;
+	};
+}

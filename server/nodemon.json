@@ -1,5 +1,5 @@
 {
-	"ignore": ["locales/*", "*.log", "node_modules/*"],
-	"watch": ["*.js", "*.json"],
-	"ext": "js,json"
+	"ignore": ["node_modules/*"],
+	"watch": ["src/**/*.ts", "src/**/*.js", "*.json", ".env"],
+	"ext": "ts,js,json"
 }
