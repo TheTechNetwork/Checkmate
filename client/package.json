@@ -88,6 +88,8 @@
 		"vite": "^6.4.2"
 	},
 	"overrides": {
-		"color-convert": "npm:@unabandoned/color-convert@^3.3.0"
+		"color-convert": "npm:@unabandoned/color-convert@^3.3.0",
+		"debug": "npm:@unabandoned/debug@^5.0.0",
+		"mime-types": "npm:@unabandoned/mime-types@^4.0.0"
 	}
 }
