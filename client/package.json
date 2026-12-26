@@ -86,5 +86,8 @@
 		"typescript": "5.9.3",
 		"typescript-eslint": "^8.73.0",
 		"vite": "^6.4.2"
+	},
+	"overrides": {
+		"color-convert": "npm:@unabandoned/color-convert@^3.3.0"
 	}
 }
