@@ -58,7 +58,7 @@
 		"jmespath": "^0.16.0",
 		"jsonwebtoken": "9.0.2",
 		"mjml": "^5.0.0-alpha.4",
-		"mongoose": "^8.3.3",
+		"mongoose": "^9.13.6",
 		"multer": "2.4.0",
 		"nodemailer": "9.1.1",
 		"ping": "0.4.4",
@@ -115,6 +115,9 @@
 		"readable-stream": "npm:@unabandoned/readable-stream@^4.9.0",
 		"send": "npm:@unabandoned/send@^2.1.0",
 		"serve-static": "npm:@unabandoned/serve-static@^4.0.0",
-		"string_decoder": "npm:@unabandoned/string_decoder@^1.4.4"
+		"string_decoder": "npm:@unabandoned/string_decoder@^1.4.4",
+		"debug": "npm:@unabandoned/debug@^5.0.0",
+		"http-errors": "npm:@unabandoned/http-errors@^3.0.0",
+		"mime-types": "npm:@unabandoned/mime-types@^4.0.0"
 	}
 }

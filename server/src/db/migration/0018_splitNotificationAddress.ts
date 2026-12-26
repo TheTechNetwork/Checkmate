@@ -2,7 +2,7 @@ import { NotificationModel } from "../../domain/notifications/notification.model
 import { WebhookUrlChannels } from "../../domain/notifications/notification.type.js";
 import type { ILogger } from "@/utils/logger/logger.js";
 
-const HAS_ADDRESS = { $type: "string" };
+const HAS_ADDRESS = { $type: "string" as const };
 
 export async function splitNotificationAddress(logger: ILogger): Promise<void> {
 	const SERVICE_NAME = "Migration:SplitNotificationAddress";
@@ -11,14 +11,16 @@ export async function splitNotificationAddress(logger: ILogger): Promise<void> {
 	try {
 		log.info("Starting notification address split");
 
-		const webhooks = await NotificationModel.updateMany({ type: { $in: WebhookUrlChannels }, address: HAS_ADDRESS }, [
-			{ $set: { webhookUrl: "$address" } },
-			{ $unset: "address" },
-		]);
-		const pagerDuty = await NotificationModel.updateMany({ type: "pager_duty", address: HAS_ADDRESS }, [
-			{ $set: { accessToken: "$address" } },
-			{ $unset: "address" },
-		]);
+		const webhooks = await NotificationModel.updateMany(
+			{ type: { $in: WebhookUrlChannels }, address: HAS_ADDRESS },
+			[{ $set: { webhookUrl: "$address" } }, { $unset: "address" }],
+			{ updatePipeline: true }
+		);
+		const pagerDuty = await NotificationModel.updateMany(
+			{ type: "pager_duty", address: HAS_ADDRESS },
+			[{ $set: { accessToken: "$address" } }, { $unset: "address" }],
+			{ updatePipeline: true }
+		);
 
 		log.info({ webhooks: webhooks.modifiedCount, pagerDuty: pagerDuty.modifiedCount }, "Split notification addresses");
 	} catch (error) {
