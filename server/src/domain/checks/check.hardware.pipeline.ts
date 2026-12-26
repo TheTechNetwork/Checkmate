@@ -63,7 +63,7 @@ export type HardwareInterfaceRow = {
 
 export const hardwareChecksFilter = (monitorId: Types.ObjectId) => ({
 	"metadata.monitorId": monitorId,
-	"metadata.type": "hardware",
+	"metadata.type": "hardware" as const,
 	...EXCLUDE_DEGRADED_EGRESS_MATCH,
 });
 

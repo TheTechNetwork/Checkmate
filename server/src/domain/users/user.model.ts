@@ -53,19 +53,14 @@ const UserSchema = new Schema<UserDocument>(
 	{ timestamps: true }
 );
 
-UserSchema.pre("findOneAndDelete", async function (next) {
-	try {
-		const userToDelete = await this.model.findOne(this.getFilter());
-		if (!userToDelete) return next();
-		if (userToDelete.role.includes("superadmin")) {
-			await Team.deleteOne({ _id: userToDelete.teamId });
-			await MonitorModel.deleteMany({ userId: userToDelete._id });
-			await this.model.deleteMany({ teamId: userToDelete.teamId, _id: { $ne: userToDelete._id } });
-			await NotificationModel.deleteMany({ teamId: userToDelete.teamId });
-		}
-		next();
-	} catch (error) {
-		next(error as Error);
+UserSchema.pre("findOneAndDelete", async function () {
+	const userToDelete = await this.model.findOne(this.getFilter());
+	if (!userToDelete) return;
+	if (userToDelete.role.includes("superadmin")) {
+		await Team.deleteOne({ _id: userToDelete.teamId });
+		await MonitorModel.deleteMany({ userId: userToDelete._id });
+		await this.model.deleteMany({ teamId: userToDelete.teamId, _id: { $ne: userToDelete._id } });
+		await NotificationModel.deleteMany({ teamId: userToDelete.teamId });
 	}
 });
 
