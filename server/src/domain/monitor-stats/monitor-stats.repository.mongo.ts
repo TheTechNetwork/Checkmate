@@ -76,6 +76,7 @@ class MongoMonitorStatsRepository extends MongoRepository implements IMonitorSta
 		];
 
 		const updated = await MonitorStatsModel.findOneAndUpdate({ monitorId: objectId }, pipeline, {
+			updatePipeline: true,
 			upsert: true,
 			new: true,
 			setDefaultsOnInsert: true,
