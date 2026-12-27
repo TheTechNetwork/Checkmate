@@ -30,7 +30,8 @@ export async function migrateStatusPageTypeToArray(logger: ILogger): Promise<voi
 						type: ["$type"],
 					},
 				},
-			]
+			],
+			{ updatePipeline: true }
 		);
 
 		if (result.modifiedCount === 0) {

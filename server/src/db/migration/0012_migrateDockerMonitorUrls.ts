@@ -17,16 +17,20 @@ export async function migrateDockerMonitorUrls(logger: ILogger): Promise<void> {
 	try {
 		log.info("Starting docker monitor url migration");
 
-		const result = await MonitorModel.updateMany({ type: "docker", url: { $not: /^(unix:\/\/|\/)/ } }, [
-			{
-				$set: {
-					description: {
-						$concat: [{ $ifNull: ["$description", ""] }, " (was container: ", "$url", ")"],
+		const result = await MonitorModel.updateMany(
+			{ type: "docker", url: { $not: /^(unix:\/\/|\/)/ } },
+			[
+				{
+					$set: {
+						description: {
+							$concat: [{ $ifNull: ["$description", ""] }, " (was container: ", "$url", ")"],
+						},
+						url: "unix:///var/run/docker.sock",
 					},
-					url: "unix:///var/run/docker.sock",
 				},
-			},
-		]);
+			],
+			{ updatePipeline: true }
+		);
 
 		log.info({ modifiedCount: result.modifiedCount }, "Migrated docker monitors to host urls");
 	} catch (error) {

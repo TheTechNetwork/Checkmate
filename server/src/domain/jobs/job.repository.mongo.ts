@@ -100,19 +100,23 @@ class MongoJobsRepository extends MongoRepository implements IJobsRepository {
 			nextScheduledAt = now + intervalMs + Math.floor(Math.random() * intervalMs);
 		}
 
-		const res = await JobModel.updateOne({ _id: id, lockedBy: this.workerId }, [
-			{
-				$set: {
-					nextScheduledAt: { $max: ["$nextScheduledAt", nextScheduledAt] },
-					lockedBy: null,
-					lockedUntil: null,
-					lastFinishedAt: now,
-					failCount: 0,
-					lastFailReason: null,
-					runCount: { $add: ["$runCount", 1] },
+		const res = await JobModel.updateOne(
+			{ _id: id, lockedBy: this.workerId },
+			[
+				{
+					$set: {
+						nextScheduledAt: { $max: ["$nextScheduledAt", nextScheduledAt] },
+						lockedBy: null,
+						lockedUntil: null,
+						lastFinishedAt: now,
+						failCount: 0,
+						lastFailReason: null,
+						runCount: { $add: ["$runCount", 1] },
+					},
 				},
-			},
-		]);
+			],
+			{ updatePipeline: true }
+		);
 		return res.modifiedCount === 1;
 	};
 
@@ -135,7 +139,8 @@ class MongoJobsRepository extends MongoRepository implements IJobsRepository {
 						failCount: { $add: ["$failCount", 1] }, // Increment fail count
 					},
 				},
-			]
+			],
+			{ updatePipeline: true }
 		);
 		return res.modifiedCount === 1;
 	};
@@ -177,13 +182,14 @@ class MongoJobsRepository extends MongoRepository implements IJobsRepository {
 						runCount: { $add: ["$runCount", 1] },
 					},
 				},
-			]
+			],
+			{ updatePipeline: true }
 		);
 		return res.modifiedCount === 1;
 	};
 
 	upsertEvaluate = async (monitorId: string, pending: PendingCheck[], now: number) => {
-		const filter = { type: "evaluate", refId: monitorId };
+		const filter = { type: "evaluate" as const, refId: monitorId };
 		const update = {
 			$setOnInsert: {
 				_id: jobId("evaluate", monitorId),
@@ -292,41 +298,51 @@ class MongoJobsRepository extends MongoRepository implements IJobsRepository {
 	};
 
 	updateHeartbeatScheduleById = async (refId: string, intervalMs: number): Promise<boolean> => {
-		const res = await JobModel.updateOne({ refId, type: "check" }, [
-			{
-				$set: {
-					// nextScheduledAt - oldInterval is the last scheduled run.
-					// Reset the deadline by adding the new intervalMs
-					nextScheduledAt: {
-						$add: [{ $subtract: ["$nextScheduledAt", "$intervalMs"] }, intervalMs],
+		const res = await JobModel.updateOne(
+			{ refId, type: "check" },
+			[
+				{
+					$set: {
+						// nextScheduledAt - oldInterval is the last scheduled run.
+						// Reset the deadline by adding the new intervalMs
+						nextScheduledAt: {
+							$add: [{ $subtract: ["$nextScheduledAt", "$intervalMs"] }, intervalMs],
+						},
+						intervalMs,
 					},
-					intervalMs,
 				},
-			},
-		]);
+			],
+			{ updatePipeline: true }
+		);
 		return res.modifiedCount === 1;
 	};
 
 	markMonitorsDue = async (monitorIds: string[], now: number) => {
 		if (monitorIds.length === 0) return 0;
-		const res = await JobModel.updateMany({ refId: { $in: monitorIds }, type: { $in: ["check", "geo-check"] } }, [
-			{
-				// Spread rearmed jobs, but never for more than rearm jitter max
-				$set: {
-					nextScheduledAt: {
-						$add: [now, { $floor: { $multiply: [{ $rand: {} }, { $min: ["$intervalMs", REARM_JITTER_MAX_MS] }] } }],
+		const res = await JobModel.updateMany(
+			{ refId: { $in: monitorIds }, type: { $in: ["check", "geo-check"] } },
+			[
+				{
+					// Spread rearmed jobs, but never for more than rearm jitter max
+					$set: {
+						nextScheduledAt: {
+							$add: [now, { $floor: { $multiply: [{ $rand: {} }, { $min: ["$intervalMs", REARM_JITTER_MAX_MS] }] } }],
+						},
 					},
 				},
-			},
-		]);
+			],
+			{ updatePipeline: true }
+		);
 		return res.modifiedCount;
 	};
 
 	rescheduleChecks = async (monitorIds: string[], now: number) => {
 		if (monitorIds.length === 0) return 0;
-		const res = await JobModel.updateMany({ refId: { $in: monitorIds }, type: "check" }, [
-			{ $set: { nextScheduledAt: { $add: [now, "$intervalMs"] } } },
-		]);
+		const res = await JobModel.updateMany(
+			{ refId: { $in: monitorIds }, type: "check" },
+			[{ $set: { nextScheduledAt: { $add: [now, "$intervalMs"] } } }],
+			{ updatePipeline: true }
+		);
 		return res.modifiedCount;
 	};
 
@@ -338,7 +354,8 @@ class MongoJobsRepository extends MongoRepository implements IJobsRepository {
 				type: "check",
 				nextScheduledAt: { $lte: now },
 			},
-			[{ $set: { nextScheduledAt: { $add: [now, "$intervalMs"] } } }]
+			[{ $set: { nextScheduledAt: { $add: [now, "$intervalMs"] } } }],
+			{ updatePipeline: true }
 		);
 		return res.modifiedCount;
 	};

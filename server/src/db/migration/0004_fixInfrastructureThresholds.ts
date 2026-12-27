@@ -16,7 +16,7 @@ export async function fixInfrastructureThresholds(logger: ILogger): Promise<void
 
 		// Find hardware monitors with any threshold set to 0 or 5
 		const filter = {
-			type: "hardware",
+			type: "hardware" as const,
 			$or: thresholdFields.flatMap((field) => [{ [field]: 0 }, { [field]: 5 }]),
 		};
 
