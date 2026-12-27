@@ -26,7 +26,7 @@ export default [
 	},
 	pluginJs.configs.recommended, // Core JS rules
 	...tseslint.configs.recommended, // TypeScript recommended rules
-	mochaPlugin.configs.flat.recommended, // Mocha rules
+	mochaPlugin.configs.recommended, // Mocha rules
 	{
 		files: ["**/*.ts", "**/*.tsx"],
 		languageOptions: {
