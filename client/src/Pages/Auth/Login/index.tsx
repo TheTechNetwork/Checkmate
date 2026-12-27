@@ -9,7 +9,7 @@ import { zodResolver } from "@hookform/resolvers/zod/dist/zod.js";
 import { useLoginForm } from "@/Hooks/useLoginForm";
 import type { LoginFormData } from "@/Validation/login";
 import { useDispatch, useSelector } from "react-redux";
-import { Navigate, useNavigate } from "react-router-dom";
+import { Navigate, useNavigate } from "react-router";
 import { setAuthState } from "@/Features/Auth/authSlice";
 import { usePost } from "@/Hooks/UseApi";
 import { useSetupState } from "@/Hooks/useSetupState";

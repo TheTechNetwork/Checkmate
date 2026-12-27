@@ -16,7 +16,7 @@ import { ControlsIncidentFilter } from "@/Pages/Incidents/Components/ControlsInc
 import { useGet } from "@/Hooks/UseApi";
 import { LAYOUT } from "@/Utils/Theme/constants";
 import { useState, useEffect, useMemo } from "react";
-import { useParams } from "react-router-dom";
+import { useParams } from "react-router";
 import type { Incident, IncidentsResponse, IncidentSummary } from "@/Types/Incident";
 import type { Monitor } from "@/Types/Monitor";
 import { DateRangesWithLongRanges, type DateRange } from "@/Types/Query";

@@ -4,7 +4,7 @@ import Typography from "@mui/material/Typography";
 
 // Types
 import type { DockerContainerStats } from "@/Types/Monitor";
-import type { TooltipProps } from "recharts";
+import type { TooltipContentProps } from "recharts";
 import type { NameType, ValueType } from "recharts/types/component/DefaultTooltipContent";
 import type { Theme } from "@mui/material/styles";
 
@@ -20,7 +20,7 @@ import type { DateRange } from "@/Types/Query";
 import { useFormatDate } from "@/Hooks/useFormatDate";
 import { LAYOUT } from "@/Utils/Theme/constants";
 
-type DockerHistogramToolTipProps = TooltipProps<ValueType, NameType> & {
+type DockerHistogramToolTipProps = TooltipContentProps<ValueType, NameType> & {
 	dataKey: string;
 	range: string;
 	theme: Theme;

@@ -7,7 +7,7 @@ import useMediaQuery from "@mui/material/useMediaQuery";
 import { alpha, keyframes, useTheme } from "@mui/material/styles";
 import { ArrowRight, X } from "lucide-react";
 import { useTranslation } from "react-i18next";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 import { Button, IconButton } from "@/Components/inputs";
 import Icon from "@/Components/design-elements/Icon";
 import { useIsSuperAdmin } from "@/Hooks/useIsAdmin";

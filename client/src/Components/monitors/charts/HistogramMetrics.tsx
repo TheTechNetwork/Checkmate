@@ -12,7 +12,7 @@ import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
 import { XTick } from "@/Components/monitors/charts/XTick";
 
-import type { TooltipProps } from "recharts";
+import type { TooltipContentProps } from "recharts";
 import type { NameType, ValueType } from "recharts/types/component/DefaultTooltipContent";
 import type { DateRange } from "@/Types/Query";
 
@@ -44,7 +44,7 @@ const formatTooltipValue = (
 	return formatter(value);
 };
 
-type MetricsTooltipProps = TooltipProps<ValueType, NameType> & {
+type MetricsTooltipProps = TooltipContentProps<ValueType, NameType> & {
 	range: DateRange;
 	valueFormatter: MetricsFormatter;
 };
@@ -69,7 +69,7 @@ const MetricsTooltip = ({
 			</Typography>
 			{payload.map((entry) => (
 				<Stack
-					key={entry.dataKey}
+					key={String(entry.dataKey)}
 					direction="row"
 					justifyContent="space-between"
 					gap={theme.spacing(LAYOUT.MD)}

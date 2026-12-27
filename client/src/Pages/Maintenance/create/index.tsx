@@ -14,7 +14,7 @@ import { repeatOptions, durationUnitOptions } from "@/Validation/maintenanceWind
 import { useMaintenanceWindowForm } from "@/Hooks/useMaintenanceWindowForm";
 import { useGet, usePost, usePatch } from "@/Hooks/UseApi";
 import { mutate } from "swr";
-import { useParams, useNavigate } from "react-router-dom";
+import { useParams, useNavigate } from "react-router";
 import type { Monitor } from "@/Types/Monitor";
 import type { Tag } from "@/Types/Tag";
 import { useForm, FormProvider } from "react-hook-form";

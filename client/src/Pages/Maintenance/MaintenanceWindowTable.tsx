@@ -9,7 +9,7 @@ import type { Header } from "@/Components/design-elements/Table";
 import type { ActionMenuItem } from "@/Components/actions-menu";
 import type { MaintenanceWindow } from "@/Types/MaintenanceWindow";
 import { useTranslation } from "react-i18next";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 import { useSelector, useDispatch } from "react-redux";
 import type { RootState } from "@/Types/state";
 import Box from "@mui/material/Box";

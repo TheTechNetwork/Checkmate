@@ -1,5 +1,5 @@
 import Typography from "@mui/material/Typography";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 import { useTranslation } from "react-i18next";
 import { Table } from "@/Components/design-elements";
 import { Pagination } from "@/Components/design-elements/Table";

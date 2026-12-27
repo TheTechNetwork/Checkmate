@@ -11,7 +11,7 @@ import { useGet } from "@/Hooks/UseApi";
 import { fontWeights, typographyLevels } from "@/Utils/Theme/Palette";
 import { useTranslation } from "react-i18next";
 import { useFormatDate } from "@/Hooks/useFormatDate";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 import { EmptyState } from "@/Components/design-elements/EmptyState";
 import { ValueLabel } from "@/Components/design-elements/StatusLabel";
 import { CircularProgress, List } from "@mui/material";

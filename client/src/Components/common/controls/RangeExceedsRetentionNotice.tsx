@@ -1,7 +1,7 @@
 import Link from "@mui/material/Link";
 import { NoticeBanner } from "@/Components/design-elements";
 
-import { Link as RouterLink } from "react-router-dom";
+import { Link as RouterLink } from "react-router";
 import { useTheme } from "@mui/material/styles";
 import { useTranslation } from "react-i18next";
 import { useGet } from "@/Hooks/UseApi";

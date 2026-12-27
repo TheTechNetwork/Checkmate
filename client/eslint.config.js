@@ -388,7 +388,10 @@ export default [
 	{
 		plugins: { "react-hooks": reactHooks, "react-refresh": reactRefresh },
 		rules: {
-			...reactHooks.configs.recommended.rules,
+			// The recommended set also enforces the React Compiler's rules, which this
+			// app doesn't use.
+			"react-hooks/rules-of-hooks": "error",
+			"react-hooks/exhaustive-deps": "warn",
 			...REACT_RULES,
 			...FRONTEND_CONVENTION_RULES,
 			"no-restricted-imports": ["warn", dayjsImportRestriction()],

@@ -2,7 +2,7 @@ import { BaseChart, Icon } from "@/Components/design-elements";
 import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
 import { Gauge } from "lucide-react";
-import { Cell, RadialBarChart, RadialBar, ResponsiveContainer } from "recharts";
+import { PolarAngleAxis, RadialBarChart, RadialBar, ResponsiveContainer } from "recharts";
 
 import { useTranslation } from "react-i18next";
 import { getResponseTimeColor } from "@/Utils/MonitorUtils";
@@ -12,12 +12,8 @@ import { formatMs } from "@/Utils/TimeUtils";
 export const RadialAvgResponse = ({ avg, max }: { avg: number; max: number }) => {
 	const { t } = useTranslation();
 	const theme = useTheme();
-	const chartData = [
-		{ name: "max", value: max - avg, color: "transparent" },
-		{ name: "avg", value: avg, color: "red" },
-	];
-
 	const palette = getResponseTimeColor(avg);
+	const chartData = [{ name: "avg", value: avg, fill: theme.palette[palette].main }];
 	const msg: Record<string, string> = {
 		success: "Excellent",
 		warning: "Average",
@@ -51,13 +47,17 @@ export const RadialAvgResponse = ({ avg, max }: { avg: number; max: number }) =>
 						innerRadius={"120%"}
 						outerRadius={"200%"}
 					>
+						<PolarAngleAxis
+							type="number"
+							domain={[0, Math.max(avg, max - avg)]}
+							tick={false}
+							axisLine={false}
+						/>
 						<RadialBar
 							dataKey="value"
+							barSize={23}
 							background={{ fill: theme.palette.action.disabledBackground }}
-						>
-							<Cell visibility={"hidden"} />
-							<Cell fill={theme.palette[palette].main} />
-						</RadialBar>
+						/>
 					</RadialBarChart>
 				</ResponsiveContainer>
 				<Stack

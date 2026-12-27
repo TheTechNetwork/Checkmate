@@ -3,7 +3,7 @@ import { ActionsMenu, type ActionMenuItem } from "@/Components/actions-menu";
 
 import { useTranslation } from "react-i18next";
 import { useTheme } from "@mui/material/styles";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 import { usePost, usePatch } from "@/Hooks/UseApi";
 import type { Monitor } from "@/Types/Monitor";
 import type { Group } from "@/Types/Group";

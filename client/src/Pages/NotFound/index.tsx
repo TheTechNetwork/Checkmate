@@ -4,7 +4,7 @@ import Box from "@mui/material/Box";
 import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
 
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 import { useTheme } from "@mui/material";
 import { useTranslation } from "react-i18next";
 import { LAYOUT } from "@/Utils/Theme/constants";

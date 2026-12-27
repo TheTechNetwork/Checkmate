@@ -13,7 +13,7 @@ import { ChecksTable } from "./Components/ChecksTable";
 
 import { useTranslation } from "react-i18next";
 import { useState, useMemo } from "react";
-import { useParams } from "react-router-dom";
+import { useParams } from "react-router";
 import { useGet } from "@/Hooks/UseApi";
 import type { Monitor } from "@/Types/Monitor";
 import type { ChecksSummary, ChecksResponse } from "@/Types/Check";

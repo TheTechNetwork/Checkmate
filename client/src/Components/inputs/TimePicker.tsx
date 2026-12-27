@@ -1,6 +1,5 @@
 import { MobileTimePicker } from "@mui/x-date-pickers/MobileTimePicker";
 import type { MobileTimePickerProps } from "@mui/x-date-pickers/MobileTimePicker";
-import type { Dayjs } from "dayjs";
 import { useTheme } from "@mui/material/styles";
 import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
@@ -11,7 +10,7 @@ import { INPUT_BASE_HEIGHT, LAYOUT } from "@/Utils/Theme/constants";
 import { useSelector } from "react-redux";
 import type { RootState } from "@/Types/state";
 
-interface TimePickerComponentProps extends Omit<MobileTimePickerProps<Dayjs>, "label"> {
+interface TimePickerComponentProps extends Omit<MobileTimePickerProps, "label"> {
 	fieldLabel?: string;
 	required?: boolean;
 	error?: boolean;
@@ -34,10 +33,15 @@ export const TimePickerComponent = ({
 				ampm={timeFormat === "12h"}
 				{...props}
 				slotProps={{
-					field: {
+					textField: {
 						sx: {
 							width: "fit-content",
-							"& input": {
+							"& .MuiPickersOutlinedInput-root": {
+								backgroundColor: theme.palette.background.paper,
+								pl: 0,
+							},
+							"& .MuiPickersInputBase-sectionsContainer": {
+								alignItems: "center",
 								minHeight: INPUT_BASE_HEIGHT,
 								p: 0,
 								px: theme.spacing(LAYOUT.XS_PLUS),
@@ -46,7 +50,7 @@ export const TimePickerComponent = ({
 								borderColor: error ? theme.palette.error.main : theme.palette.divider,
 								borderRadius: theme.shape.borderRadius,
 							},
-							"&:not(:has(.Mui-disabled)):not(:has(.Mui-error)) .MuiOutlinedInput-root:not(:has(input:focus)):hover fieldset":
+							"&:not(:has(.Mui-disabled)):not(:has(.Mui-error)) .MuiPickersOutlinedInput-root:not(.Mui-focused):hover fieldset":
 								{
 									borderColor: error ? theme.palette.error.main : theme.palette.divider,
 								},

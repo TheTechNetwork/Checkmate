@@ -15,7 +15,7 @@ import { MonitorActionsMenu } from "@/Components/monitors/MonitorActionsMenu";
 
 import { useTranslation } from "react-i18next";
 import { useTheme } from "@mui/material/styles";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 import { useSelector } from "react-redux";
 import useMediaQuery from "@mui/material/useMediaQuery";
 

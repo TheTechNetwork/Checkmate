@@ -7,14 +7,7 @@ export interface CheckMetadata {
 	monitorId: string;
 	teamId: string;
 	type:
-		| "http"
-		| "ping"
-		| "pagespeed"
-		| "hardware"
-		| "docker"
-		| "port"
-		| "game"
-		| "unknown";
+		"http" | "ping" | "pagespeed" | "hardware" | "docker" | "port" | "game" | "unknown";
 }
 
 export interface CheckCpuInfo {
@@ -269,14 +262,7 @@ export interface ChecksResponse {
 }
 
 export type MonitorType =
-	| "http"
-	| "ping"
-	| "pagespeed"
-	| "hardware"
-	| "docker"
-	| "port"
-	| "game"
-	| "unknown";
+	"http" | "ping" | "pagespeed" | "hardware" | "docker" | "port" | "game" | "unknown";
 
 export interface ChecksQueryResult {
 	checksCount: number;
