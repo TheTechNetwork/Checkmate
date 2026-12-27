@@ -150,8 +150,7 @@ export const buildShared = async ({
 	const encryptionService = new EncryptionService(encryptionKeys, logger, nodeCrypto);
 
 	// Create DB
-	let db: IDb<Mongoose> | null = null;
-	db = new MongoDB(logger, envSettings);
+	const db: IDb<Mongoose> = new MongoDB(logger, envSettings);
 	await db.connect();
 
 	// Repositories

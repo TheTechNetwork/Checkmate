@@ -5233,6 +5233,10 @@
 						"description": "OK",
 						"content": {
 							"application/json": {
+								"example": {
+									"success": true,
+									"msg": "OK"
+								},
 								"schema": {
 									"type": "object",
 									"properties": {
@@ -5245,10 +5249,6 @@
 										}
 									},
 									"required": ["success", "msg"]
-								},
-								"example": {
-									"success": true,
-									"msg": "OK"
 								}
 							}
 						}
@@ -5775,6 +5775,10 @@
 						"description": "OK",
 						"content": {
 							"application/json": {
+								"example": {
+									"success": true,
+									"msg": "OK"
+								},
 								"schema": {
 									"type": "object",
 									"properties": {
@@ -5787,10 +5791,6 @@
 										}
 									},
 									"required": ["success", "msg"]
-								},
-								"example": {
-									"success": true,
-									"msg": "OK"
 								}
 							}
 						}
@@ -6015,6 +6015,10 @@
 				"requestBody": {
 					"content": {
 						"application/json": {
+							"example": {
+								"email": "ada@example.com",
+								"password": "S3cure!Passw0rd"
+							},
 							"schema": {
 								"type": "object",
 								"properties": {
@@ -6028,10 +6032,6 @@
 									}
 								},
 								"required": ["email", "password"]
-							},
-							"example": {
-								"email": "ada@example.com",
-								"password": "S3cure!Passw0rd"
 							}
 						}
 					}
@@ -6041,22 +6041,6 @@
 						"description": "OK",
 						"content": {
 							"application/json": {
-								"schema": {
-									"type": "object",
-									"properties": {
-										"success": {
-											"type": "boolean",
-											"enum": [true]
-										},
-										"msg": {
-											"type": "string"
-										},
-										"data": {
-											"$ref": "#/components/schemas/AuthPayload"
-										}
-									},
-									"required": ["success", "msg", "data"]
-								},
 								"example": {
 									"success": true,
 									"msg": "OK",
@@ -6075,6 +6059,22 @@
 										},
 										"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..."
 									}
+								},
+								"schema": {
+									"type": "object",
+									"properties": {
+										"success": {
+											"type": "boolean",
+											"enum": [true]
+										},
+										"msg": {
+											"type": "string"
+										},
+										"data": {
+											"$ref": "#/components/schemas/AuthPayload"
+										}
+									},
+									"required": ["success", "msg", "data"]
 								}
 							}
 						}
@@ -6139,6 +6139,9 @@
 				"requestBody": {
 					"content": {
 						"application/json": {
+							"example": {
+								"email": "ada@example.com"
+							},
 							"schema": {
 								"type": "object",
 								"properties": {
@@ -6148,9 +6151,6 @@
 									}
 								},
 								"required": ["email"]
-							},
-							"example": {
-								"email": "ada@example.com"
 							}
 						}
 					}
@@ -6160,6 +6160,10 @@
 						"description": "OK",
 						"content": {
 							"application/json": {
+								"example": {
+									"success": true,
+									"msg": "OK"
+								},
 								"schema": {
 									"type": "object",
 									"properties": {
@@ -6172,10 +6176,6 @@
 										}
 									},
 									"required": ["success", "msg"]
-								},
-								"example": {
-									"success": true,
-									"msg": "OK"
 								}
 							}
 						}
@@ -6258,6 +6258,10 @@
 						"description": "OK",
 						"content": {
 							"application/json": {
+								"example": {
+									"success": true,
+									"msg": "OK"
+								},
 								"schema": {
 									"type": "object",
 									"properties": {
@@ -6270,10 +6274,6 @@
 										}
 									},
 									"required": ["success", "msg"]
-								},
-								"example": {
-									"success": true,
-									"msg": "OK"
 								}
 							}
 						}
@@ -6862,6 +6862,10 @@
 						"description": "OK",
 						"content": {
 							"application/json": {
+								"example": {
+									"success": true,
+									"msg": "OK"
+								},
 								"schema": {
 									"type": "object",
 									"properties": {
@@ -6874,10 +6878,6 @@
 										}
 									},
 									"required": ["success", "msg"]
-								},
-								"example": {
-									"success": true,
-									"msg": "OK"
 								}
 							}
 						}
@@ -6968,6 +6968,10 @@
 						"description": "OK",
 						"content": {
 							"application/json": {
+								"example": {
+									"success": true,
+									"msg": "OK"
+								},
 								"schema": {
 									"type": "object",
 									"properties": {
@@ -6980,10 +6984,6 @@
 										}
 									},
 									"required": ["success", "msg"]
-								},
-								"example": {
-									"success": true,
-									"msg": "OK"
 								}
 							}
 						}
@@ -7093,6 +7093,10 @@
 						"description": "OK",
 						"content": {
 							"application/json": {
+								"example": {
+									"success": true,
+									"msg": "OK"
+								},
 								"schema": {
 									"type": "object",
 									"properties": {
@@ -7105,10 +7109,6 @@
 										}
 									},
 									"required": ["success", "msg"]
-								},
-								"example": {
-									"success": true,
-									"msg": "OK"
 								}
 							}
 						}
@@ -7363,6 +7363,10 @@
 						"description": "OK",
 						"content": {
 							"application/json": {
+								"example": {
+									"success": true,
+									"msg": "OK"
+								},
 								"schema": {
 									"type": "object",
 									"properties": {
@@ -7375,10 +7379,6 @@
 										}
 									},
 									"required": ["success", "msg"]
-								},
-								"example": {
-									"success": true,
-									"msg": "OK"
 								}
 							}
 						}
@@ -9317,6 +9317,10 @@
 						"description": "OK",
 						"content": {
 							"application/json": {
+								"example": {
+									"success": true,
+									"msg": "OK"
+								},
 								"schema": {
 									"type": "object",
 									"properties": {
@@ -9329,10 +9333,6 @@
 										}
 									},
 									"required": ["success", "msg"]
-								},
-								"example": {
-									"success": true,
-									"msg": "OK"
 								}
 							}
 						}
@@ -9655,6 +9655,10 @@
 						"description": "OK",
 						"content": {
 							"application/json": {
+								"example": {
+									"success": true,
+									"msg": "OK"
+								},
 								"schema": {
 									"type": "object",
 									"properties": {
@@ -9667,10 +9671,6 @@
 										}
 									},
 									"required": ["success", "msg"]
-								},
-								"example": {
-									"success": true,
-									"msg": "OK"
 								}
 							}
 						}
@@ -10274,6 +10274,10 @@
 						"description": "OK",
 						"content": {
 							"application/json": {
+								"example": {
+									"success": true,
+									"msg": "OK"
+								},
 								"schema": {
 									"type": "object",
 									"properties": {
@@ -10286,10 +10290,6 @@
 										}
 									},
 									"required": ["success", "msg"]
-								},
-								"example": {
-									"success": true,
-									"msg": "OK"
 								}
 							}
 						}
@@ -13092,6 +13092,10 @@
 						"description": "OK",
 						"content": {
 							"application/json": {
+								"example": {
+									"success": true,
+									"msg": "OK"
+								},
 								"schema": {
 									"type": "object",
 									"properties": {
@@ -13104,10 +13108,6 @@
 										}
 									},
 									"required": ["success", "msg"]
-								},
-								"example": {
-									"success": true,
-									"msg": "OK"
 								}
 							}
 						}
@@ -14701,6 +14701,10 @@
 						"description": "OK",
 						"content": {
 							"application/json": {
+								"example": {
+									"success": true,
+									"msg": "OK"
+								},
 								"schema": {
 									"type": "object",
 									"properties": {
@@ -14713,10 +14717,6 @@
 										}
 									},
 									"required": ["success", "msg"]
-								},
-								"example": {
-									"success": true,
-									"msg": "OK"
 								}
 							}
 						}
@@ -14808,6 +14808,10 @@
 						"description": "Send result",
 						"content": {
 							"application/json": {
+								"example": {
+									"success": true,
+									"msg": "Notification sent successfully"
+								},
 								"schema": {
 									"type": "object",
 									"properties": {
@@ -14819,10 +14823,6 @@
 										}
 									},
 									"required": ["success", "msg"]
-								},
-								"example": {
-									"success": true,
-									"msg": "Notification sent successfully"
 								}
 							}
 						}
@@ -15102,6 +15102,10 @@
 						"description": "OK",
 						"content": {
 							"application/json": {
+								"example": {
+									"success": true,
+									"msg": "OK"
+								},
 								"schema": {
 									"type": "object",
 									"properties": {
@@ -15114,10 +15118,6 @@
 										}
 									},
 									"required": ["success", "msg"]
-								},
-								"example": {
-									"success": true,
-									"msg": "OK"
 								}
 							}
 						}
@@ -15717,6 +15717,10 @@
 						"description": "OK",
 						"content": {
 							"application/json": {
+								"example": {
+									"success": true,
+									"msg": "OK"
+								},
 								"schema": {
 									"type": "object",
 									"properties": {
@@ -15729,10 +15733,6 @@
 										}
 									},
 									"required": ["success", "msg"]
-								},
-								"example": {
-									"success": true,
-									"msg": "OK"
 								}
 							}
 						}
@@ -16342,6 +16342,10 @@
 						"description": "OK",
 						"content": {
 							"application/json": {
+								"example": {
+									"success": true,
+									"msg": "OK"
+								},
 								"schema": {
 									"type": "object",
 									"properties": {
@@ -16354,10 +16358,6 @@
 										}
 									},
 									"required": ["success", "msg"]
-								},
-								"example": {
-									"success": true,
-									"msg": "OK"
 								}
 							}
 						}
@@ -17597,6 +17597,10 @@
 						"description": "OK",
 						"content": {
 							"application/json": {
+								"example": {
+									"success": true,
+									"msg": "OK"
+								},
 								"schema": {
 									"type": "object",
 									"properties": {
@@ -17609,10 +17613,6 @@
 										}
 									},
 									"required": ["success", "msg"]
-								},
-								"example": {
-									"success": true,
-									"msg": "OK"
 								}
 							}
 						}
@@ -20676,6 +20676,10 @@
 						"description": "OK",
 						"content": {
 							"application/json": {
+								"example": {
+									"success": true,
+									"msg": "OK"
+								},
 								"schema": {
 									"type": "object",
 									"properties": {
@@ -20688,10 +20692,6 @@
 										}
 									},
 									"required": ["success", "msg"]
-								},
-								"example": {
-									"success": true,
-									"msg": "OK"
 								}
 							}
 						}

@@ -67,7 +67,7 @@ export interface PingStatusPayload {
 	max?: string;
 	avg?: string;
 	stddev?: string;
-	packetLoss?: string;
+	packetLoss?: number | string;
 }
 
 export type HttpStatusPayload = unknown;
