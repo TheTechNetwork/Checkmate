@@ -1,14 +1,14 @@
 import { BasePage, BaseFallback, EmptyState } from "@/Components/design-elements";
 import { RenderErrorFallback } from "@/Components/design-elements/Fallback";
 import Typography from "@mui/material/Typography";
-import { Link, useSearchParams } from "react-router-dom";
+import { Link, useSearchParams } from "react-router";
 import Stack from "@mui/material/Stack";
 import Box from "@mui/material/Box";
 
 import { useTheme } from "@mui/material";
 import { useTranslation } from "react-i18next";
 import { useIsAdmin } from "@/Hooks/useIsAdmin";
-import { useLocation, useParams } from "react-router-dom";
+import { useLocation, useParams } from "react-router";
 import { useGet } from "@/Hooks/UseApi";
 import {
 	isStatusPageChartMode,

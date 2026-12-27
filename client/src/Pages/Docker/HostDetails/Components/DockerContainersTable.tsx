@@ -5,7 +5,7 @@ import { DockerStateLabel, Table } from "@/Components/design-elements";
 import { useTranslation } from "react-i18next";
 import useMediaQuery from "@mui/material/useMediaQuery";
 import { useTheme } from "@mui/material/styles";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 
 // Types
 import type { Header } from "@/Components/design-elements/Table";

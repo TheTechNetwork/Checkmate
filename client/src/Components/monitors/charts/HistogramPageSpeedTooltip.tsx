@@ -1,6 +1,6 @@
 import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
-import type { TooltipProps } from "recharts";
+import type { TooltipContentProps } from "recharts";
 import { useTheme } from "@mui/material/styles";
 import { useFormatDate } from "@/Hooks/useFormatDate";
 import { LAYOUT } from "@/Utils/Theme/constants";
@@ -8,7 +8,7 @@ import { LAYOUT } from "@/Utils/Theme/constants";
 export const HistogramPageSpeedTooltip = ({
 	active,
 	payload,
-}: TooltipProps<number, string>) => {
+}: Partial<TooltipContentProps<number, string>>) => {
 	const theme = useTheme();
 	const formatDate = useFormatDate();
 

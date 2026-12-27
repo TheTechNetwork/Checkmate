@@ -8,7 +8,7 @@ import type { DockerDetailsResponse } from "@/Types/Monitor";
 // Hooks
 import { useGet } from "@/Hooks/UseApi";
 import { useIsAdmin } from "@/Hooks/useIsAdmin";
-import { useParams } from "react-router-dom";
+import { useParams } from "react-router";
 import { DockerContainersTable } from "@/Pages/Docker/HostDetails/Components/DockerContainersTable";
 
 const DockerHostDetailsPage = () => {

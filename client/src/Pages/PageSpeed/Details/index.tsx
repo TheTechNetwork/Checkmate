@@ -12,7 +12,7 @@ import {
 
 import { useIsAdmin } from "@/Hooks/useIsAdmin";
 import { useGet } from "@/Hooks/UseApi";
-import { useParams } from "react-router-dom";
+import { useParams } from "react-router";
 import { useTheme } from "@mui/material";
 import { useState, useMemo } from "react";
 import { DateRangesWithLongRanges, type DateRange } from "@/Types/Query";

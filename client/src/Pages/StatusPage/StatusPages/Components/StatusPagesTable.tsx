@@ -10,7 +10,7 @@ import { ExternalLink } from "lucide-react";
 
 import { useTranslation } from "react-i18next";
 import { useTheme } from "@mui/material/styles";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 
 import { getStatusPagePublicPath, getStatusPagePublicUrl } from "@/Utils/statusPageUrl";
 

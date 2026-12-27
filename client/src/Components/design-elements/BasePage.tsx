@@ -17,7 +17,7 @@ import { HeaderActions } from "@/Components/design-elements/HeaderActions";
 import type { StackProps } from "@mui/material/Stack";
 import { useTheme } from "@mui/material/styles";
 import { Trans, useTranslation } from "react-i18next";
-import { Link as RouterLink } from "react-router-dom";
+import { Link as RouterLink } from "react-router";
 import { fontWeights } from "@/Utils/Theme/Palette";
 
 const SPINNER_DELAY_MS = 250;

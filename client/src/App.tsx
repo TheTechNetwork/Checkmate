@@ -69,7 +69,6 @@ function App() {
 						width: "auto",
 						maxWidth: "min(560px, calc(100vw - 32px))",
 					}}
-					progressStyle={{ height: 2 }}
 				/>
 			</ThemeProvider>
 		</SWRConfig>

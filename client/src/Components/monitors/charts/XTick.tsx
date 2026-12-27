@@ -14,8 +14,8 @@ const TICK_FORMATS: Record<string, DateFormat> = {
 };
 
 type XTickProps = {
-	x: number;
-	y: number;
+	x: number | string;
+	y: number | string;
 	payload: { value: string };
 	range: string;
 };
@@ -26,7 +26,7 @@ export const XTick = ({ x, y, payload, range }: XTickProps) => {
 	return (
 		<Text
 			x={x}
-			y={y + 10}
+			y={Number(y) + 10}
 			textAnchor="middle"
 			fill={theme.palette.neutral.tertiary}
 			fontSize={typographyLevels.s}

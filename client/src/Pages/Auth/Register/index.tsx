@@ -10,7 +10,7 @@ import { useTranslation } from "react-i18next";
 import { usePost } from "@/Hooks/UseApi";
 import { setAuthState } from "@/Features/Auth/authSlice";
 import { useDispatch } from "react-redux";
-import { Navigate, useNavigate, useParams } from "react-router-dom";
+import { Navigate, useNavigate, useParams } from "react-router";
 import type { AuthResponse } from "@/Types/User";
 import { useEffect, useRef } from "react";
 import { FormTextField } from "@/Components/inputs/forms/FormTextField";

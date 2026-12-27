@@ -7,7 +7,7 @@ import { Settings, ExternalLink } from "lucide-react";
 
 import { useTheme } from "@mui/material";
 import { useTranslation } from "react-i18next";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 import { type StatusPage } from "@/Types/StatusPage";
 import { getStatusPagePublicUrl } from "@/Utils/statusPageUrl";
 import { LAYOUT } from "@/Utils/Theme/constants";

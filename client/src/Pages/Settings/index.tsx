@@ -70,7 +70,7 @@ import { FormNumberField } from "@/Components/inputs/forms/FormNumberField";
 import { FormSelectField } from "@/Components/inputs/forms/FormSelectField";
 import type { ProxyResponse } from "@/Types/Proxy";
 import type { AppSettingsResponse } from "@/Types/Settings";
-import { useSearchParams, Link as RouterLink } from "react-router-dom";
+import { useSearchParams, Link as RouterLink } from "react-router";
 import { mutate } from "swr";
 import {
 	SYSTEM_TIMEZONE,

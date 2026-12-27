@@ -4,7 +4,7 @@ import { Button } from "@/Components/inputs";
 import { Settings, Pause, Play, Mail, Bug, Trash } from "lucide-react";
 
 import { useTranslation } from "react-i18next";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 import { useTheme } from "@mui/material/styles";
 import { usePost } from "@/Hooks/UseApi";
 

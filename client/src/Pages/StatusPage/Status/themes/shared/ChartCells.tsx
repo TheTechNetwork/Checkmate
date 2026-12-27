@@ -87,24 +87,22 @@ export const checksToCells = (
 ): ChartCell[] => {
 	const source = checks.slice(-MAX_RECENT_CHECKS);
 	const heights = computeBarHeights(source);
-	const cells = source.map(
-		(check, i): ChartCell => ({
-			key: check.id ?? String(i),
-			barKind: check.status ? "up" : "down",
-			heatKind: classifyResponseTime(check.status, check.responseTime),
-			heightPct: heights[i] ?? MIN_HEIGHT_PCT,
-			responseTime: check.responseTime ?? 0,
-			tooltip: (
-				<ThemedChartTooltip
-					check={check}
-					timezone={bucketTimezone}
-				/>
-			),
-			ariaLabel: `${formatMs(check.responseTime)}, ${check.status ? "up" : "down"}`,
-			severity: 0,
-			date: null,
-		})
-	);
+	const cells = source.map((check, i): ChartCell => ({
+		key: check.id ?? String(i),
+		barKind: check.status ? "up" : "down",
+		heatKind: classifyResponseTime(check.status, check.responseTime),
+		heightPct: heights[i] ?? MIN_HEIGHT_PCT,
+		responseTime: check.responseTime ?? 0,
+		tooltip: (
+			<ThemedChartTooltip
+				check={check}
+				timezone={bucketTimezone}
+			/>
+		),
+		ariaLabel: `${formatMs(check.responseTime)}, ${check.status ? "up" : "down"}`,
+		severity: 0,
+		date: null,
+	}));
 	return padCells(cells, MAX_RECENT_CHECKS);
 };
 

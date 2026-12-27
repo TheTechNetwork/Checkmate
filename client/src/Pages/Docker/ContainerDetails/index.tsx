@@ -11,7 +11,7 @@ import { TabOverview } from "@/Pages/Docker/ContainerDetails/TabOverview";
 import { TabLogs } from "@/Pages/Docker/ContainerDetails/TabLogs";
 
 // Hooks
-import { useParams } from "react-router-dom";
+import { useParams } from "react-router";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { useGet } from "@/Hooks/UseApi";

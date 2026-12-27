@@ -11,7 +11,7 @@ import {
 	CartesianGrid,
 	ResponsiveContainer,
 } from "recharts";
-import type { TooltipProps } from "recharts";
+import type { TooltipContentProps } from "recharts";
 import type { NameType, ValueType } from "recharts/types/component/DefaultTooltipContent";
 import Typography from "@mui/material/Typography";
 import { XTick } from "@/Components/monitors/charts/XTick";
@@ -34,7 +34,7 @@ import {
 type DetailsCheck = GroupedCheck &
 	Partial<Pick<GroupedUptimeCheck, (typeof PHASE_KEYS)[number]>>;
 
-type ResponseTimeToolTipProps = TooltipProps<ValueType, NameType> & {
+type ResponseTimeToolTipProps = TooltipContentProps<ValueType, NameType> & {
 	range: string;
 	theme: Theme;
 };
@@ -66,7 +66,7 @@ const ResponseTimeToolTip = ({
 	);
 };
 
-type TimingPhaseToolTipProps = TooltipProps<ValueType, NameType> & {
+type TimingPhaseToolTipProps = TooltipContentProps<ValueType, NameType> & {
 	range: string;
 	theme: Theme;
 };

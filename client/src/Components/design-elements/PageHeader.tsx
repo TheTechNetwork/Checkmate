@@ -1,7 +1,7 @@
 import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
 import Box from "@mui/material/Box";
-import { Link as RouterLink } from "react-router-dom";
+import { Link as RouterLink } from "react-router";
 import { useTheme } from "@mui/material/styles";
 import { ChevronLeft } from "lucide-react";
 import { SPACING } from "@/Utils/Theme/constants";

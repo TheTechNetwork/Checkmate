@@ -8,7 +8,7 @@ import { TabNetwork } from "@/Pages/Infrastructure/Details/Components/TabNetwork
 import { TabRaid } from "@/Pages/Infrastructure/Details/Components/TabRaid";
 
 import { useMemo, useState } from "react";
-import { useParams } from "react-router-dom";
+import { useParams } from "react-router";
 import { useGet } from "@/Hooks/UseApi";
 import type { HardwareMetricsResponse } from "@/Types/Monitor";
 import { useIsAdmin } from "@/Hooks/useIsAdmin";

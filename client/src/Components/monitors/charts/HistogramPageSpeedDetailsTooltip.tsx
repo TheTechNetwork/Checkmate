@@ -4,11 +4,11 @@ import Typography from "@mui/material/Typography";
 import { useTheme } from "@mui/material/styles";
 import { SPACING, LAYOUT } from "@/Utils/Theme/constants";
 import type { ConfigItem } from "@/Components/monitors";
-import type { TooltipProps } from "recharts";
+import type { TooltipContentProps } from "recharts";
 import { useFormatDate } from "@/Hooks/useFormatDate";
 import { typographyLevels, fontWeights } from "@/Utils/Theme/Palette";
 interface HistogramPageSpeedScoresTooltipProps extends Partial<
-	TooltipProps<number, string>
+	TooltipContentProps<number, string>
 > {
 	config: Record<string, ConfigItem>;
 }

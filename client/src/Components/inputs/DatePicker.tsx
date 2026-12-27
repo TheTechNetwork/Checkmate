@@ -1,6 +1,5 @@
 import { DatePicker } from "@mui/x-date-pickers/DatePicker";
 import type { DatePickerProps } from "@mui/x-date-pickers/DatePicker";
-import type { Dayjs } from "dayjs";
 import { useTheme } from "@mui/material/styles";
 import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
@@ -11,7 +10,7 @@ import { LocalizationProvider } from "@mui/x-date-pickers";
 import { INPUT_BASE_HEIGHT, LAYOUT, SPACING } from "@/Utils/Theme/constants";
 import Icon from "@/Components/design-elements/Icon";
 
-interface DatePickerComponentProps extends Omit<DatePickerProps<Dayjs>, "label"> {
+interface DatePickerComponentProps extends Omit<DatePickerProps, "label"> {
 	fieldLabel?: string;
 	required?: boolean;
 	error?: boolean;
@@ -46,18 +45,21 @@ export const DatePickerComponent = ({
 					nextIconButton: { sx: { ml: theme.spacing(LAYOUT.XXS) } },
 					day: {
 						sx: {
-							"&.MuiPickersDay-root.Mui-disabled": {
+							"&.MuiPickerDay-root.Mui-disabled": {
 								color: theme.palette.text.disabled,
 							},
 						},
 					},
-					field: {
+					textField: {
 						sx: {
 							width: "fit-content",
-							"& > .MuiOutlinedInput-root": {
+							"& > .MuiPickersOutlinedInput-root": {
 								flexDirection: "row-reverse",
+								backgroundColor: theme.palette.background.paper,
+								px: 0,
 							},
-							"& input": {
+							"& .MuiPickersInputBase-sectionsContainer": {
+								alignItems: "center",
 								minHeight: INPUT_BASE_HEIGHT,
 								p: 0,
 								pl: theme.spacing(SPACING.XXL),
@@ -67,7 +69,7 @@ export const DatePickerComponent = ({
 								borderColor: error ? theme.palette.error.main : theme.palette.divider,
 								borderRadius: theme.shape.borderRadius,
 							},
-							"&:not(:has(.Mui-disabled)):not(:has(.Mui-error)) .MuiOutlinedInput-root:not(:has(input:focus)):hover fieldset":
+							"&:not(:has(.Mui-disabled)):not(:has(.Mui-error)) .MuiPickersOutlinedInput-root:not(.Mui-focused):hover fieldset":
 								{
 									borderColor: error
 										? theme.palette.error.main

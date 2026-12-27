@@ -20,7 +20,7 @@ import type { SortOrder } from "@/Types/Query";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { mutate } from "swr";
-import { useSearchParams } from "react-router-dom";
+import { useSearchParams } from "react-router";
 import type { Group } from "@/Types/Group";
 
 interface MonitorListConfig {
@@ -194,7 +194,7 @@ export const useMonitorListController = (config: MonitorListConfig) => {
 	// Handle the search box
 	// *********************************
 
-	const searchTimer = useRef<ReturnType<typeof setTimeout>>();
+	const searchTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
 	const latestUpdateFilters = useRef(updateFilters);
 
 	useEffect(() => {

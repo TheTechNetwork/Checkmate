@@ -5,12 +5,7 @@ export type ConnectScheduleInterval = (typeof ConnectScheduleIntervals)[number];
 export type ConnectOperationState = "queued" | "running";
 export type ConnectOperation = "backup" | "restore" | "verify";
 export type ConnectProgressStage =
-	| "dumping"
-	| "uploading"
-	| "saving"
-	| "downloading"
-	| "decrypting"
-	| "restoring";
+	"dumping" | "uploading" | "saving" | "downloading" | "decrypting" | "restoring";
 export type ConnectVerifyOutcome = "ok" | "wrong-key" | "no-backups" | "failed";
 export type ConnectBackupToolName = "mongodump" | "mongorestore";
 

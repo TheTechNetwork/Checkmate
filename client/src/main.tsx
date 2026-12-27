@@ -3,7 +3,7 @@ import App from "./App.jsx";
 // Self-hosted so the app keeps its typeface on air-gapped installs
 import "@fontsource-variable/geist";
 import "./index.css";
-import { BrowserRouter as Router } from "react-router-dom";
+import { BrowserRouter as Router } from "react-router";
 import { Provider } from "react-redux";
 import { persistor, store } from "@/store.js";
 import { PersistGate } from "redux-persist/integration/react";
